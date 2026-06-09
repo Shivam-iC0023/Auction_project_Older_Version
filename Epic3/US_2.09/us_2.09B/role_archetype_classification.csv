@@ -1,0 +1,9 @@
+role,archetype,stability_level,auction_sensitivity,confidence_flag,notes
+AR_B,Volatile / Context-Dependent,Medium,Mega-sensitive,Low,"High volatility (std=80.86), frequent directional swings (3) | Caveats: Small sample"
+BOWL_MO,Volatile / Context-Dependent,Low,Mini-sensitive,Low,"High volatility (std=94.70), frequent directional swings (1) | Caveats: Small sample, High volatility"
+BOWL_PP,Volatile / Context-Dependent,Low,Mega-sensitive,Medium,"High volatility (std=81.70), frequent directional swings (8) | Caveats: Distorted extremes, High volatility"
+BAT_PP,Volatile / Context-Dependent,Low,Mini-sensitive,Medium,"High volatility (std=97.93), frequent directional swings (5) | Caveats: Distorted extremes, High volatility"
+BAT_FN,Volatile / Context-Dependent,Medium,Mini-sensitive,Medium,"High volatility (std=115.97), frequent directional swings (3) | Caveats: Distorted extremes, High volatility"
+BAT_MO,Volatile / Context-Dependent,Medium,Mega-sensitive,Medium,"High volatility (std=79.79), frequent directional swings (5) | Caveats: Distorted extremes, High volatility"
+BAT_AN,Volatile / Context-Dependent,Medium,Mini-sensitive,Medium,"High volatility (std=65.29), frequent directional swings (2) | Caveats: High volatility"
+AR_BT,Volatile / Context-Dependent,Low,Mega-sensitive,Low,"High volatility (std=75.93), frequent directional swings (2) | Caveats: Small sample, High volatility"

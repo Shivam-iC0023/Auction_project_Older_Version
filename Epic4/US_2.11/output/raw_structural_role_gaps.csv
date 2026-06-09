@@ -1,0 +1,560 @@
+season,team_id,role,player_count,low_confidence_players,indian_count,overseas_count,reliable_count,reliable_indian_count,reliable_overseas_count,ideal_count,critical_flag,coverage_status,missing_flag,thin_flag,spof_flag,no_indian_backup_flag,gap_reason
+2008,T0001,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0001,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0001,BAT_MO,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0001,BAT_FN,5.0,5.0,3.0,2.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0002,BAT_PP,5.0,5.0,3.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0002,BAT_MO,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0002,BAT_FN,4.0,4.0,4.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0003,BAT_PP,3.0,3.0,1.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0003,BAT_MO,1.0,1.0,0.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0003,BAT_FN,6.0,6.0,6.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0004,BAT_PP,5.0,5.0,3.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0004,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0004,BAT_FN,6.0,6.0,4.0,2.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0005,BAT_PP,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0005,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0005,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0005,BAT_FN,6.0,6.0,4.0,2.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0006,BAT_PP,2.0,2.0,2.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0006,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0006,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0006,BAT_FN,6.0,6.0,5.0,1.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0006,BOWL_MO,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0007,BAT_PP,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0007,BAT_AN,3.0,3.0,0.0,3.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0007,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0007,BAT_FN,9.0,9.0,8.0,1.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0011,BAT_PP,3.0,3.0,1.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0011,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0011,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0011,BAT_FN,4.0,4.0,3.0,1.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2008,T0011,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0001,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0001,BAT_FN,6.0,2.0,4.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2009,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2009,T0002,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2009,T0002,BAT_FN,6.0,2.0,4.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2009,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0003,BAT_PP,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2009,T0003,BAT_AN,2.0,1.0,1.0,1.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2009,T0003,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2009,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0004,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0004,BAT_MO,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2009,T0004,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0005,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0005,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2009,T0005,BAT_FN,7.0,3.0,4.0,3.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin
+2009,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0006,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2009,T0006,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2009,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0007,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2009,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0011,BAT_AN,2.0,2.0,2.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0011,BAT_MO,3.0,3.0,1.0,2.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2009,T0011,BAT_FN,5.0,2.0,3.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2009,T0011,BOWL_MO,2.0,2.0,2.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0001,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2010,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2010,T0001,BAT_FN,4.0,3.0,2.0,2.0,1.0,0.0,1.0,5,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2010,T0001,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0002,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2010,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0002,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0002,BAT_FN,5.0,3.0,3.0,2.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin
+2010,T0002,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0003,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2010,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0003,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0003,BAT_FN,2.0,0.0,2.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2010,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0004,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2010,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0004,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0004,BAT_FN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0005,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2010,T0005,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0005,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0005,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2010,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0006,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0006,BAT_FN,2.0,2.0,2.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0007,BAT_PP,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2010,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0007,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0007,BAT_FN,4.0,3.0,4.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2010,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0011,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2010,T0011,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0011,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2010,T0011,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2010,T0011,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0001,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2011,T0001,BAT_AN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2011,T0001,BAT_FN,3.0,0.0,1.0,2.0,3.0,1.0,2.0,5,False,Thin,False,True,False,False,Thin
+2011,T0001,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2011,T0002,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0002,BAT_FN,5.0,1.0,3.0,2.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin
+2011,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0003,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2011,T0003,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2011,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0004,BAT_PP,3.0,2.0,1.0,2.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2011,T0004,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0004,BAT_MO,3.0,2.0,2.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2011,T0004,BAT_FN,7.0,3.0,5.0,2.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin
+2011,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0005,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0005,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0005,BAT_MO,3.0,3.0,3.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0005,BAT_FN,5.0,2.0,4.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2011,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0006,BAT_MO,3.0,2.0,3.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2011,T0006,BAT_FN,6.0,2.0,4.0,2.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin
+2011,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0007,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2011,T0007,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2011,T0007,BAT_FN,7.0,3.0,6.0,1.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2011,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0011,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2011,T0011,BAT_AN,2.0,1.0,1.0,1.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2011,T0011,BAT_MO,3.0,2.0,1.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2011,T0011,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2011,T0011,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0014,BAT_PP,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2011,T0014,BAT_AN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2011,T0014,BAT_MO,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2011,T0014,BAT_FN,6.0,4.0,4.0,2.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2011,T0014,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2012,T0001,BAT_FN,3.0,2.0,2.0,1.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2012,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0002,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2012,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2012,T0002,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2012,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0003,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2012,T0004,BAT_AN,2.0,2.0,1.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0004,BAT_FN,4.0,0.0,2.0,2.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin
+2012,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0005,BAT_PP,3.0,2.0,2.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2012,T0005,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0005,BAT_FN,6.0,3.0,4.0,2.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2012,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0006,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2012,T0006,BAT_FN,6.0,2.0,4.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2012,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0007,BAT_MO,3.0,2.0,0.0,3.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2012,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0014,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2012,T0014,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2012,T0014,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2012,T0014,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0001,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2013,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2013,T0001,BAT_FN,3.0,1.0,3.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2013,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0002,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2013,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0002,BAT_FN,4.0,1.0,3.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2013,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0003,BAT_FN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,5,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2013,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0004,BAT_PP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0004,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2013,T0004,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2013,T0004,BAT_FN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0004,BOWL_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2013,T0005,BAT_PP,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0005,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0005,BAT_FN,4.0,1.0,2.0,2.0,3.0,1.0,2.0,5,False,Thin,False,True,False,False,Thin
+2013,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0006,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2013,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0006,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0006,BAT_FN,3.0,1.0,3.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2013,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0007,BAT_PP,3.0,2.0,2.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2013,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0007,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2013,T0007,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2013,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2013,T0008,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0008,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2013,T0008,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2013,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0001,BAT_PP,2.0,0.0,0.0,2.0,2.0,0.0,2.0,2,False,Adequate,False,False,False,True,No Indian Backup
+2014,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2014,T0001,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2014,T0001,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2014,T0002,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2014,T0002,BAT_AN,2.0,2.0,1.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0002,BAT_FN,6.0,3.0,4.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2014,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0003,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2014,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0004,BAT_PP,2.0,2.0,0.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0004,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2014,T0004,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2014,T0004,BAT_FN,6.0,2.0,5.0,1.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin
+2014,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0005,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0005,BAT_MO,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2014,T0005,BAT_FN,7.0,4.0,4.0,3.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2014,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0006,BAT_FN,4.0,2.0,3.0,1.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2014,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0007,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2014,T0007,BAT_FN,8.0,4.0,5.0,3.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin
+2014,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2014,T0008,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2014,T0008,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2014,T0008,BOWL_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2015,T0002,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2015,T0002,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2015,T0002,BAT_FN,7.0,4.0,6.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2015,T0002,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2015,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2015,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2015,T0004,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2015,T0004,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2015,T0004,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2015,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2015,T0006,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2015,T0006,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2015,T0006,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2015,T0006,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2015,T0007,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2015,T0007,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2015,T0007,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2015,T0007,BAT_FN,6.0,2.0,5.0,1.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2015,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2015,T0008,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2015,T0008,BAT_MO,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2015,T0008,BAT_FN,5.0,1.0,4.0,1.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin
+2015,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0002,BAT_MO,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0003,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2016,T0003,BAT_FN,2.0,0.0,1.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin
+2016,T0003,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0004,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2016,T0004,BAT_MO,3.0,3.0,1.0,2.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0004,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2016,T0004,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2016,T0006,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2016,T0006,BAT_AN,2.0,2.0,2.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0006,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0007,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2016,T0007,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0007,BAT_FN,5.0,2.0,5.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2016,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0008,BAT_AN,2.0,2.0,0.0,2.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0008,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2016,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0012,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2016,T0012,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2016,T0012,BAT_FN,8.0,4.0,7.0,1.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2016,T0012,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0015,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2016,T0015,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2016,T0015,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2016,T0015,BAT_FN,3.0,2.0,2.0,1.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2016,T0015,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0002,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2017,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0002,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0002,BAT_FN,4.0,2.0,3.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin
+2017,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0003,BAT_PP,2.0,0.0,0.0,2.0,2.0,0.0,2.0,2,False,Adequate,False,False,False,True,No Indian Backup
+2017,T0003,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2017,T0003,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0003,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2017,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0004,BAT_PP,2.0,2.0,2.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0004,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2017,T0004,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0004,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2017,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0006,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2017,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0006,BAT_FN,4.0,0.0,3.0,1.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2017,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0007,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2017,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0007,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2017,T0007,BAT_FN,2.0,0.0,2.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2017,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2017,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2017,T0008,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2017,T0008,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2017,T0008,BAT_FN,5.0,2.0,2.0,3.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2017,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0001,BAT_AN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2018,T0001,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2018,T0002,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2018,T0002,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0002,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2018,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0003,BAT_MO,3.0,2.0,3.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2018,T0003,BAT_FN,5.0,2.0,4.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2018,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0004,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2018,T0004,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0005,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2018,T0005,BAT_AN,3.0,3.0,2.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0005,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2018,T0005,BAT_FN,8.0,5.0,6.0,2.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2018,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0006,BAT_PP,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2018,T0006,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0006,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2018,T0006,BAT_FN,4.0,1.0,2.0,2.0,3.0,1.0,2.0,5,False,Thin,False,True,False,False,Thin
+2018,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0007,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2018,T0007,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2018,T0007,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2018,T0007,BAT_FN,4.0,2.0,2.0,2.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin
+2018,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2018,T0008,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2018,T0008,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2018,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0001,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0001,BAT_FN,5.0,1.0,3.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2019,T0002,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0002,BAT_MO,3.0,2.0,2.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2019,T0002,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2019,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0003,BAT_PP,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2019,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0003,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2019,T0003,BAT_FN,4.0,1.0,3.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2019,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0004,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2019,T0004,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2019,T0004,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2019,T0004,BAT_FN,6.0,2.0,6.0,0.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin
+2019,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0005,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0005,BAT_AN,2.0,1.0,1.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2019,T0005,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0006,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2019,T0006,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2019,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0007,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2019,T0007,BAT_MO,3.0,2.0,2.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2019,T0007,BAT_FN,6.0,3.0,5.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2019,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2019,T0008,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2019,T0008,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2020,T0001,BAT_PP,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2020,T0001,BAT_AN,2.0,2.0,2.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0001,BAT_MO,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2020,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2020,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0003,BAT_PP,3.0,3.0,3.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0003,BAT_FN,7.0,3.0,4.0,3.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin
+2020,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0004,BAT_PP,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0004,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2020,T0004,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2020,T0004,BAT_FN,5.0,1.0,5.0,0.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin
+2020,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0005,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2020,T0005,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0005,BAT_FN,5.0,1.0,5.0,0.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin
+2020,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0006,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2020,T0006,BOWL_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2020,T0007,BAT_AN,2.0,1.0,1.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2020,T0007,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2020,T0007,BAT_FN,7.0,4.0,6.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2020,T0007,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2020,T0008,BAT_PP,2.0,0.0,0.0,2.0,2.0,0.0,2.0,2,False,Adequate,False,False,False,True,No Indian Backup
+2020,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0001,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0001,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2021,T0001,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0001,BAT_FN,3.0,0.0,2.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2021,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0002,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2021,T0002,BAT_FN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0003,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2021,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0003,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2021,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0004,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0004,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0004,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2021,T0004,BAT_FN,4.0,1.0,3.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2021,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0005,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2021,T0005,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0005,BAT_FN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0006,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0006,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0006,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0007,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0007,BAT_FN,4.0,3.0,3.0,1.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2021,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0008,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2021,T0008,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2021,T0008,BAT_FN,3.0,1.0,3.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2021,T0008,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0001,BAT_PP,3.0,2.0,1.0,2.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2022,T0001,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2022,T0001,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2022,T0001,BAT_FN,4.0,2.0,2.0,2.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2022,T0001,BOWL_MO,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0002,BAT_PP,3.0,2.0,2.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2022,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0002,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2022,T0002,BAT_FN,4.0,4.0,2.0,2.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0003,BAT_PP,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0003,BAT_MO,2.0,2.0,2.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0005,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2022,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2022,T0005,BAT_FN,6.0,2.0,4.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2022,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0006,BAT_MO,2.0,2.0,2.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0006,BAT_FN,7.0,3.0,4.0,3.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin
+2022,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0007,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0007,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2022,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2022,T0008,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0008,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2022,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0009,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0009,BAT_FN,4.0,1.0,2.0,2.0,3.0,1.0,2.0,5,False,Thin,False,True,False,False,Thin
+2022,T0009,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0010,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0010,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2022,T0010,BAT_FN,5.0,3.0,4.0,1.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2022,T0010,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0001,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2023,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2023,T0001,BAT_FN,5.0,2.0,4.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2023,T0001,BOWL_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2023,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0002,BAT_FN,3.0,1.0,2.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin
+2023,T0002,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0003,BAT_PP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0003,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2023,T0003,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0004,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0005,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2023,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2023,T0005,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2023,T0005,BAT_FN,5.0,2.0,3.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2023,T0005,BOWL_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2023,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0006,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0006,BAT_FN,7.0,4.0,6.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2023,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0008,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0008,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2023,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0009,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2023,T0009,BAT_FN,6.0,3.0,4.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin
+2023,T0009,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0010,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2023,T0010,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2023,T0010,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0001,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0001,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0001,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0001,BAT_FN,2.0,0.0,2.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2024,T0001,BOWL_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup"
+2024,T0002,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2024,T0002,BAT_FN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0003,BAT_PP,3.0,1.0,1.0,2.0,2.0,0.0,2.0,2,False,Adequate,False,False,False,True,No Indian Backup
+2024,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0003,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0003,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2024,T0004,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0004,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0004,BAT_FN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2024,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0005,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2024,T0005,BAT_MO,3.0,2.0,3.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0005,BAT_FN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,5,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2024,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0006,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0006,BAT_MO,1.0,1.0,0.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0006,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2024,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0007,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0007,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0007,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin
+2024,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0008,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0008,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0008,BAT_FN,2.0,0.0,1.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin
+2024,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0009,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0009,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure
+2024,T0009,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure"
+2024,T0009,BAT_FN,3.0,1.0,2.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin
+2024,T0009,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0010,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup"
+2024,T0010,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"
+2024,T0010,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup"
+2024,T0010,BAT_FN,2.0,0.0,2.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin
+2024,T0010,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup"

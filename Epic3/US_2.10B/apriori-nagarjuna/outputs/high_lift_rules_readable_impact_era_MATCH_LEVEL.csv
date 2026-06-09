@@ -1,0 +1,21 @@
+Rule_Description,Support_%,Confidence_%,Lift_Score (Apriori),Interpretation
+1+ Anchor Batsman AND 2+ Middle Order Batsmans AND 1+ Middle Overs Bowler -> 3+ Middle Order Batsmans,20.7%,81.2%,2.092,Very strong positive signal
+2+ Middle Order Batsmans AND 2+ Powerplay Batsmans AND 1+ Middle Overs Bowler -> 3+ Middle Order Batsmans,21.3%,70.2%,1.807,Strong positive signal
+3+ Middle Order Batsmans AND 2+ Powerplay Batsmans -> 1+ Anchor Batsman,28.7%,79.4%,1.588,Strong positive signal
+3+ Middle Order Batsmans -> 1+ Anchor Batsman,28.7%,74.0%,1.479,Moderate positive signal
+3+ Middle Order Batsmans -> 1+ Anchor Batsman,28.7%,74.0%,1.479,Moderate positive signal
+1+ Anchor Batsman AND 3+ Middle Order Batsmans -> 1+ Middle Overs Bowler,20.7%,72.2%,1.429,Moderate positive signal
+1+ Anchor Batsman AND 3+ Middle Order Batsmans -> 1+ Middle Overs Bowler,20.7%,72.2%,1.414,Moderate positive signal
+3+ Middle Order Batsmans -> 2+ Powerplay Batsmans,36.2%,93.2%,1.401,Moderate positive signal
+3+ Middle Order Batsmans -> 2+ Powerplay Batsmans,36.2%,93.2%,1.401,Moderate positive signal
+1+ Middle Order Batsman AND 3+ Middle Order Batsmans -> 1+ Finisher,38.8%,100.0%,1.372,Moderate positive signal
+3+ Middle Order Batsmans AND 1+ Middle Overs Bowler -> 1+ Powerplay Batsman,23.4%,100.0%,1.372,Moderate positive signal
+1+ Middle Order Batsman AND 3+ Middle Order Batsmans -> 1+ Powerplay Batsman,38.8%,100.0%,1.372,Moderate positive signal
+3+ Middle Order Batsmans AND 1+ Powerplay Batsman -> 2+ Finishers,38.8%,100.0%,1.372,Moderate positive signal
+3+ Middle Order Batsmans AND 1+ Powerplay Bowler -> 2+ Finishers,25.0%,100.0%,1.372,Moderate positive signal
+3+ Middle Order Batsmans AND 1+ Middle Overs Bowler -> 2+ Finishers,23.4%,100.0%,1.372,Moderate positive signal
+1+ Middle Order Batsman AND 3+ Middle Order Batsmans -> 2+ Finishers,38.8%,100.0%,1.372,Moderate positive signal
+3+ Finishers AND 3+ Middle Order Batsmans -> 1+ Powerplay Batsman,38.3%,100.0%,1.372,Moderate positive signal
+2+ Powerplay Batsmans AND 1+ Middle Overs Bowler -> 1+ Anchor Batsman,38.8%,85.9%,1.242,Moderate positive signal
+2+ Powerplay Batsmans AND 1+ Middle Overs Bowler -> 1+ Anchor Batsman,38.8%,85.9%,1.242,Moderate positive signal
+3+ Powerplay Batsmans -> 4+ Finishers,25.5%,100.0%,1.182,Weak positive signal

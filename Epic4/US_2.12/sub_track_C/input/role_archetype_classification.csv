@@ -1,0 +1,9 @@
+role,median_ipc,ipc_quartile_position,season_count,ipc_variance,ipc_cv,directional_changes,directional_change_pct,stability_level,auction_sensitivity,archetype,reasoning_text
+AR_B,90.9090909090909,High,5,6537.606450872361,0.8149507932069542,3,60.0,Low,Mega-Sensitive,Volatile / Context-Dependent,Low stability (CV indicates volatility) or context-dependent auction behavior (Mega-Sensitive)
+AR_BT,12.307692307692308,Low,5,7947.349731910811,1.6714312766696242,1,20.0,Medium,Stable,Fairly Priced,IPC position Low; stability Medium; no extreme pattern detected
+BAT_AN,13.181818181818182,Low,7,817.1761889577574,0.8289099142426926,2,28.57142857142857,Medium,Mini-Sensitive,Fairly Priced,IPC position Low; stability Medium; no extreme pattern detected
+BAT_FN,17.880833333333335,Mid,12,476.68593483035426,0.76267971447621,3,25.0,Medium,Mini-Sensitive,Fairly Priced,IPC near market median (17.88) with moderate stability (Medium)
+BAT_MO,15.07,Mid,12,66.5408076880784,0.49586664383872076,5,41.66666666666667,Medium,Stable,Fairly Priced,IPC near market median (15.07) with moderate stability (Medium)
+BAT_PP,18.895,Mid,11,926.8980994184236,0.9284304964181553,6,54.54545454545454,Low,Mini-Sensitive,Volatile / Context-Dependent,Low stability (CV indicates volatility) or context-dependent auction behavior (Mini-Sensitive)
+BOWL_MO,58.82352941176471,High,6,5991.833981159869,0.8788745338219766,1,16.666666666666664,Medium,Mini-Sensitive,Fairly Priced,IPC position High; stability Medium; no extreme pattern detected
+BOWL_PP,35.00083333333333,Mid,12,2526.3624409258373,0.9617928675535036,8,66.66666666666666,Low,Mega-Sensitive,Volatile / Context-Dependent,Low stability (CV indicates volatility) or context-dependent auction behavior (Mega-Sensitive)

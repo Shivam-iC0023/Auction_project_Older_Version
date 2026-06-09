@@ -1,0 +1,2 @@
+Model,alpha,RMSE,R2,Directional_Accuracy,l1_ratio,n_neighbors,C,epsilon,max_depth,min_samples_leaf,n_estimators,learning_rate,Source,Evaluation,RMSE_log_PIR
+XGBoost,,1.154691739660778,-0.3127771555320092,0.5421052631578948,,,,,,,,,NormalCV,TimeSeriesSplit,

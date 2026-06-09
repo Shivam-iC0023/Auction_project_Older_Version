@@ -1,0 +1,519 @@
+team_id,team_name,season,role_type,role,count
+T0001,Chennai Super Kings,2014,AR,ALL_ROUNDER,1
+T0001,Chennai Super Kings,2014,BAT,BAT_FN,4
+T0001,Chennai Super Kings,2014,BAT,BAT_MO,2
+T0001,Chennai Super Kings,2014,BAT,BAT_PP,2
+T0001,Chennai Super Kings,2014,BAT,BAT_TL,1
+T0001,Chennai Super Kings,2014,BAT,NO_BAT_ROLE,3
+T0001,Chennai Super Kings,2014,BOWL,BOWL_PP,1
+T0001,Chennai Super Kings,2014,BOWL,NO_BOWL_ROLE,11
+T0001,Chennai Super Kings,2016,AR,ALL_ROUNDER,4
+T0001,Chennai Super Kings,2016,BAT,BAT_FN,4
+T0001,Chennai Super Kings,2016,BAT,NO_BAT_ROLE,4
+T0001,Chennai Super Kings,2016,BOWL,BOWL_DTH,1
+T0001,Chennai Super Kings,2016,BOWL,BOWL_MO,3
+T0001,Chennai Super Kings,2016,BOWL,NO_BOWL_ROLE,4
+T0001,Chennai Super Kings,2020,BAT,NO_BAT_ROLE,1
+T0001,Chennai Super Kings,2020,BOWL,NO_BOWL_ROLE,1
+T0001,Chennai Super Kings,2021,BAT,BAT_FN,2
+T0001,Chennai Super Kings,2021,BAT,BAT_MO,1
+T0001,Chennai Super Kings,2021,BOWL,NO_BOWL_ROLE,3
+T0001,Chennai Super Kings,2022,AR,ALL_ROUNDER,4
+T0001,Chennai Super Kings,2022,BAT,BAT_FN,2
+T0001,Chennai Super Kings,2022,BAT,BAT_MO,2
+T0001,Chennai Super Kings,2022,BAT,BAT_PP,2
+T0001,Chennai Super Kings,2022,BAT,BAT_TL,1
+T0001,Chennai Super Kings,2022,BAT,NO_BAT_ROLE,11
+T0001,Chennai Super Kings,2022,BOWL,BOWL_MO,2
+T0001,Chennai Super Kings,2022,BOWL,BOWL_PP,2
+T0001,Chennai Super Kings,2022,BOWL,NO_BOWL_ROLE,14
+T0001,Chennai Super Kings,2023,BAT,BAT_PP,1
+T0001,Chennai Super Kings,2023,BAT,BAT_TL,1
+T0001,Chennai Super Kings,2023,BAT,NO_BAT_ROLE,1
+T0001,Chennai Super Kings,2023,BOWL,NO_BOWL_ROLE,3
+T0001,Chennai Super Kings,2024,BAT,NO_BAT_ROLE,1
+T0001,Chennai Super Kings,2024,BOWL,NO_BOWL_ROLE,1
+T0001,Chennai Super Kings,2025,AR,ALL_ROUNDER,3
+T0001,Chennai Super Kings,2025,BAT,BAT_AN,1
+T0001,Chennai Super Kings,2025,BAT,BAT_FN,5
+T0001,Chennai Super Kings,2025,BAT,BAT_MO,1
+T0001,Chennai Super Kings,2025,BAT,BAT_PP,4
+T0001,Chennai Super Kings,2025,BAT,NO_BAT_ROLE,4
+T0001,Chennai Super Kings,2025,BOWL,BOWL_MO,2
+T0001,Chennai Super Kings,2025,BOWL,BOWL_PP,1
+T0001,Chennai Super Kings,2025,BOWL,NO_BOWL_ROLE,12
+T0002,Mumbai Indians,2014,AR,ALL_ROUNDER,6
+T0002,Mumbai Indians,2014,BAT,BAT_FN,9
+T0002,Mumbai Indians,2014,BAT,BAT_MO,2
+T0002,Mumbai Indians,2014,BAT,BAT_PP,1
+T0002,Mumbai Indians,2014,BAT,NO_BAT_ROLE,4
+T0002,Mumbai Indians,2014,BOWL,BOWL_MO,4
+T0002,Mumbai Indians,2014,BOWL,BOWL_PP,2
+T0002,Mumbai Indians,2014,BOWL,NO_BOWL_ROLE,10
+T0002,Mumbai Indians,2015,AR,ALL_ROUNDER,1
+T0002,Mumbai Indians,2015,BAT,BAT_FN,1
+T0002,Mumbai Indians,2015,BAT,BAT_PP,2
+T0002,Mumbai Indians,2015,BAT,NO_BAT_ROLE,3
+T0002,Mumbai Indians,2015,BOWL,NO_BOWL_ROLE,6
+T0002,Mumbai Indians,2016,AR,ALL_ROUNDER,2
+T0002,Mumbai Indians,2016,BAT,BAT_AN,1
+T0002,Mumbai Indians,2016,BAT,BAT_FN,2
+T0002,Mumbai Indians,2016,BAT,NO_BAT_ROLE,3
+T0002,Mumbai Indians,2016,BOWL,BOWL_MO,1
+T0002,Mumbai Indians,2016,BOWL,BOWL_PP,1
+T0002,Mumbai Indians,2016,BOWL,NO_BOWL_ROLE,4
+T0002,Mumbai Indians,2017,AR,ALL_ROUNDER,1
+T0002,Mumbai Indians,2017,BAT,NO_BAT_ROLE,2
+T0002,Mumbai Indians,2017,BOWL,BOWL_MO,1
+T0002,Mumbai Indians,2017,BOWL,NO_BOWL_ROLE,1
+T0002,Mumbai Indians,2018,AR,ALL_ROUNDER,6
+T0002,Mumbai Indians,2018,BAT,BAT_AN,2
+T0002,Mumbai Indians,2018,BAT,BAT_FN,5
+T0002,Mumbai Indians,2018,BAT,BAT_MO,1
+T0002,Mumbai Indians,2018,BAT,BAT_PP,1
+T0002,Mumbai Indians,2018,BAT,NO_BAT_ROLE,7
+T0002,Mumbai Indians,2018,BOWL,BOWL_MO,4
+T0002,Mumbai Indians,2018,BOWL,BOWL_PP,2
+T0002,Mumbai Indians,2018,BOWL,NO_BOWL_ROLE,10
+T0002,Mumbai Indians,2021,BAT,BAT_FN,1
+T0002,Mumbai Indians,2021,BOWL,NO_BOWL_ROLE,1
+T0002,Mumbai Indians,2022,AR,ALL_ROUNDER,5
+T0002,Mumbai Indians,2022,BAT,BAT_AN,1
+T0002,Mumbai Indians,2022,BAT,BAT_FN,6
+T0002,Mumbai Indians,2022,BAT,BAT_PP,2
+T0002,Mumbai Indians,2022,BAT,BAT_TL,1
+T0002,Mumbai Indians,2022,BAT,NO_BAT_ROLE,5
+T0002,Mumbai Indians,2022,BOWL,BOWL_MO,3
+T0002,Mumbai Indians,2022,BOWL,BOWL_PP,2
+T0002,Mumbai Indians,2022,BOWL,NO_BOWL_ROLE,10
+T0002,Mumbai Indians,2023,BAT,BAT_FN,2
+T0002,Mumbai Indians,2023,BAT,BAT_PP,1
+T0002,Mumbai Indians,2023,BAT,NO_BAT_ROLE,2
+T0002,Mumbai Indians,2023,BOWL,NO_BOWL_ROLE,5
+T0002,Mumbai Indians,2024,AR,ALL_ROUNDER,1
+T0002,Mumbai Indians,2024,BAT,BAT_FN,1
+T0002,Mumbai Indians,2024,BAT,NO_BAT_ROLE,1
+T0002,Mumbai Indians,2024,BOWL,BOWL_PP,1
+T0002,Mumbai Indians,2024,BOWL,NO_BOWL_ROLE,1
+T0002,Mumbai Indians,2025,AR,ALL_ROUNDER,2
+T0002,Mumbai Indians,2025,BAT,BAT_FN,6
+T0002,Mumbai Indians,2025,BAT,BAT_MO,2
+T0002,Mumbai Indians,2025,BAT,BAT_TL,2
+T0002,Mumbai Indians,2025,BAT,NO_BAT_ROLE,4
+T0002,Mumbai Indians,2025,BOWL,BOWL_MO,2
+T0002,Mumbai Indians,2025,BOWL,NO_BOWL_ROLE,12
+T0003,Kolkata Knight Riders,2014,AR,ALL_ROUNDER,6
+T0003,Kolkata Knight Riders,2014,BAT,BAT_AN,2
+T0003,Kolkata Knight Riders,2014,BAT,BAT_FN,6
+T0003,Kolkata Knight Riders,2014,BAT,BAT_MO,3
+T0003,Kolkata Knight Riders,2014,BAT,BAT_PP,1
+T0003,Kolkata Knight Riders,2014,BAT,NO_BAT_ROLE,4
+T0003,Kolkata Knight Riders,2014,BOWL,BOWL_MO,6
+T0003,Kolkata Knight Riders,2014,BOWL,NO_BOWL_ROLE,10
+T0003,Kolkata Knight Riders,2016,AR,ALL_ROUNDER,1
+T0003,Kolkata Knight Riders,2016,BAT,BAT_FN,1
+T0003,Kolkata Knight Riders,2016,BAT,BAT_TL,1
+T0003,Kolkata Knight Riders,2016,BAT,NO_BAT_ROLE,3
+T0003,Kolkata Knight Riders,2016,BOWL,BOWL_MO,1
+T0003,Kolkata Knight Riders,2016,BOWL,NO_BOWL_ROLE,4
+T0003,Kolkata Knight Riders,2017,AR,ALL_ROUNDER,1
+T0003,Kolkata Knight Riders,2017,BAT,BAT_FN,2
+T0003,Kolkata Knight Riders,2017,BOWL,BOWL_DTH,1
+T0003,Kolkata Knight Riders,2017,BOWL,NO_BOWL_ROLE,1
+T0003,Kolkata Knight Riders,2018,AR,ALL_ROUNDER,7
+T0003,Kolkata Knight Riders,2018,BAT,BAT_AN,1
+T0003,Kolkata Knight Riders,2018,BAT,BAT_FN,7
+T0003,Kolkata Knight Riders,2018,BAT,BAT_MO,1
+T0003,Kolkata Knight Riders,2018,BAT,BAT_PP,3
+T0003,Kolkata Knight Riders,2018,BAT,BAT_TL,1
+T0003,Kolkata Knight Riders,2018,BAT,NO_BAT_ROLE,4
+T0003,Kolkata Knight Riders,2018,BOWL,BOWL_MO,4
+T0003,Kolkata Knight Riders,2018,BOWL,BOWL_PP,3
+T0003,Kolkata Knight Riders,2018,BOWL,NO_BOWL_ROLE,10
+T0003,Kolkata Knight Riders,2020,BAT,BAT_AN,1
+T0003,Kolkata Knight Riders,2020,BAT,BAT_FN,1
+T0003,Kolkata Knight Riders,2020,BAT,NO_BAT_ROLE,2
+T0003,Kolkata Knight Riders,2020,BOWL,NO_BOWL_ROLE,4
+T0003,Kolkata Knight Riders,2021,BAT,NO_BAT_ROLE,1
+T0003,Kolkata Knight Riders,2021,BOWL,NO_BOWL_ROLE,1
+T0003,Kolkata Knight Riders,2022,AR,ALL_ROUNDER,3
+T0003,Kolkata Knight Riders,2022,BAT,BAT_AN,1
+T0003,Kolkata Knight Riders,2022,BAT,BAT_FN,9
+T0003,Kolkata Knight Riders,2022,BAT,BAT_MO,2
+T0003,Kolkata Knight Riders,2022,BAT,BAT_PP,1
+T0003,Kolkata Knight Riders,2022,BAT,BAT_TL,1
+T0003,Kolkata Knight Riders,2022,BAT,NO_BAT_ROLE,2
+T0003,Kolkata Knight Riders,2022,BOWL,BOWL_DTH,1
+T0003,Kolkata Knight Riders,2022,BOWL,BOWL_MO,2
+T0003,Kolkata Knight Riders,2022,BOWL,NO_BOWL_ROLE,13
+T0003,Kolkata Knight Riders,2023,BAT,BAT_MO,1
+T0003,Kolkata Knight Riders,2023,BAT,NO_BAT_ROLE,1
+T0003,Kolkata Knight Riders,2023,BOWL,NO_BOWL_ROLE,2
+T0003,Kolkata Knight Riders,2024,AR,ALL_ROUNDER,2
+T0003,Kolkata Knight Riders,2024,BAT,BAT_FN,3
+T0003,Kolkata Knight Riders,2024,BOWL,BOWL_DTH,1
+T0003,Kolkata Knight Riders,2024,BOWL,BOWL_PP,1
+T0003,Kolkata Knight Riders,2024,BOWL,NO_BOWL_ROLE,1
+T0003,Kolkata Knight Riders,2025,AR,ALL_ROUNDER,2
+T0003,Kolkata Knight Riders,2025,BAT,BAT_FN,2
+T0003,Kolkata Knight Riders,2025,BAT,BAT_MO,6
+T0003,Kolkata Knight Riders,2025,BAT,BAT_PP,1
+T0003,Kolkata Knight Riders,2025,BAT,BAT_TL,1
+T0003,Kolkata Knight Riders,2025,BAT,NO_BAT_ROLE,3
+T0003,Kolkata Knight Riders,2025,BOWL,BOWL_MO,2
+T0003,Kolkata Knight Riders,2025,BOWL,NO_BOWL_ROLE,11
+T0004,Royal Challengers Bengaluru,2014,BAT,BAT_AN,1
+T0004,Royal Challengers Bengaluru,2014,BAT,BAT_FN,2
+T0004,Royal Challengers Bengaluru,2014,BAT,BAT_MO,1
+T0004,Royal Challengers Bengaluru,2014,BAT,BAT_PP,1
+T0004,Royal Challengers Bengaluru,2014,BAT,BAT_TL,2
+T0004,Royal Challengers Bengaluru,2014,BAT,NO_BAT_ROLE,7
+T0004,Royal Challengers Bengaluru,2014,BOWL,NO_BOWL_ROLE,14
+T0004,Royal Challengers Bengaluru,2015,AR,ALL_ROUNDER,2
+T0004,Royal Challengers Bengaluru,2015,BAT,BAT_MO,2
+T0004,Royal Challengers Bengaluru,2015,BOWL,BOWL_MO,2
+T0004,Royal Challengers Bengaluru,2016,BAT,BAT_MO,1
+T0004,Royal Challengers Bengaluru,2016,BAT,NO_BAT_ROLE,3
+T0004,Royal Challengers Bengaluru,2016,BOWL,NO_BOWL_ROLE,4
+T0004,Royal Challengers Bengaluru,2017,AR,ALL_ROUNDER,1
+T0004,Royal Challengers Bengaluru,2017,BAT,BAT_FN,1
+T0004,Royal Challengers Bengaluru,2017,BAT,BAT_PP,1
+T0004,Royal Challengers Bengaluru,2017,BOWL,BOWL_MO,1
+T0004,Royal Challengers Bengaluru,2017,BOWL,NO_BOWL_ROLE,1
+T0004,Royal Challengers Bengaluru,2018,AR,ALL_ROUNDER,3
+T0004,Royal Challengers Bengaluru,2018,BAT,BAT_FN,3
+T0004,Royal Challengers Bengaluru,2018,BAT,BAT_MO,1
+T0004,Royal Challengers Bengaluru,2018,BAT,BAT_PP,3
+T0004,Royal Challengers Bengaluru,2018,BAT,NO_BAT_ROLE,6
+T0004,Royal Challengers Bengaluru,2018,BOWL,BOWL_MO,2
+T0004,Royal Challengers Bengaluru,2018,BOWL,BOWL_PP,1
+T0004,Royal Challengers Bengaluru,2018,BOWL,NO_BOWL_ROLE,10
+T0004,Royal Challengers Bengaluru,2019,BAT,BAT_FN,1
+T0004,Royal Challengers Bengaluru,2019,BAT,BAT_MO,1
+T0004,Royal Challengers Bengaluru,2019,BAT,NO_BAT_ROLE,1
+T0004,Royal Challengers Bengaluru,2019,BOWL,NO_BOWL_ROLE,3
+T0004,Royal Challengers Bengaluru,2020,AR,ALL_ROUNDER,2
+T0004,Royal Challengers Bengaluru,2020,BAT,BAT_FN,2
+T0004,Royal Challengers Bengaluru,2020,BAT,BAT_MO,1
+T0004,Royal Challengers Bengaluru,2020,BAT,NO_BAT_ROLE,1
+T0004,Royal Challengers Bengaluru,2020,BOWL,BOWL_DTH,1
+T0004,Royal Challengers Bengaluru,2020,BOWL,BOWL_MO,1
+T0004,Royal Challengers Bengaluru,2020,BOWL,NO_BOWL_ROLE,2
+T0004,Royal Challengers Bengaluru,2021,AR,ALL_ROUNDER,3
+T0004,Royal Challengers Bengaluru,2021,BAT,BAT_FN,1
+T0004,Royal Challengers Bengaluru,2021,BAT,BAT_MO,2
+T0004,Royal Challengers Bengaluru,2021,BAT,NO_BAT_ROLE,2
+T0004,Royal Challengers Bengaluru,2021,BOWL,BOWL_DTH,1
+T0004,Royal Challengers Bengaluru,2021,BOWL,BOWL_MO,2
+T0004,Royal Challengers Bengaluru,2021,BOWL,NO_BOWL_ROLE,2
+T0004,Royal Challengers Bengaluru,2022,AR,ALL_ROUNDER,6
+T0004,Royal Challengers Bengaluru,2022,BAT,BAT_FN,8
+T0004,Royal Challengers Bengaluru,2022,BAT,BAT_MO,1
+T0004,Royal Challengers Bengaluru,2022,BAT,BAT_PP,1
+T0004,Royal Challengers Bengaluru,2022,BAT,BAT_TL,1
+T0004,Royal Challengers Bengaluru,2022,BAT,NO_BAT_ROLE,3
+T0004,Royal Challengers Bengaluru,2022,BOWL,BOWL_MO,4
+T0004,Royal Challengers Bengaluru,2022,BOWL,BOWL_PP,2
+T0004,Royal Challengers Bengaluru,2022,BOWL,NO_BOWL_ROLE,8
+T0004,Royal Challengers Bengaluru,2023,BAT,NO_BAT_ROLE,1
+T0004,Royal Challengers Bengaluru,2023,BOWL,NO_BOWL_ROLE,1
+T0004,Royal Challengers Bengaluru,2024,AR,ALL_ROUNDER,1
+T0004,Royal Challengers Bengaluru,2024,BAT,BAT_TL,1
+T0004,Royal Challengers Bengaluru,2024,BAT,NO_BAT_ROLE,2
+T0004,Royal Challengers Bengaluru,2024,BOWL,BOWL_MO,1
+T0004,Royal Challengers Bengaluru,2024,BOWL,NO_BOWL_ROLE,2
+T0004,Royal Challengers Bengaluru,2025,AR,ALL_ROUNDER,2
+T0004,Royal Challengers Bengaluru,2025,BAT,BAT_FN,4
+T0004,Royal Challengers Bengaluru,2025,BAT,BAT_MO,1
+T0004,Royal Challengers Bengaluru,2025,BAT,BAT_PP,1
+T0004,Royal Challengers Bengaluru,2025,BAT,BAT_TL,1
+T0004,Royal Challengers Bengaluru,2025,BAT,NO_BAT_ROLE,6
+T0004,Royal Challengers Bengaluru,2025,BOWL,BOWL_MO,2
+T0004,Royal Challengers Bengaluru,2025,BOWL,NO_BOWL_ROLE,11
+T0005,Rajasthan Royals,2014,AR,ALL_ROUNDER,2
+T0005,Rajasthan Royals,2014,BAT,BAT_FN,5
+T0005,Rajasthan Royals,2014,BAT,BAT_MO,1
+T0005,Rajasthan Royals,2014,BAT,NO_BAT_ROLE,2
+T0005,Rajasthan Royals,2014,BOWL,BOWL_DTH,1
+T0005,Rajasthan Royals,2014,BOWL,BOWL_PP,1
+T0005,Rajasthan Royals,2014,BOWL,NO_BOWL_ROLE,6
+T0005,Rajasthan Royals,2015,BAT,NO_BAT_ROLE,1
+T0005,Rajasthan Royals,2015,BOWL,NO_BOWL_ROLE,1
+T0005,Rajasthan Royals,2016,AR,ALL_ROUNDER,8
+T0005,Rajasthan Royals,2016,BAT,BAT_FN,8
+T0005,Rajasthan Royals,2016,BAT,BAT_MO,5
+T0005,Rajasthan Royals,2016,BAT,BAT_TL,1
+T0005,Rajasthan Royals,2016,BOWL,BOWL_DTH,1
+T0005,Rajasthan Royals,2016,BOWL,BOWL_MO,3
+T0005,Rajasthan Royals,2016,BOWL,BOWL_PP,4
+T0005,Rajasthan Royals,2016,BOWL,NO_BOWL_ROLE,6
+T0005,Rajasthan Royals,2017,BAT,BAT_FN,2
+T0005,Rajasthan Royals,2017,BOWL,NO_BOWL_ROLE,2
+T0005,Rajasthan Royals,2019,BAT,BAT_FN,1
+T0005,Rajasthan Royals,2019,BAT,NO_BAT_ROLE,1
+T0005,Rajasthan Royals,2019,BOWL,NO_BOWL_ROLE,2
+T0005,Rajasthan Royals,2020,BAT,BAT_FN,1
+T0005,Rajasthan Royals,2020,BAT,NO_BAT_ROLE,2
+T0005,Rajasthan Royals,2020,BOWL,NO_BOWL_ROLE,3
+T0005,Rajasthan Royals,2021,AR,ALL_ROUNDER,1
+T0005,Rajasthan Royals,2021,BAT,BAT_AN,1
+T0005,Rajasthan Royals,2021,BAT,BAT_FN,1
+T0005,Rajasthan Royals,2021,BAT,NO_BAT_ROLE,1
+T0005,Rajasthan Royals,2021,BOWL,BOWL_MO,1
+T0005,Rajasthan Royals,2021,BOWL,NO_BOWL_ROLE,2
+T0005,Rajasthan Royals,2022,AR,ALL_ROUNDER,6
+T0005,Rajasthan Royals,2022,BAT,BAT_FN,6
+T0005,Rajasthan Royals,2022,BAT,BAT_MO,5
+T0005,Rajasthan Royals,2022,BAT,BAT_PP,1
+T0005,Rajasthan Royals,2022,BAT,NO_BAT_ROLE,7
+T0005,Rajasthan Royals,2022,BOWL,BOWL_DTH,1
+T0005,Rajasthan Royals,2022,BOWL,BOWL_MO,5
+T0005,Rajasthan Royals,2022,BOWL,NO_BOWL_ROLE,13
+T0005,Rajasthan Royals,2025,AR,ALL_ROUNDER,1
+T0005,Rajasthan Royals,2025,BAT,BAT_AN,1
+T0005,Rajasthan Royals,2025,BAT,BAT_FN,5
+T0005,Rajasthan Royals,2025,BAT,NO_BAT_ROLE,6
+T0005,Rajasthan Royals,2025,BOWL,BOWL_MO,1
+T0005,Rajasthan Royals,2025,BOWL,NO_BOWL_ROLE,11
+T0006,Delhi Capitals,2014,AR,ALL_ROUNDER,4
+T0006,Delhi Capitals,2014,BAT,BAT_AN,1
+T0006,Delhi Capitals,2014,BAT,BAT_FN,5
+T0006,Delhi Capitals,2014,BAT,BAT_MO,3
+T0006,Delhi Capitals,2014,BAT,BAT_PP,2
+T0006,Delhi Capitals,2014,BAT,BAT_TL,1
+T0006,Delhi Capitals,2014,BAT,NO_BAT_ROLE,5
+T0006,Delhi Capitals,2014,BOWL,BOWL_MO,2
+T0006,Delhi Capitals,2014,BOWL,BOWL_PP,1
+T0006,Delhi Capitals,2014,BOWL,NO_BOWL_ROLE,14
+T0006,Delhi Capitals,2015,AR,ALL_ROUNDER,1
+T0006,Delhi Capitals,2015,BAT,BAT_MO,1
+T0006,Delhi Capitals,2015,BAT,BAT_PP,1
+T0006,Delhi Capitals,2015,BAT,NO_BAT_ROLE,6
+T0006,Delhi Capitals,2015,BOWL,BOWL_MO,1
+T0006,Delhi Capitals,2015,BOWL,NO_BOWL_ROLE,7
+T0006,Delhi Capitals,2016,AR,ALL_ROUNDER,1
+T0006,Delhi Capitals,2016,BAT,BAT_AN,1
+T0006,Delhi Capitals,2016,BAT,BAT_MO,1
+T0006,Delhi Capitals,2016,BAT,BAT_TL,1
+T0006,Delhi Capitals,2016,BAT,NO_BAT_ROLE,1
+T0006,Delhi Capitals,2016,BOWL,BOWL_MO,1
+T0006,Delhi Capitals,2016,BOWL,NO_BOWL_ROLE,3
+T0006,Delhi Capitals,2017,AR,ALL_ROUNDER,2
+T0006,Delhi Capitals,2017,BAT,BAT_FN,3
+T0006,Delhi Capitals,2017,BAT,BAT_MO,1
+T0006,Delhi Capitals,2017,BOWL,BOWL_MO,2
+T0006,Delhi Capitals,2017,BOWL,NO_BOWL_ROLE,2
+T0006,Delhi Capitals,2018,AR,ALL_ROUNDER,2
+T0006,Delhi Capitals,2018,BAT,BAT_FN,2
+T0006,Delhi Capitals,2018,BAT,BAT_MO,3
+T0006,Delhi Capitals,2018,BAT,BAT_PP,1
+T0006,Delhi Capitals,2018,BAT,BAT_TL,2
+T0006,Delhi Capitals,2018,BAT,NO_BAT_ROLE,8
+T0006,Delhi Capitals,2018,BOWL,BOWL_MO,1
+T0006,Delhi Capitals,2018,BOWL,BOWL_PP,1
+T0006,Delhi Capitals,2018,BOWL,NO_BOWL_ROLE,14
+T0006,Delhi Capitals,2019,BAT,BAT_FN,1
+T0006,Delhi Capitals,2019,BAT,NO_BAT_ROLE,1
+T0006,Delhi Capitals,2019,BOWL,NO_BOWL_ROLE,2
+T0006,Delhi Capitals,2020,AR,ALL_ROUNDER,1
+T0006,Delhi Capitals,2020,BAT,BAT_FN,1
+T0006,Delhi Capitals,2020,BOWL,BOWL_PP,1
+T0006,Delhi Capitals,2022,AR,ALL_ROUNDER,4
+T0006,Delhi Capitals,2022,BAT,BAT_FN,4
+T0006,Delhi Capitals,2022,BAT,BAT_MO,4
+T0006,Delhi Capitals,2022,BAT,BAT_PP,2
+T0006,Delhi Capitals,2022,BAT,NO_BAT_ROLE,3
+T0006,Delhi Capitals,2022,BOWL,BOWL_MO,2
+T0006,Delhi Capitals,2022,BOWL,BOWL_PP,2
+T0006,Delhi Capitals,2022,BOWL,NO_BOWL_ROLE,9
+T0006,Delhi Capitals,2023,BAT,BAT_MO,1
+T0006,Delhi Capitals,2023,BAT,NO_BAT_ROLE,1
+T0006,Delhi Capitals,2023,BOWL,NO_BOWL_ROLE,2
+T0006,Delhi Capitals,2024,BAT,BAT_AN,1
+T0006,Delhi Capitals,2024,BAT,BAT_FN,1
+T0006,Delhi Capitals,2024,BAT,NO_BAT_ROLE,2
+T0006,Delhi Capitals,2024,BOWL,NO_BOWL_ROLE,4
+T0006,Delhi Capitals,2025,BAT,BAT_FN,2
+T0006,Delhi Capitals,2025,BAT,BAT_MO,1
+T0006,Delhi Capitals,2025,BAT,BAT_PP,2
+T0006,Delhi Capitals,2025,BAT,NO_BAT_ROLE,8
+T0006,Delhi Capitals,2025,BOWL,NO_BOWL_ROLE,13
+T0007,Punjab Kings,2014,AR,ALL_ROUNDER,1
+T0007,Punjab Kings,2014,BAT,BAT_AN,1
+T0007,Punjab Kings,2014,BAT,BAT_FN,3
+T0007,Punjab Kings,2014,BAT,BAT_PP,1
+T0007,Punjab Kings,2014,BAT,NO_BAT_ROLE,2
+T0007,Punjab Kings,2014,BOWL,BOWL_MO,1
+T0007,Punjab Kings,2014,BOWL,NO_BOWL_ROLE,6
+T0007,Punjab Kings,2016,BAT,NO_BAT_ROLE,2
+T0007,Punjab Kings,2016,BOWL,NO_BOWL_ROLE,2
+T0007,Punjab Kings,2017,AR,ALL_ROUNDER,1
+T0007,Punjab Kings,2017,BAT,BAT_FN,1
+T0007,Punjab Kings,2017,BAT,NO_BAT_ROLE,2
+T0007,Punjab Kings,2017,BOWL,BOWL_PP,1
+T0007,Punjab Kings,2017,BOWL,NO_BOWL_ROLE,2
+T0007,Punjab Kings,2018,AR,ALL_ROUNDER,3
+T0007,Punjab Kings,2018,BAT,BAT_FN,5
+T0007,Punjab Kings,2018,BAT,BAT_PP,2
+T0007,Punjab Kings,2018,BAT,NO_BAT_ROLE,7
+T0007,Punjab Kings,2018,BOWL,BOWL_MO,3
+T0007,Punjab Kings,2018,BOWL,NO_BOWL_ROLE,11
+T0007,Punjab Kings,2019,AR,ALL_ROUNDER,1
+T0007,Punjab Kings,2019,BAT,BAT_FN,3
+T0007,Punjab Kings,2019,BAT,BAT_MO,2
+T0007,Punjab Kings,2019,BOWL,BOWL_MO,1
+T0007,Punjab Kings,2019,BOWL,NO_BOWL_ROLE,4
+T0007,Punjab Kings,2020,AR,ALL_ROUNDER,2
+T0007,Punjab Kings,2020,BAT,BAT_FN,1
+T0007,Punjab Kings,2020,BAT,NO_BAT_ROLE,4
+T0007,Punjab Kings,2020,BOWL,BOWL_MO,1
+T0007,Punjab Kings,2020,BOWL,BOWL_PP,1
+T0007,Punjab Kings,2020,BOWL,NO_BOWL_ROLE,3
+T0007,Punjab Kings,2021,AR,ALL_ROUNDER,1
+T0007,Punjab Kings,2021,BAT,BAT_FN,3
+T0007,Punjab Kings,2021,BAT,BAT_MO,1
+T0007,Punjab Kings,2021,BAT,NO_BAT_ROLE,2
+T0007,Punjab Kings,2021,BOWL,BOWL_MO,1
+T0007,Punjab Kings,2021,BOWL,NO_BOWL_ROLE,5
+T0007,Punjab Kings,2022,AR,ALL_ROUNDER,3
+T0007,Punjab Kings,2022,BAT,BAT_FN,3
+T0007,Punjab Kings,2022,BAT,BAT_MO,4
+T0007,Punjab Kings,2022,BAT,BAT_PP,1
+T0007,Punjab Kings,2022,BAT,BAT_TL,1
+T0007,Punjab Kings,2022,BAT,NO_BAT_ROLE,7
+T0007,Punjab Kings,2022,BOWL,BOWL_MO,3
+T0007,Punjab Kings,2022,BOWL,NO_BOWL_ROLE,13
+T0007,Punjab Kings,2023,BAT,BAT_AN,1
+T0007,Punjab Kings,2023,BAT,BAT_FN,1
+T0007,Punjab Kings,2023,BAT,NO_BAT_ROLE,2
+T0007,Punjab Kings,2023,BOWL,NO_BOWL_ROLE,4
+T0007,Punjab Kings,2025,AR,ALL_ROUNDER,3
+T0007,Punjab Kings,2025,BAT,BAT_FN,5
+T0007,Punjab Kings,2025,BAT,BAT_MO,2
+T0007,Punjab Kings,2025,BAT,BAT_PP,1
+T0007,Punjab Kings,2025,BAT,BAT_TL,1
+T0007,Punjab Kings,2025,BAT,NO_BAT_ROLE,2
+T0007,Punjab Kings,2025,BOWL,BOWL_MO,3
+T0007,Punjab Kings,2025,BOWL,NO_BOWL_ROLE,8
+T0008,Sunrisers Hyderabad,2014,AR,ALL_ROUNDER,5
+T0008,Sunrisers Hyderabad,2014,BAT,BAT_FN,4
+T0008,Sunrisers Hyderabad,2014,BAT,BAT_MO,2
+T0008,Sunrisers Hyderabad,2014,BAT,BAT_PP,3
+T0008,Sunrisers Hyderabad,2014,BAT,NO_BAT_ROLE,4
+T0008,Sunrisers Hyderabad,2014,BOWL,BOWL_MO,4
+T0008,Sunrisers Hyderabad,2014,BOWL,BOWL_PP,1
+T0008,Sunrisers Hyderabad,2014,BOWL,NO_BOWL_ROLE,8
+T0008,Sunrisers Hyderabad,2015,AR,ALL_ROUNDER,1
+T0008,Sunrisers Hyderabad,2015,BAT,BAT_FN,1
+T0008,Sunrisers Hyderabad,2015,BAT,BAT_PP,1
+T0008,Sunrisers Hyderabad,2015,BAT,NO_BAT_ROLE,2
+T0008,Sunrisers Hyderabad,2015,BOWL,BOWL_MO,1
+T0008,Sunrisers Hyderabad,2015,BOWL,NO_BOWL_ROLE,3
+T0008,Sunrisers Hyderabad,2016,AR,ALL_ROUNDER,1
+T0008,Sunrisers Hyderabad,2016,BAT,BAT_FN,2
+T0008,Sunrisers Hyderabad,2016,BAT,NO_BAT_ROLE,2
+T0008,Sunrisers Hyderabad,2016,BOWL,BOWL_DTH,1
+T0008,Sunrisers Hyderabad,2016,BOWL,NO_BOWL_ROLE,3
+T0008,Sunrisers Hyderabad,2017,AR,ALL_ROUNDER,1
+T0008,Sunrisers Hyderabad,2017,BAT,BAT_FN,2
+T0008,Sunrisers Hyderabad,2017,BAT,BAT_MO,1
+T0008,Sunrisers Hyderabad,2017,BAT,BAT_PP,1
+T0008,Sunrisers Hyderabad,2017,BAT,NO_BAT_ROLE,1
+T0008,Sunrisers Hyderabad,2017,BOWL,BOWL_MO,1
+T0008,Sunrisers Hyderabad,2017,BOWL,NO_BOWL_ROLE,4
+T0008,Sunrisers Hyderabad,2018,AR,ALL_ROUNDER,6
+T0008,Sunrisers Hyderabad,2018,BAT,BAT_AN,1
+T0008,Sunrisers Hyderabad,2018,BAT,BAT_FN,9
+T0008,Sunrisers Hyderabad,2018,BAT,BAT_MO,1
+T0008,Sunrisers Hyderabad,2018,BAT,BAT_PP,2
+T0008,Sunrisers Hyderabad,2018,BAT,NO_BAT_ROLE,5
+T0008,Sunrisers Hyderabad,2018,BOWL,BOWL_MO,6
+T0008,Sunrisers Hyderabad,2018,BOWL,NO_BOWL_ROLE,12
+T0008,Sunrisers Hyderabad,2019,BAT,BAT_FN,1
+T0008,Sunrisers Hyderabad,2019,BAT,BAT_PP,1
+T0008,Sunrisers Hyderabad,2019,BOWL,NO_BOWL_ROLE,2
+T0008,Sunrisers Hyderabad,2020,BAT,BAT_FN,1
+T0008,Sunrisers Hyderabad,2020,BOWL,NO_BOWL_ROLE,1
+T0008,Sunrisers Hyderabad,2021,BAT,NO_BAT_ROLE,1
+T0008,Sunrisers Hyderabad,2021,BOWL,NO_BOWL_ROLE,1
+T0008,Sunrisers Hyderabad,2022,AR,ALL_ROUNDER,4
+T0008,Sunrisers Hyderabad,2022,BAT,BAT_AN,1
+T0008,Sunrisers Hyderabad,2022,BAT,BAT_FN,3
+T0008,Sunrisers Hyderabad,2022,BAT,BAT_MO,2
+T0008,Sunrisers Hyderabad,2022,BAT,BAT_PP,5
+T0008,Sunrisers Hyderabad,2022,BAT,NO_BAT_ROLE,9
+T0008,Sunrisers Hyderabad,2022,BOWL,BOWL_DTH,1
+T0008,Sunrisers Hyderabad,2022,BOWL,BOWL_MO,2
+T0008,Sunrisers Hyderabad,2022,BOWL,BOWL_PP,1
+T0008,Sunrisers Hyderabad,2022,BOWL,NO_BOWL_ROLE,16
+T0008,Sunrisers Hyderabad,2023,BAT,NO_BAT_ROLE,4
+T0008,Sunrisers Hyderabad,2023,BOWL,NO_BOWL_ROLE,4
+T0008,Sunrisers Hyderabad,2024,BAT,NO_BAT_ROLE,2
+T0008,Sunrisers Hyderabad,2024,BOWL,NO_BOWL_ROLE,2
+T0008,Sunrisers Hyderabad,2025,AR,ALL_ROUNDER,5
+T0008,Sunrisers Hyderabad,2025,BAT,BAT_AN,1
+T0008,Sunrisers Hyderabad,2025,BAT,BAT_FN,4
+T0008,Sunrisers Hyderabad,2025,BAT,BAT_MO,1
+T0008,Sunrisers Hyderabad,2025,BAT,BAT_PP,1
+T0008,Sunrisers Hyderabad,2025,BAT,BAT_TL,1
+T0008,Sunrisers Hyderabad,2025,BAT,NO_BAT_ROLE,8
+T0008,Sunrisers Hyderabad,2025,BOWL,BOWL_MO,3
+T0008,Sunrisers Hyderabad,2025,BOWL,BOWL_PP,2
+T0008,Sunrisers Hyderabad,2025,BOWL,NO_BOWL_ROLE,11
+T0009,Gujarat Titans,2024,BAT,NO_BAT_ROLE,2
+T0009,Gujarat Titans,2024,BOWL,NO_BOWL_ROLE,2
+T0009,Gujarat Titans,2025,AR,ALL_ROUNDER,2
+T0009,Gujarat Titans,2025,BAT,BAT_FN,6
+T0009,Gujarat Titans,2025,BAT,BAT_MO,1
+T0009,Gujarat Titans,2025,BAT,NO_BAT_ROLE,8
+T0009,Gujarat Titans,2025,BOWL,BOWL_MO,2
+T0009,Gujarat Titans,2025,BOWL,NO_BOWL_ROLE,13
+T0010,Lucknow Super Giants,2023,BAT,BAT_MO,1
+T0010,Lucknow Super Giants,2023,BAT,NO_BAT_ROLE,1
+T0010,Lucknow Super Giants,2023,BOWL,NO_BOWL_ROLE,2
+T0010,Lucknow Super Giants,2024,AR,ALL_ROUNDER,1
+T0010,Lucknow Super Giants,2024,BAT,BAT_FN,1
+T0010,Lucknow Super Giants,2024,BOWL,BOWL_PP,1
+T0010,Lucknow Super Giants,2025,AR,ALL_ROUNDER,3
+T0010,Lucknow Super Giants,2025,BAT,BAT_AN,2
+T0010,Lucknow Super Giants,2025,BAT,BAT_FN,2
+T0010,Lucknow Super Giants,2025,BAT,BAT_PP,1
+T0010,Lucknow Super Giants,2025,BAT,NO_BAT_ROLE,8
+T0010,Lucknow Super Giants,2025,BOWL,BOWL_MO,2
+T0010,Lucknow Super Giants,2025,BOWL,BOWL_PP,1
+T0010,Lucknow Super Giants,2025,BOWL,NO_BOWL_ROLE,10
+T0012,Gujarat Lions,2017,BAT,NO_BAT_ROLE,2
+T0012,Gujarat Lions,2017,BOWL,NO_BOWL_ROLE,2
+T0012,Gujarat Lions,2018,AR,ALL_ROUNDER,2
+T0012,Gujarat Lions,2018,BAT,BAT_FN,4
+T0012,Gujarat Lions,2018,BAT,BAT_MO,3
+T0012,Gujarat Lions,2018,BAT,BAT_PP,2
+T0012,Gujarat Lions,2018,BAT,BAT_TL,1
+T0012,Gujarat Lions,2018,BAT,NO_BAT_ROLE,1
+T0012,Gujarat Lions,2018,BOWL,BOWL_DTH,1
+T0012,Gujarat Lions,2018,BOWL,BOWL_MO,1
+T0012,Gujarat Lions,2018,BOWL,NO_BOWL_ROLE,9
+T0013,Kochi Tuskers Kerala,2014,BAT,NO_BAT_ROLE,1
+T0013,Kochi Tuskers Kerala,2014,BOWL,NO_BOWL_ROLE,1
+T0014,Pune Warriors India,2014,AR,ALL_ROUNDER,1
+T0014,Pune Warriors India,2014,BAT,BAT_AN,1
+T0014,Pune Warriors India,2014,BAT,BAT_FN,5
+T0014,Pune Warriors India,2014,BAT,BAT_MO,1
+T0014,Pune Warriors India,2014,BAT,BAT_PP,2
+T0014,Pune Warriors India,2014,BAT,NO_BAT_ROLE,6
+T0014,Pune Warriors India,2014,BOWL,BOWL_MO,1
+T0014,Pune Warriors India,2014,BOWL,NO_BOWL_ROLE,14
+T0014,Pune Warriors India,2016,BAT,BAT_FN,1
+T0014,Pune Warriors India,2016,BOWL,NO_BOWL_ROLE,1
+T0015,Rising Pune Supergiant,2017,BAT,NO_BAT_ROLE,1
+T0015,Rising Pune Supergiant,2017,BOWL,NO_BOWL_ROLE,1
+T0015,Rising Pune Supergiant,2018,AR,ALL_ROUNDER,6
+T0015,Rising Pune Supergiant,2018,BAT,BAT_AN,1
+T0015,Rising Pune Supergiant,2018,BAT,BAT_FN,6
+T0015,Rising Pune Supergiant,2018,BAT,BAT_MO,3
+T0015,Rising Pune Supergiant,2018,BAT,BAT_PP,2
+T0015,Rising Pune Supergiant,2018,BAT,NO_BAT_ROLE,3
+T0015,Rising Pune Supergiant,2018,BOWL,BOWL_DTH,1
+T0015,Rising Pune Supergiant,2018,BOWL,BOWL_MO,4
+T0015,Rising Pune Supergiant,2018,BOWL,BOWL_PP,1
+T0015,Rising Pune Supergiant,2018,BOWL,NO_BOWL_ROLE,9

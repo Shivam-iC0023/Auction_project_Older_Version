@@ -1,0 +1,556 @@
+season,team_id,role,player_count,low_confidence_players,indian_count,overseas_count,reliable_count,reliable_indian_count,reliable_overseas_count,ideal_count,critical_flag,coverage_status,missing_flag,thin_flag,spof_flag,no_indian_backup_flag,gap_reason,coverage_penalty,match_impact_weight,structural_risk,indian_scarcity_tier,scarcity_risk,risk_flag,constraint_risk,severity_score,severity_rank_within_team,severity_pct,severity_category
+2008,T0001,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Medium Risk,1.0,11.0,2.0,0.5,Important
+2008,T0001,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2008,T0001,BAT_MO,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,4.0,1.0,Optional
+2008,T0001,BAT_FN,5.0,5.0,3.0,2.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.8,Optional
+2008,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.2,Critical
+2008,T0002,BAT_PP,5.0,5.0,3.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Medium Risk,1.0,11.0,2.0,0.5,Important
+2008,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2008,T0002,BAT_MO,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,4.0,1.0,Optional
+2008,T0002,BAT_FN,4.0,4.0,4.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.8,Optional
+2008,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2008,T0003,BAT_PP,3.0,3.0,1.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Medium Risk,1.0,11.0,3.0,0.6,Important
+2008,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.4,Important
+2008,T0003,BAT_MO,1.0,1.0,0.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,5.0,1.0,Optional
+2008,T0003,BAT_FN,6.0,6.0,6.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,4.0,0.8,Optional
+2008,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2008,T0004,BAT_PP,5.0,5.0,3.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.7,Optional
+2008,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.4,Important
+2008,T0004,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,4.0,1.0,Optional
+2008,T0004,BAT_FN,6.0,6.0,4.0,2.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.7,Optional
+2008,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2008,T0005,BAT_PP,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.7,Optional
+2008,T0005,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.4,Important
+2008,T0005,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,4.0,1.0,Optional
+2008,T0005,BAT_FN,6.0,6.0,4.0,2.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.7,Optional
+2008,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2008,T0006,BAT_PP,2.0,2.0,2.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.7,Optional
+2008,T0006,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Medium Risk,1.0,12.0,2.0,0.4,Important
+2008,T0006,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,4.0,1.0,Optional
+2008,T0006,BAT_FN,6.0,6.0,5.0,1.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.7,Optional
+2008,T0006,BOWL_MO,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2008,T0007,BAT_PP,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.7,Optional
+2008,T0007,BAT_AN,3.0,3.0,0.0,3.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Medium Risk,1.0,12.0,2.0,0.4,Important
+2008,T0007,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,4.0,1.0,Optional
+2008,T0007,BAT_FN,9.0,9.0,8.0,1.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.7,Optional
+2008,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2008,T0011,BAT_PP,3.0,3.0,1.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Medium Risk,1.0,11.0,3.0,0.6,Important
+2008,T0011,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Medium Risk,1.0,12.0,2.0,0.4,Important
+2008,T0011,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,5.0,1.0,Optional
+2008,T0011,BAT_FN,4.0,4.0,3.0,1.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,4.0,0.8,Optional
+2008,T0011,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.2,Critical
+2009,T0001,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.67,Optional
+2009,T0001,BAT_FN,6.0,2.0,4.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2009,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.33,Important
+2009,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,4.0,1.0,Optional
+2009,T0002,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Medium Risk,1.0,9.0,2.0,0.5,Important
+2009,T0002,BAT_FN,6.0,2.0,4.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.75,Optional
+2009,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.25,Critical
+2009,T0003,BAT_PP,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Medium Risk,1.0,9.0,2.0,0.62,Optional
+2009,T0003,BAT_AN,2.0,1.0,1.0,1.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,3.0,1.0,Optional
+2009,T0003,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Medium Risk,1.0,9.0,2.0,0.62,Optional
+2009,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2009,T0004,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.67,Optional
+2009,T0004,BAT_MO,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,1.0,Optional
+2009,T0004,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.33,Important
+2009,T0005,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2009,T0005,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.75,Optional
+2009,T0005,BAT_FN,7.0,3.0,4.0,3.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2009,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2009,T0006,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Moderate,2.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2009,T0006,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,2.0,0.67,Optional
+2009,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.33,Important
+2009,T0007,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Medium Risk,1.0,8.0,3.0,1.0,Optional
+2009,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.67,Optional
+2009,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.33,Important
+2009,T0011,BAT_AN,2.0,2.0,2.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.5,Important
+2009,T0011,BAT_MO,3.0,3.0,1.0,2.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Medium Risk,1.0,11.0,3.0,0.75,Optional
+2009,T0011,BAT_FN,5.0,2.0,3.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2009,T0011,BOWL_MO,2.0,2.0,2.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.25,Critical
+2010,T0001,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,3.0,0.75,Optional
+2010,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,4.0,1.0,Optional
+2010,T0001,BAT_FN,4.0,3.0,2.0,2.0,1.0,0.0,1.0,5,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,2.0,0.5,Important
+2010,T0001,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,Low Risk,0.5,13.5,1.0,0.25,Critical
+2010,T0002,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,4.0,0.8,Optional
+2010,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.4,Important
+2010,T0002,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,3.0,0.6,Important
+2010,T0002,BAT_FN,5.0,3.0,3.0,2.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2010,T0002,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,Low Risk,0.5,13.5,1.0,0.2,Critical
+2010,T0003,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,,0.0,,0.0,7.0,4.0,0.8,Optional
+2010,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.4,Important
+2010,T0003,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,3.0,0.6,Important
+2010,T0003,BAT_FN,2.0,0.0,2.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2010,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.2,Critical
+2010,T0004,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,,0.0,,0.0,7.0,5.0,1.0,Optional
+2010,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.4,Important
+2010,T0004,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,4.0,0.8,Optional
+2010,T0004,BAT_FN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,3.0,0.6,Important
+2010,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.2,Critical
+2010,T0005,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,,0.0,6.0,4.0,0.8,Optional
+2010,T0005,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.4,Important
+2010,T0005,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,3.0,0.6,Important
+2010,T0005,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2010,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,Low Risk,0.5,13.5,1.0,0.2,Critical
+2010,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2010,T0006,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,4.0,1.0,Optional
+2010,T0006,BAT_FN,2.0,2.0,2.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.75,Optional
+2010,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,Low Risk,0.5,13.5,1.0,0.25,Critical
+2010,T0007,BAT_PP,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,4.0,0.9,Optional
+2010,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.4,Important
+2010,T0007,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,3.0,0.6,Important
+2010,T0007,BAT_FN,4.0,3.0,4.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,4.0,0.9,Optional
+2010,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.2,Critical
+2010,T0011,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,,0.0,,0.0,7.0,5.0,1.0,Optional
+2010,T0011,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.4,Important
+2010,T0011,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,3.0,0.6,Important
+2010,T0011,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,4.0,0.8,Optional
+2010,T0011,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.2,Critical
+2011,T0001,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,1.0,0.25,Critical
+2011,T0001,BAT_AN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,3.0,0.88,Optional
+2011,T0001,BAT_FN,3.0,0.0,1.0,2.0,3.0,1.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,2.0,0.5,Important
+2011,T0001,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,3,2,Moderate,2.0,Low Risk,0.5,4.5,3.0,0.88,Optional
+2011,T0002,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.67,Optional
+2011,T0002,BAT_FN,5.0,1.0,3.0,2.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2011,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.33,Important
+2011,T0003,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,3.0,1.0,Optional
+2011,T0003,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,2.0,0.67,Optional
+2011,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.33,Important
+2011,T0004,BAT_PP,3.0,2.0,1.0,2.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,0.6,Important
+2011,T0004,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.4,Important
+2011,T0004,BAT_MO,3.0,2.0,2.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,4.0,0.8,Optional
+2011,T0004,BAT_FN,7.0,3.0,5.0,2.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2011,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2011,T0005,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,3.0,0.6,Important
+2011,T0005,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.4,Important
+2011,T0005,BAT_MO,3.0,3.0,3.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,4.0,0.8,Optional
+2011,T0005,BAT_FN,5.0,2.0,4.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2011,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2011,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2011,T0006,BAT_MO,3.0,2.0,3.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,3.0,0.75,Optional
+2011,T0006,BAT_FN,6.0,2.0,4.0,2.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2011,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2011,T0007,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Moderate,2.0,Low Risk,0.5,5.5,3.0,0.88,Optional
+2011,T0007,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2011,T0007,BAT_FN,7.0,3.0,6.0,1.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.88,Optional
+2011,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2011,T0011,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2011,T0011,BAT_AN,2.0,1.0,1.0,1.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,4.0,1.0,Optional
+2011,T0011,BAT_MO,3.0,2.0,1.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2011,T0011,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.8,Optional
+2011,T0011,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2011,T0014,BAT_PP,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,0.6,Important
+2011,T0014,BAT_AN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,5.0,1.0,Optional
+2011,T0014,BAT_MO,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.4,Important
+2011,T0014,BAT_FN,6.0,4.0,4.0,2.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,0.8,Optional
+2011,T0014,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2012,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,3.0,1.0,Optional
+2012,T0001,BAT_FN,3.0,2.0,2.0,1.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.67,Optional
+2012,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.33,Important
+2012,T0002,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.62,Optional
+2012,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,3.0,1.0,Optional
+2012,T0002,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.62,Optional
+2012,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.25,Critical
+2012,T0003,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,,0.0,4.0,1.0,1.0,Optional
+2012,T0004,BAT_AN,2.0,2.0,1.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Medium Risk,1.0,11.0,1.0,0.5,Important
+2012,T0004,BAT_FN,4.0,0.0,2.0,2.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,2.0,1.0,Optional
+2012,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.5,Important
+2012,T0005,BAT_PP,3.0,2.0,2.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.75,Optional
+2012,T0005,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.5,Important
+2012,T0005,BAT_FN,6.0,3.0,4.0,2.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2012,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.25,Critical
+2012,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.33,Important
+2012,T0006,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,2.0,0.67,Optional
+2012,T0006,BAT_FN,6.0,2.0,4.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2012,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.67,Optional
+2012,T0007,BAT_MO,3.0,2.0,0.0,3.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,1.0,Optional
+2012,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.33,Important
+2012,T0014,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.88,Optional
+2012,T0014,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.5,Important
+2012,T0014,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.88,Optional
+2012,T0014,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,1.0,0.25,Critical
+2013,T0001,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,,0.0,,0.0,7.0,2.0,0.5,Important
+2013,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,4.0,1.0,Optional
+2013,T0001,BAT_FN,3.0,1.0,3.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.75,Optional
+2013,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2013,T0002,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,3.0,0.75,Optional
+2013,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2013,T0002,BAT_FN,4.0,1.0,3.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2013,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2013,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.67,Optional
+2013,T0003,BAT_FN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,5,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,1.0,Optional
+2013,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.33,Important
+2013,T0004,BAT_PP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,3.0,0.6,Important
+2013,T0004,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,5.0,1.0,Optional
+2013,T0004,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Moderate,2.0,High Risk,2.0,11.0,1.0,0.2,Critical
+2013,T0004,BAT_FN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.4,Important
+2013,T0004,BOWL_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,3,3,Moderate,2.0,High Risk,2.0,7.0,4.0,0.8,Optional
+2013,T0005,BAT_PP,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,3.0,0.75,Optional
+2013,T0005,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.5,Important
+2013,T0005,BAT_FN,4.0,1.0,2.0,2.0,3.0,1.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2013,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2013,T0006,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,,0.0,,0.0,7.0,3.0,0.8,Optional
+2013,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2013,T0006,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2013,T0006,BAT_FN,3.0,1.0,3.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2013,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2013,T0007,BAT_PP,3.0,2.0,2.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,4.0,0.9,Optional
+2013,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.4,Important
+2013,T0007,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Moderate,2.0,Medium Risk,1.0,10.0,3.0,0.6,Important
+2013,T0007,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,4.0,0.9,Optional
+2013,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2013,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,3.0,0.8,Optional
+2013,T0008,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2013,T0008,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2013,T0008,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2013,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2014,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,2.0,0.67,Optional
+2014,T0001,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,1.0,0.33,Important
+2014,T0001,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,3,2,Mild,1.0,,0.0,3.0,3.0,1.0,Optional
+2014,T0002,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.75,Optional
+2014,T0002,BAT_AN,2.0,2.0,1.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.5,Important
+2014,T0002,BAT_FN,6.0,3.0,4.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2014,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,Low Risk,0.5,13.5,1.0,0.25,Critical
+2014,T0003,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,2.0,1.0,Optional
+2014,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.5,Important
+2014,T0004,BAT_PP,2.0,2.0,0.0,2.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.4,Important
+2014,T0004,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,5.0,1.0,Optional
+2014,T0004,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Medium Risk,1.0,9.0,3.0,0.6,Important
+2014,T0004,BAT_FN,6.0,2.0,5.0,1.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,0.8,Optional
+2014,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.2,Critical
+2014,T0005,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2014,T0005,BAT_MO,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Medium Risk,1.0,8.0,3.0,0.75,Optional
+2014,T0005,BAT_FN,7.0,4.0,4.0,3.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2014,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.25,Critical
+2014,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.67,Optional
+2014,T0006,BAT_FN,4.0,2.0,3.0,1.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2014,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.33,Important
+2014,T0007,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Medium Risk,1.0,9.0,2.0,0.67,Optional
+2014,T0007,BAT_FN,8.0,4.0,5.0,3.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2014,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.33,Important
+2014,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2014,T0008,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.25,Critical
+2014,T0008,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.75,Optional
+2014,T0008,BOWL_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,3,2,Mild,1.0,Low Risk,0.5,3.5,4.0,1.0,Optional
+2015,T0002,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.62,Optional
+2015,T0002,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,2.0,0.62,Optional
+2015,T0002,BAT_FN,7.0,4.0,6.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2015,T0002,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.25,Critical
+2015,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,1.0,Optional
+2015,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.5,Important
+2015,T0004,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.75,Optional
+2015,T0004,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Moderate,2.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2015,T0004,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.5,Important
+2015,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.25,Critical
+2015,T0006,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Moderate,2.0,Low Risk,0.5,5.5,3.0,0.88,Optional
+2015,T0006,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,2.0,0.5,Important
+2015,T0006,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.88,Optional
+2015,T0006,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.25,Critical
+2015,T0007,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2015,T0007,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,4.0,1.0,Optional
+2015,T0007,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2015,T0007,BAT_FN,6.0,2.0,5.0,1.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.8,Optional
+2015,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.2,Critical
+2015,T0008,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.5,Important
+2015,T0008,BAT_MO,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,3.0,0.75,Optional
+2015,T0008,BAT_FN,5.0,1.0,4.0,1.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2015,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2016,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,3.0,1.0,Optional
+2016,T0002,BAT_MO,3.0,3.0,2.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.67,Optional
+2016,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.33,Important
+2016,T0003,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,3.0,1.0,Optional
+2016,T0003,BAT_FN,2.0,0.0,1.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,2.0,0.67,Optional
+2016,T0003,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,1.0,0.33,Important
+2016,T0004,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,Mild,1.0,,0.0,8.0,2.0,0.5,Important
+2016,T0004,BAT_MO,3.0,3.0,1.0,2.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.25,Critical
+2016,T0004,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.75,Optional
+2016,T0004,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,4.0,1.0,Optional
+2016,T0006,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,1.0,Optional
+2016,T0006,BAT_AN,2.0,2.0,2.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.62,Optional
+2016,T0006,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.62,Optional
+2016,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.25,Critical
+2016,T0007,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.75,Optional
+2016,T0007,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.5,Important
+2016,T0007,BAT_FN,5.0,2.0,5.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2016,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,1.0,0.25,Critical
+2016,T0008,BAT_AN,2.0,2.0,0.0,2.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.67,Optional
+2016,T0008,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,1.0,Optional
+2016,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.33,Important
+2016,T0012,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Mild,1.0,Low Risk,0.5,4.5,4.0,1.0,Optional
+2016,T0012,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2016,T0012,BAT_FN,8.0,4.0,7.0,1.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.75,Optional
+2016,T0012,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.25,Critical
+2016,T0015,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.8,Optional
+2016,T0015,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.4,Important
+2016,T0015,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.8,Optional
+2016,T0015,BAT_FN,3.0,2.0,2.0,1.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.8,Optional
+2016,T0015,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.2,Critical
+2017,T0002,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,Moderate,2.0,,0.0,9.0,4.0,0.8,Optional
+2017,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.4,Important
+2017,T0002,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,3.0,0.6,Important
+2017,T0002,BAT_FN,4.0,2.0,3.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2017,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,Low Risk,0.5,13.5,1.0,0.2,Critical
+2017,T0003,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,4.0,1.0,Optional
+2017,T0003,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,2.0,0.5,Important
+2017,T0003,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.75,Optional
+2017,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.25,Critical
+2017,T0004,BAT_PP,2.0,2.0,2.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.4,Important
+2017,T0004,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Mild,1.0,Low Risk,0.5,4.5,5.0,1.0,Optional
+2017,T0004,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,3.0,0.6,Important
+2017,T0004,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,4.0,0.8,Optional
+2017,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.2,Critical
+2017,T0006,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,Moderate,2.0,,0.0,9.0,3.0,0.75,Optional
+2017,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.5,Important
+2017,T0006,BAT_FN,4.0,0.0,3.0,1.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2017,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.25,Critical
+2017,T0007,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,Moderate,2.0,,0.0,9.0,3.0,0.6,Important
+2017,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.4,Important
+2017,T0007,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,4.0,0.8,Optional
+2017,T0007,BAT_FN,2.0,0.0,2.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2017,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.2,Critical
+2017,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Moderate,2.0,Low Risk,0.5,8.5,2.0,0.4,Important
+2017,T0008,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Mild,1.0,Low Risk,0.5,4.5,5.0,1.0,Optional
+2017,T0008,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,3.0,0.6,Important
+2017,T0008,BAT_FN,5.0,2.0,2.0,3.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,0.8,Optional
+2017,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Mild,1.0,,0.0,13.0,1.0,0.2,Critical
+2018,T0001,BAT_AN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,1.0,0.75,Optional
+2018,T0001,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,3,2,Moderate,2.0,Low Risk,0.5,4.5,1.0,0.75,Optional
+2018,T0002,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.88,Optional
+2018,T0002,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.5,Important
+2018,T0002,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.88,Optional
+2018,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2018,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.5,Important
+2018,T0003,BAT_MO,3.0,2.0,3.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.75,Optional
+2018,T0003,BAT_FN,5.0,2.0,4.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2018,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2018,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,2.0,0.67,Optional
+2018,T0004,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,1.0,Optional
+2018,T0004,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.33,Important
+2018,T0005,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,4.0,0.8,Optional
+2018,T0005,BAT_AN,3.0,3.0,2.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.4,Important
+2018,T0005,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,0.6,Important
+2018,T0005,BAT_FN,8.0,5.0,6.0,2.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2018,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2018,T0006,BAT_PP,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,0.6,Important
+2018,T0006,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,2.0,0.4,Important
+2018,T0006,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,4.0,0.8,Optional
+2018,T0006,BAT_FN,4.0,1.0,2.0,2.0,3.0,1.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2018,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.2,Critical
+2018,T0007,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.6,Important
+2018,T0007,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Moderate,2.0,Low Risk,0.5,4.5,5.0,1.0,Optional
+2018,T0007,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,2.0,0.4,Important
+2018,T0007,BAT_FN,4.0,2.0,2.0,2.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,0.8,Optional
+2018,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2018,T0008,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.67,Optional
+2018,T0008,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Moderate,2.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2018,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.33,Important
+2019,T0001,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,1.0,0.5,Important
+2019,T0001,BAT_FN,5.0,1.0,3.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,2.0,1.0,Optional
+2019,T0002,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.5,Important
+2019,T0002,BAT_MO,3.0,2.0,2.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,0.75,Optional
+2019,T0002,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2019,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2019,T0003,BAT_PP,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Moderate,2.0,Medium Risk,1.0,10.0,2.0,0.4,Important
+2019,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,3.0,0.6,Important
+2019,T0003,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,4.0,0.8,Optional
+2019,T0003,BAT_FN,4.0,1.0,3.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2019,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2019,T0004,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Moderate,2.0,Low Risk,0.5,8.5,2.0,0.5,Important
+2019,T0004,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,,0.0,Low Risk,0.5,3.5,4.0,1.0,Optional
+2019,T0004,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,2.0,0.5,Important
+2019,T0004,BAT_FN,6.0,2.0,6.0,0.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.8,Optional
+2019,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2019,T0005,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Medium Risk,1.0,12.0,2.0,0.5,Important
+2019,T0005,BAT_AN,2.0,1.0,1.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,,0.0,Low Risk,0.5,3.5,4.0,1.0,Optional
+2019,T0005,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,3.0,0.75,Optional
+2019,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2019,T0006,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,,0.0,Low Risk,0.5,2.5,3.0,1.0,Optional
+2019,T0006,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.67,Optional
+2019,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.33,Important
+2019,T0007,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,,0.0,Low Risk,0.5,2.5,4.0,1.0,Optional
+2019,T0007,BAT_MO,3.0,2.0,2.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2019,T0007,BAT_FN,6.0,3.0,5.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.75,Optional
+2019,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2019,T0008,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,,0.0,Low Risk,0.5,2.5,2.0,1.0,Optional
+2019,T0008,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,3,2,Moderate,2.0,Low Risk,0.5,4.5,1.0,0.5,Important
+2020,T0001,BAT_PP,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,0.75,Optional
+2020,T0001,BAT_AN,2.0,2.0,2.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.25,Critical
+2020,T0001,BAT_MO,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,4.0,1.0,Optional
+2020,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.5,Important
+2020,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,2.0,1.0,Optional
+2020,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.5,Important
+2020,T0003,BAT_PP,3.0,3.0,3.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.25,Critical
+2020,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.62,Optional
+2020,T0003,BAT_FN,7.0,3.0,4.0,3.0,4.0,2.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2020,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.62,Optional
+2020,T0004,BAT_PP,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.2,Critical
+2020,T0004,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,5.0,1.0,Optional
+2020,T0004,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,0.6,Important
+2020,T0004,BAT_FN,5.0,1.0,5.0,0.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,0.8,Optional
+2020,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.4,Important
+2020,T0005,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.3,Important
+2020,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,4.0,1.0,Optional
+2020,T0005,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.3,Important
+2020,T0005,BAT_FN,5.0,1.0,5.0,0.0,4.0,4.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.8,Optional
+2020,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.6,Important
+2020,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.33,Important
+2020,T0006,BAT_FN,4.0,1.0,2.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,2.0,0.67,Optional
+2020,T0006,BOWL_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,3.0,1.0,Optional
+2020,T0007,BAT_AN,2.0,1.0,1.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Mild,1.0,Low Risk,0.5,4.5,4.0,1.0,Optional
+2020,T0007,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,2.0,0.5,Important
+2020,T0007,BAT_FN,7.0,4.0,6.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.75,Optional
+2020,T0007,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.25,Critical
+2020,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,1.0,Optional
+2021,T0001,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.6,Important
+2021,T0001,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,,0.0,Low Risk,0.5,3.5,5.0,1.0,Optional
+2021,T0001,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.4,Important
+2021,T0001,BAT_FN,3.0,0.0,2.0,1.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,0.8,Optional
+2021,T0001,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.2,Critical
+2021,T0002,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.62,Optional
+2021,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,,0.0,Low Risk,0.5,2.5,3.0,1.0,Optional
+2021,T0002,BAT_FN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.62,Optional
+2021,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.25,Critical
+2021,T0003,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,Mild,1.0,,0.0,8.0,3.0,0.75,Optional
+2021,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.5,Important
+2021,T0003,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,4.0,1.0,Optional
+2021,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,1.0,0.25,Critical
+2021,T0004,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.7,Optional
+2021,T0004,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.4,Important
+2021,T0004,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,3.0,0.7,Optional
+2021,T0004,BAT_FN,4.0,1.0,3.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2021,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.2,Critical
+2021,T0005,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.7,Optional
+2021,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,,0.0,Low Risk,0.5,2.5,4.0,1.0,Optional
+2021,T0005,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,2.0,0.4,Important
+2021,T0005,BAT_FN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.7,Optional
+2021,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.2,Critical
+2021,T0006,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.7,Optional
+2021,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,2.0,0.4,Important
+2021,T0006,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,4.0,1.0,Optional
+2021,T0006,BAT_FN,2.0,1.0,2.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.7,Optional
+2021,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.2,Critical
+2021,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,2.0,0.62,Optional
+2021,T0007,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,2.0,0.62,Optional
+2021,T0007,BAT_FN,4.0,3.0,3.0,1.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,1.0,Optional
+2021,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,,0.0,11.0,1.0,0.25,Critical
+2021,T0008,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,Mild,1.0,,0.0,8.0,3.0,0.75,Optional
+2021,T0008,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.5,Important
+2021,T0008,BAT_FN,3.0,1.0,3.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2021,T0008,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Moderate,2.0,Low Risk,0.5,11.5,1.0,0.25,Critical
+2022,T0001,BAT_PP,3.0,2.0,1.0,2.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.4,Important
+2022,T0001,BAT_AN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,,0.0,Low Risk,0.5,3.5,5.0,1.0,Optional
+2022,T0001,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,3.0,0.6,Important
+2022,T0001,BAT_FN,4.0,2.0,2.0,2.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,0.8,Optional
+2022,T0001,BOWL_MO,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2022,T0002,BAT_PP,3.0,2.0,2.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,4.0,0.8,Optional
+2022,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,3.0,0.6,Important
+2022,T0002,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,,0.0,Low Risk,0.5,6.5,5.0,1.0,Optional
+2022,T0002,BAT_FN,4.0,4.0,2.0,2.0,0.0,0.0,0.0,5,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.4,Important
+2022,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.2,Critical
+2022,T0003,BAT_PP,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,2.0,0.5,Important
+2022,T0003,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,4.0,1.0,Optional
+2022,T0003,BAT_MO,2.0,2.0,2.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,3.0,0.75,Optional
+2022,T0003,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2022,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,2.0,1.0,Optional
+2022,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.5,Important
+2022,T0005,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2022,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,,0.0,Low Risk,0.5,2.5,4.0,1.0,Optional
+2022,T0005,BAT_FN,6.0,2.0,4.0,2.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.75,Optional
+2022,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2022,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,3.0,0.75,Optional
+2022,T0006,BAT_MO,2.0,2.0,2.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.5,Important
+2022,T0006,BAT_FN,7.0,3.0,4.0,3.0,4.0,3.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2022,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.25,Critical
+2022,T0007,BAT_AN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.67,Optional
+2022,T0007,BAT_MO,2.0,1.0,1.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,3.0,1.0,Optional
+2022,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.33,Important
+2022,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.88,Optional
+2022,T0008,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.5,Important
+2022,T0008,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,,0.0,Low Risk,0.5,7.5,3.0,0.88,Optional
+2022,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.25,Critical
+2022,T0009,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.67,Optional
+2022,T0009,BAT_FN,4.0,1.0,2.0,2.0,3.0,1.0,2.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2022,T0009,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,,0.0,14.0,1.0,0.33,Important
+2022,T0010,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,,0.0,9.0,3.0,0.75,Optional
+2022,T0010,BAT_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,,0.0,Low Risk,0.5,9.5,2.0,0.5,Important
+2022,T0010,BAT_FN,5.0,3.0,4.0,1.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2022,T0010,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,3,3,Moderate,2.0,Low Risk,0.5,14.5,1.0,0.25,Critical
+2023,T0001,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,1.0,0.25,Critical
+2023,T0001,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,4.0,1.0,Optional
+2023,T0001,BAT_FN,5.0,2.0,4.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,2.0,0.5,Important
+2023,T0001,BOWL_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Mild,1.0,Low Risk,0.5,4.5,3.0,0.75,Optional
+2023,T0002,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.67,Optional
+2023,T0002,BAT_FN,3.0,1.0,2.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2023,T0002,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.33,Important
+2023,T0003,BAT_PP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.5,Important
+2023,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.5,Important
+2023,T0003,BAT_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,1.0,Optional
+2023,T0003,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.5,Important
+2023,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.75,Optional
+2023,T0004,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.75,Optional
+2023,T0005,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,1.0,0.3,Important
+2023,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,3.0,0.9,Optional
+2023,T0005,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,1.0,0.3,Important
+2023,T0005,BAT_FN,5.0,2.0,3.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,2.0,0.6,Important
+2023,T0005,BOWL_MO,2.0,1.0,2.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,3.0,0.9,Optional
+2023,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.5,Important
+2023,T0006,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.5,Important
+2023,T0006,BAT_FN,7.0,4.0,6.0,1.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,2.0,1.0,Optional
+2023,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.5,Important
+2023,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.75,Optional
+2023,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.75,Optional
+2023,T0008,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.33,Important
+2023,T0008,BAT_MO,2.0,1.0,0.0,2.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,1.0,Optional
+2023,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.67,Optional
+2023,T0009,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,3.0,1.0,Optional
+2023,T0009,BAT_FN,6.0,3.0,4.0,2.0,3.0,2.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,2.0,0.67,Optional
+2023,T0009,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.33,Important
+2023,T0010,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.67,Optional
+2023,T0010,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,1.0,Optional
+2023,T0010,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.33,Important
+2024,T0001,BAT_PP,2.0,1.0,1.0,1.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2024,T0001,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.2,Critical
+2024,T0001,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2024,T0001,BAT_FN,2.0,0.0,2.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.8,Optional
+2024,T0001,BOWL_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1,True,Adequate,False,False,True,True,"Single Point of Failure, No Indian Backup",0,2,3,Mild,1.0,Low Risk,0.5,4.5,4.0,1.0,Optional
+2024,T0002,BAT_PP,2.0,1.0,2.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.62,Optional
+2024,T0002,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,3.0,1.0,Optional
+2024,T0002,BAT_FN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,5,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.62,Optional
+2024,T0002,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.25,Critical
+2024,T0003,BAT_AN,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.33,Important
+2024,T0003,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.67,Optional
+2024,T0003,BOWL_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,3.0,1.0,Optional
+2024,T0004,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.9,Optional
+2024,T0004,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.3,Important
+2024,T0004,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.9,Optional
+2024,T0004,BAT_FN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,Mild,1.0,,0.0,8.0,2.0,0.6,Important
+2024,T0004,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.3,Important
+2024,T0005,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.7,Optional
+2024,T0005,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,4.0,1.0,Optional
+2024,T0005,BAT_MO,3.0,2.0,3.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.7,Optional
+2024,T0005,BAT_FN,1.0,0.0,0.0,1.0,1.0,0.0,1.0,5,False,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,2.0,0.4,Important
+2024,T0005,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.2,Critical
+2024,T0006,BAT_PP,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,False,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.3,Important
+2024,T0006,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.7,Optional
+2024,T0006,BAT_MO,1.0,1.0,0.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.3,Important
+2024,T0006,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2024,T0006,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.7,Optional
+2024,T0007,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.8,Optional
+2024,T0007,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.4,Important
+2024,T0007,BAT_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.4,Important
+2024,T0007,BAT_FN,3.0,0.0,3.0,0.0,3.0,3.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,1.0,Optional
+2024,T0007,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.4,Important
+2024,T0008,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,3.0,0.8,Optional
+2024,T0008,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.6,Important
+2024,T0008,BAT_MO,2.0,2.0,1.0,1.0,0.0,0.0,0.0,2,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.3,Important
+2024,T0008,BAT_FN,2.0,0.0,1.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,4.0,1.0,Optional
+2024,T0008,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.3,Important
+2024,T0009,BAT_PP,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,False,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2024,T0009,BAT_AN,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1,True,Adequate,False,False,True,False,Single Point of Failure,0,2,2,Mild,1.0,Low Risk,0.5,3.5,4.0,1.0,Optional
+2024,T0009,BAT_MO,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2,True,Thin,False,True,True,False,"Thin, Single Point of Failure",2,2,2,Mild,1.0,Low Risk,0.5,7.5,2.0,0.5,Important
+2024,T0009,BAT_FN,3.0,1.0,2.0,1.0,2.0,1.0,1.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,3.0,0.8,Optional
+2024,T0009,BOWL_MO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,1.0,0.2,Critical
+2024,T0010,BAT_PP,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,False,Missing,True,False,False,True,"Missing, No Indian Backup",3,2,1,Mild,1.0,,0.0,8.0,4.0,0.8,Optional
+2024,T0010,BAT_AN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,,0.0,10.0,2.0,0.4,Important
+2024,T0010,BAT_MO,1.0,0.0,0.0,1.0,1.0,0.0,1.0,2,True,Thin,False,True,True,True,"Thin, Single Point of Failure, No Indian Backup",2,2,3,Mild,1.0,Low Risk,0.5,8.5,3.0,0.6,Important
+2024,T0010,BAT_FN,2.0,0.0,2.0,0.0,2.0,2.0,0.0,5,False,Thin,False,True,False,False,Thin,2,2,0,Mild,1.0,Low Risk,0.5,5.5,5.0,1.0,Optional
+2024,T0010,BOWL_MO,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1,True,Missing,True,False,True,True,"Missing, Single Point of Failure, No Indian Backup",3,2,3,Mild,1.0,Low Risk,0.5,10.5,1.0,0.2,Critical

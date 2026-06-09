@@ -1,0 +1,991 @@
+﻿player_id,full_name,date_of_birth,country,playing_role,batting_style,bowling_style,debut_date,is_active
+P0001,Yo Mahesh,21-12-1987,India,All-rounder,Right-handed,Right-arm medium-fast,2008,FALSE
+P0002,Amit Mishra,24-11-1982,India,Bowler,Right-handed,Leg break,2008,FALSE
+P0003,Glenn Donald Mcgrath,09-02-1970,Australia,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0004,Mohammad Asif,20-12-1982,Pakistan,Bowler,Left-handed,Right-arm fast-medium,2008,FALSE
+P0005,Mohamed Farveez Maharoof,07-09-1984,Sri Lanka,All-rounder,Right-handed,Right-arm fast-medium,2008,FALSE
+P0006,Krishnakumar Dinesh Karthik,01-06-1985,India,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0007,Tillakaratne Mudiyanselage Dilshan,14-10-1976,Sri Lanka,Batter,Right-handed,Right-arm medium,2008,FALSE
+P0008,Manoj Kr Tiwary,14-11-1985,India,Batter,Right-handed,Right-arm leg break,2008,FALSE
+P0009,Shikhar Dhawan,05-12-1985,India,Batter,Left-handed,Off break (rarely bowls),2008,TRUE
+P0010,Virender Sehwag,20-10-1978,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0011,Gautam Gambhir,14-10-1981,India,Batter,Left-handed,Leg break (very rarely bowls),2008,FALSE
+P0012,Mahesh Rawat,25-10-1989,India,Batter,Right-handed,N\A,2008,FALSE
+P0013,Shane Warne,13-09-1969,Australia,Bowler,Right-handed,Leg break,2008,FALSE
+P0014,Ravindra Jadeja,06-12-1988,India,All-rounder,Left-handed,Slow left-arm orthodox,2008,TRUE
+P0015,Yusuf Pathan,17-11-1982,India,All-rounder,Right-handed,Right-arm off break,2008,FALSE
+P0016,Shane Watson,17-06-1981,Australia,All-rounder,Right-handed,Right-arm fast-medium,2008,FALSE
+P0017,Siddharth Trivedi,04-09-1982,India,Bowler,Right-handed,Right-arm medium,2008,FALSE
+P0018,Munaf Patel,12-07-1983,India,Bowler,Right-handed,Right-arm medium-fast,2008,FALSE
+P0019,Mohammad Kaif,01-12-1980,India,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0020,Sohail Tanvir,12-12-1984,Pakistan,Bowler,Left-handed,Left-arm fast-medium (Unorthodox action),2008,FALSE
+P0021,Swapnil Asnodkar,20-05-1984,India,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0022,Graeme Smith,01-02-1981,South Africa,Batter,Left-handed,Off break (rarely bowls),2008,FALSE
+P0023,Lakshmipathy Balaji,27-09-1981,India,Bowler,Right-handed,Right-arm medium-fast,2008,FALSE
+P0024,Albie Morkel,10-06-1981,South Africa,All-rounder ,Left-handed,Right-arm medium-fast,2008,FALSE
+P0025,Makhaya Ntini,06-07-1977,South Africa,Bowler,Right-handed,Right-arm fast,2008,FALSE
+P0026,Muttiah Muralitharan,17-04-1972,Sri Lanka,Bowler,Right-handed,Right-arm off break,2008,FALSE
+P0027,Manpreet Gony,04-01-1984,India,Bowler,Right-handed,Right-arm medium-fast,2008,FALSE
+P0028,S Badrinath,30-08-1980,India,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0029,Chamara Kapugedera,24-02-1987,Sri Lanka,Batter,Right-handed,Right-arm fast-medium (rarely bowls),2008,FALSE
+P0030,Ms Dhoni,07-07-1981,India,Batter,Right-handed,Right-arm medium (rarely bowls),2008,TRUE
+P0031,Suresh Raina,27-11-1986,India,Batter,Left-handed,Right-arm off break,2008,FALSE
+P0032,Vidyut Sivaramakrishnan,03-12-1981,India,Batter,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0033,Parthiv Patel,09-03-1985,India,Batter,Left-handed,N\A,2008,FALSE
+P0034,Piyush Chawla,24-12-1988,India,Bowler,Left-handed,Leg break,2008,TRUE
+P0035,Wilkin Mota,25-09-1981,India,Bowler,Right-handed,Right-arm medium-fast,2008,FALSE
+P0036,Irfan Pathan,27-10-1984,India,All-rounder,Left-handed,Left-arm medium-fast,2008,FALSE
+P0037,Mahela Jayawardene,27-05-1977,Sri Lanka,Batter,Right-handed,Right-arm medium,2008,FALSE
+P0038,Vikram Singh,17-09-1984,India,Bowler,Right-handed,Right-arm medium-fast,2008,FALSE
+P0039,S Sreesanth,06-02-1983,India,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0040,Ramesh Powar,20-05-1978,India,Bowler,Right-handed,Right-arm off break,2008,FALSE
+P0041,Yuvraj Singh,12-12-1981,India,Batter,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0042,Kumar Sangakkara,27-10-1977,Sri Lanka,Batter,Left-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0043,James Hopes,24-10-1978,Australia,All-rounder,Right-handed,Right-arm medium,2008,FALSE
+P0044,Shaun Marsh,09-07-1983,Australia,Batter,Left-handed,Slow left-arm orthodox (rarely bowls),2008,FALSE
+P0045,Luke Pomersbach,28-09-1984,Australia,Batter,Left-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0046,Dinesh Salunkhe,12-09-1982,India,All-rounder,Right-handed,Right-arm leg break,2008,FALSE
+P0047,Kamran Akmal,13-01-1982,Pakistan,Batter,Right-handed,N\A,2008,FALSE
+P0048,Younis Khan,29-11-1977,Pakistan,Batter,Right-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0049,Niraj Patel,26-03-1981,India,Batter,Left-handed,N\A,2008,FALSE
+P0050,Pankaj Singh,06-05-1985,India,Bowler,Right-handed,Right-arm medium-fast,2008,FALSE
+P0051,Vinay Kumar,12-02-1984,India,Bowler,Right-handed,Right-arm medium,2008,FALSE
+P0052,Cameron White,18-08-1983,Australia,Batter,Right-handed,Right-arm leg break,2008,FALSE
+P0053,Dale Steyn,27-06-1983,South Africa,Bowler,Right-handed,Right-arm fast,2008,FALSE
+P0054,Anil Kumble,17-10-1970,India,Bowler,Right-handed,Right-arm leg break,2008,FALSE
+P0055,Praveen Kumar,02-10-1986,India,Bowler,Right-handed,Right-arm medium,2008,FALSE
+P0056,Balachandra Akhil,07-10-1977,India,All-rounder,Right-handed,N\A,2008,FALSE
+P0057,Virat Kohli,05-11-1988,India,Batter,Right-handed,Right-arm medium (rarely bowls),2008,TRUE
+P0058,Rahul Dravid,11-01-1973,India,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0059,Misbah-Ul-Haq,28-05-1974,Pakistan,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0060,Shreevats Goswami,18-05-1989,India,Batter,Left-handed,N\A,2008,FALSE
+P0061,Mark Boucher,03-12-1976,South Africa,Batter,Right-handed,N\A,2008,FALSE
+P0062,Ashish Nehra,29-04-1979,India,Bowler,Right-handed,Left-arm fast-medium,2008,FALSE
+P0063,Dhawal Kulkarni,10-12-1988,India,Bowler,Right-handed,Right-arm medium-fast,2008,FALSE
+P0064,Manish Pandey,10-09-1989,India,Batter,Right-handed,Right-arm medium (rarely bowls),2008,TRUE
+P0065,Shaun Pollock,16-07-1973,South Africa,All-rounder,Right-handed,Right-arm fast-medium,2008,FALSE
+P0066,Abhishek Nayar,26-02-1983,India,All-rounder ,Left-handed,Right-arm medium,2008,FALSE
+P0067,Robin Uthappa,11-11-1985,India,Batter,Right-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0068,Sanath Jayasuriya,30-06-1969,Sri Lanka,All-rounder,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0069,Dilhara Fernando,19-07-1979,Sri Lanka,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0070,Yogesh Takawale,05-11-1984,India,Batter,Right-handed,N\A,2008,FALSE
+P0071,Dwayne Smith,12-04-1983,West Indies,All-rounder,Right-handed,Right-arm medium,2008,FALSE
+P0072,Sachin Tendulkar,24-04-1973,India,Batter,Right-handed,Right-arm off break/Leg break,2008,FALSE
+P0073,Paidikalva Vijaykumar,11-10-1984,India,Bowler,Right-handed,Right-arm medium,2008,FALSE
+P0074,Sarvesh Kumar,25-05-1989,India,Bowler,Right-handed,Right-arm medium-fast,2008,FALSE
+P0075,Rp Singh,06-12-1985,India,Bowler,Right-handed,Left-arm fast-medium,2008,FALSE
+P0076,Arjun Yadav,10-02-1980,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0077,Pragyan Ojha,05-09-1986,India,Bowler,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0078,Shahid Afridi,01-03-1980,Pakistan,All-rounder ,Right-handed,Leg break googly,2008,FALSE
+P0079,Dwaraka Ravi Teja,17-09-1987,India,All-rounder,Right-handed,Right-arm off break,2008,FALSE
+P0080,Yalaka Venugopal Rao,26-02-1982,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0081,Scott Styris,10-07-1975,New Zealand,All-rounder,Right-handed,Right-arm medium-fast,2008,FALSE
+P0082,Herschelle Gibbs,23-02-1974,South Africa,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0083,Adam Gilchrist,14-11-1971,Australia,Batter,Left-handed,N\A,2008,FALSE
+P0084,Abhinav Mukund,06-01-1990,India,Batter,Left-handed,N\A,2008,FALSE
+P0085,Stephen Fleming,01-04-1973,New Zealand,Batter,Left-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0086,Rohan Raje,19-06-1986,India,Bowler,Right-handed,Right-arm medium,2009,FALSE
+P0087,Ishant Sharma,02-09-1988,India,Bowler,Right-handed,Right-arm fast-medium,2008,TRUE
+P0088,Umar Gul,14-04-1984,Pakistan,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0089,Aakash Chopra,19-09-1977,India,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0090,Wriddhiman Saha,24-10-1984,India,Batter,Right-handed,N\A,2008,TRUE
+P0091,Laxmi Ratan Shukla,06-05-1981,India,All-rounder,Right-handed,Right-arm medium,2008,FALSE
+P0092,Debabrata Das,22-06-1986,India,Batter,Right-handed,N\A,2008,FALSE
+P0093,Salman Butt,07-10-1984,Pakistan,Batter,Left-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0094,Ashok Dinda,25-03-1984,India,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0095,Ajantha Mendis,11-03-1985,Sri Lanka,Bowler,Right-handed,Right-arm off break/Leg break (Mystery Spinner),2008,FALSE
+P0096,David Hussey,15-07-1977,Australia,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0097,Sourav Ganguly,08-07-1972,India,Batter,Left-handed,Right-arm medium,2008,FALSE
+P0098,Tanmay Srivastava,07-11-1989,India,Batter,Left-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0099,Sanjay Bangar,11-10-1972,India,All-rounder,Right-handed,Right-arm medium,2008,FALSE
+P0100,Chamara Silva,14-12-1979,Sri Lanka,Batter,Right-handed,Right-arm leg break,2008,FALSE
+P0101,Chaminda Vaas,21-01-1974,Sri Lanka,Bowler,Left-handed,Left-arm fast-medium,2008,FALSE
+P0102,Rohit Sharma,30-04-1987,India,Batter,Right-handed,Right-arm off break,2008,TRUE
+P0103,Wasim Jaffer,16-02-1978,India,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0104,Jacques Kallis,16-10-1975,South Africa,Batter,Right-handed,Right-arm fast-medium,2008,FALSE
+P0105,Brett Geeves,13-06-1982,Australia,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0106,Siddharth Chitnis,30-01-1987,India,All-rounder,Right-handed,Right-arm off break,2008,FALSE
+P0107,Andre Nel,15-07-1977,South Africa,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0108,Pinal Shah,03-11-1987,India,Batter,Right-handed,N\A,2008,FALSE
+P0109,Taruwar Kohli,17-12-1988,India,Batter,Right-handed,Right-arm medium-fast,2008,FALSE
+P0110,Gagandeep Singh,03-10-1981,India,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0111,Daniel Vettori,27-01-1979,New Zealand,Bowler,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0112,Pradeep Sangwan,05-11-1990,India,Bowler,Right-handed,Left-arm medium,2008,FALSE
+P0113,Mithun Manhas,12-10-1979,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0114,Mayank Tehlan,11-10-1986,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0115,Shoaib Malik,01-02-1982,Pakistan,All-rounder,Right-handed,Right-arm off break,2008,FALSE
+P0116,Yogesh Nagar,20-05-1990,India,All-rounder,Right-handed,Right-arm off break,2010,FALSE
+P0117,Ab De Villiers,17-02-1984,South Africa,Batter,Right-handed,Right-arm medium,2008,FALSE
+P0118,Rajat Bhatia,22-10-1986,India,All-rounder,Right-handed,Right-arm medium-fast (Slow Pace),2008,FALSE
+P0119,Tatenda Taibu,14-05-1983,Zimbabwe,Batter,Right-handed,N\A,2008,FALSE
+P0120,Shoaib Akhtar,13-08-1975,Pakistan,Bowler,Right-handed,Right-arm fast,2008,FALSE
+P0121,Ricky Ponting,19-12-1974,Australia,Batter,Right-handed,Right-arm medium,2008,FALSE
+P0122,Murali Kartik,11-09-1976,India,Bowler,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0123,Iqbal Abdulla,02-12-1989,India,Bowler,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0124,Brad Hodge,29-12-1974,Australia,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0125,Ajit Agarkar,04-12-1977,India,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0126,Mohammad Hafeez,15-10-1980,Pakistan,All-rounder,Right-handed,Right-arm off break,2008,FALSE
+P0127,Brendon Mccullum,27-09-1981,New Zealand,Batter,Right-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0128,Chris Gayle,21-09-1979,West Indies,Batter,Left-handed,Right-arm off break,2009,FALSE
+P0129,Siddarth Kaul,19-05-1990,India,Bowler,Right-handed,Right-arm medium,2008,FALSE
+P0130,Vikrant Yeligati,08-07-1988,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0131,Uday Kaul,03-12-1987,India,Batter,Left-handed,N\A,2008,FALSE
+P0132,Halhadar Das,10-02-1986,India,Batter,Right-handed,N\A,2008,FALSE
+P0133,Nuwan Zoysa,13-05-1978,Sri Lanka,Bowler,Left-handed,Left-arm fast-medium,2008,FALSE
+P0134,Dwayne Bravo,07-10-1983,West Indies,All-rounder ,Right-handed,Right-arm medium-fast,2008,FALSE
+P0135,Dominic Thornely,01-10-1978,Australia,All-rounder,Left-handed,Right-arm medium,2008,FALSE
+P0136,Zaheer Khan,07-10-1978,India,Bowler,Right-handed,Left-arm fast-medium,2008,FALSE
+P0137,Bharath Chipli,27-01-1983,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0138,Abdur Razzak,15-06-1982,Bangladesh,Bowler,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0139,Devraj Patil,19-06-1985,India,Batter,Right-handed,N\A,2008,FALSE
+P0140,Jagadeesh Arunkumar,08-07-1984,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0141,Rajesh Pawar,06-09-1979,India,Bowler,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0142,Joginder Sharma,23-10-1983,India,All-rounder,Right-handed,Right-arm fast-medium,2008,FALSE
+P0143,Dimitri Mascarenhas,30-10-1977,England,All-rounder,Right-handed,Right-arm fast-medium,2011,FALSE
+P0144,Palani Amarnath,01-06-1982,India,Bowler,Right-handed,Right-arm medium,2008,FALSE
+P0145,Ramnaresh Sarwan,23-06-1980,West Indies,Batter,Right-handed,Leg break (rarely bowls),2008,FALSE
+P0146,Karan Goel,29-09-1986,India,Batter,Left-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0147,Shivnarine Chanderpaul,16-08-1974,West Indies,Batter,Left-handed,Right-arm leg break,2008,FALSE
+P0148,Saurabh Tiwary,30-12-1989,India,Batter,Left-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0149,Srikkanth Anirudha,14-04-1987,India,Batter,Right-handed,N\A,2008,FALSE
+P0150,Vangipurapu Venkata Sai Laxman,01-11-1974,India,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0151,Doddapaneni Kalyankrishna,16-12-1980,India,Bowler,Right-handed,Right-arm medium-fast,2008,FALSE
+P0152,Sunil Joshi,06-06-1970,India,Bowler,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0153,Ross Taylor,08-03-1984,New Zealand,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0154,Ajinkya Rahane,06-06-1988,India,Batter,Right-handed,Right-arm medium (rarely bowls),2008,TRUE
+P0155,Musavir Khote,28-02-1980,India,Bowler,Right-handed,Right-arm medium,2008,FALSE
+P0156,Luke Ronchi,23-04-1981,New Zealand/Australia,Batter,Right-handed,N\A,2008,FALSE
+P0157,Andrew Symonds,09-06-1975,Australia,All-rounder,Right-handed,Right-arm medium/Off break,2008,FALSE
+P0158,Jacob Oram,28-07-1978,New Zealand,All-rounder,Left-handed,Right-arm fast-medium,2008,FALSE
+P0159,Michael Hussey,27-05-1975,Australia,Batter,Left-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0160,Matthew Hayden,29-10-1971,Australia,Batter,Left-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0161,Brett Lee,08-11-1976,Australia,Bowler,Right-handed,Right-arm fast,2008,FALSE
+P0162,Simon Katich,21-08-1975,Australia,Batter,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0163,Sunny Sohal,10-11-1987,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0164,Harbhajan Singh,03-07-1980,India,Bowler,Right-handed,Right-arm off break,2008,FALSE
+P0165,Darren Lehmann,05-02-1970,Australia,Batter,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0166,Pankaj Dharmani,27-09-1974,India,Batter,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0167,Ashley Noffke,30-10-1977,Australia,All-rounder,Right-handed,Right-arm fast-medium,2008,FALSE
+P0168,Sudeep Tyagi,17-09-1987,India,Bowler,Right-handed,Right-arm medium-fast,2009,FALSE
+P0169,Shadab Jakati,27-11-1980,India,Bowler,Left-handed,Slow left-arm orthodox,2009,FALSE
+P0170,Chetanya Nanda,29-03-1979,India,Bowler,Right-handed,Right-arm leg break,2008,FALSE
+P0171,Lasith Malinga,28-08-1983,Sri Lanka,Bowler,Right-handed,Right-arm fast (Sling action),2009,FALSE
+P0172,Jean-Paul Duminy,14-04-1984,South Africa,Batter,Left-handed,Right-arm off break,2009,FALSE
+P0173,Abhishek Raut,03-02-1987,India,Batter,Right-handed,Right-arm off break,2009,FALSE
+P0174,Johan Botha,02-05-1982,South Africa/Australia,All-rounder ,Right-handed,Right-arm off break,2010,FALSE
+P0175,Naman Vinaykumar Ojha,20-07-1983,India,Batter,Right-handed,N\A,2008,FALSE
+P0176,Robert John Quiney,28-08-1982,Australia,Batter,Left-handed,Right-arm medium,2012,FALSE
+P0177,Roelof Van Der Merwe,31-12-1984,South Africa/Netherlands,All-rounder,Left-handed,Slow left-arm orthodox,2009,FALSE
+P0178,Murali Vijay,01-04-1984,India,Batter,Right-handed,Right-arm off break (rarely bowls),2009,FALSE
+P0179,Tirumalsetti Suman,15-12-1983,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0180,Shoaib Ahmed,17-08-1990,India,Bowler,Right-handed,Right-arm off break,2009,FALSE
+P0181,Dirk Nannes,16-05-1976,Australia/Netherlands,Bowler,Right-handed,Left-arm fast,2009,FALSE
+P0182,David Warner,27-10-1986,Australia,Batter,Left-handed,Leg break (rarely bowls),2009,TRUE
+P0183,K P Appanna,26-12-1988,India,Bowler,Left-handed,Slow left-arm orthodox,2010,FALSE
+P0184,Jesse Ryder,06-08-1984,New Zealand,All-rounder,Left-handed,Right-arm medium,2009,FALSE
+P0185,Yashpal Singh,27-11-1981,India,Batter,Right-handed,Right-arm off break,2009,FALSE
+P0186,Angelo Mathews,02-06-1987,Sri Lanka,All-rounder,Right-handed,Right-arm fast-medium,2009,FALSE
+P0187,Arindam Ghosh,19-10-1986,India,Batter,Right-handed,N\A,2010,FALSE
+P0188,Morne Morkel,06-10-1984,South Africa,Bowler,Left-handed,Right-arm fast,2009,FALSE
+P0189,Lee Carseldine,31-10-1975,Australia,Batter,Left-handed,Right-arm medium,2009,FALSE
+P0190,Sourav Sarkar,12-04-1983,India,Bowler,Right-handed,Right-arm medium,2009,FALSE
+P0191,Moises Henriques,01-02-1987,Australia,All-rounder,Right-handed,Right-arm fast-medium,2009,FALSE
+P0192,Morne Van Wyk,20-03-1979,South Africa,Batter,Right-handed,Right-arm medium (rarely bowls),2009,FALSE
+P0193,Abhimanyu Mithun,25-10-1989,India,Bowler,Right-handed,Right-arm fast-medium,2011,FALSE
+P0194,Amit Singh,20-06-1982,India,Bowler,Right-handed,Right-arm medium,2009,FALSE
+P0195,Shane Harwood,01-03-1974,Australia,Bowler,Right-handed,Right-arm fast-medium,2009,FALSE
+P0196,Ryan Harris,11-10-1979,Australia,Bowler,Right-handed,Right-arm fast-medium,2009,FALSE
+P0197,George Bailey,07-09-1982,Australia,Batter,Right-handed,Right-arm off break,2009,FALSE
+P0198,Yusuf Abdulla,07-02-1984,South Africa,Bowler,Left-handed,Left-arm fast-medium,2009,FALSE
+P0199,Dillon Du Preez,08-11-1981,South Africa,Bowler,Right-handed,Right-arm medium-fast,2009,FALSE
+P0200,Harmeet Singh Bansal,01-03-1987,India,Bowler,Right-handed,Right-arm medium,2010,FALSE
+P0201,Vikramjeet Singh Malik,26-05-1983,India,Bowler,Right-handed,Right-arm medium,2011,FALSE
+P0202,Fidel Edwards,06-02-1982,West Indies,Bowler,Left-handed,Right-arm fast,2022,FALSE
+P0203,Azhar Bilakhia,14-03-1985,India,Batter,Right-handed,Right-arm off break,2011,FALSE
+P0204,Rajesh Bishnoi,17-09-1987,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0205,Graham Napier,06-01-1980,England,All-rounder,Right-handed,Right-arm fast-medium,2008,FALSE
+P0206,Kamran Khan,10-03-1991,India,Bowler,Left-handed,Left-arm fast-medium,2009,FALSE
+P0207,Ravi Bopara,04-05-1985,England,All-rounder,Right-handed,Right-arm medium,2009,FALSE
+P0208,Kevin Pietersen,27-06-1980,England,Batter,Right-handed,Right-arm off break,2009,FALSE
+P0209,Paul Valthaty,07-12-1983,India,Batter,Right-handed,Right-arm medium,2011,FALSE
+P0210,Anureet Singh,02-08-1988,India,Bowler,Right-handed,Right-arm medium-fast,2012,FALSE
+P0211,Thilan Thushara,01-03-1981,Sri Lanka,Bowler,Left-handed,Left-arm fast-medium,2009,FALSE
+P0212,Andrew Flintoff,06-12-1977,England,All-rounder,Right-handed,Right-arm fast-medium,2009,FALSE
+P0213,Ravichandran Ashwin,17-09-1986,India,Bowler,Right-handed,Right-arm off break,2009,TRUE
+P0214,Charl Langeveldt,17-12-1974,South Africa,Bowler,Right-handed,Right-arm fast-medium,2009,FALSE
+P0215,Shoaib Shaikh,02-11-1985,India,Batter,Right-handed,Right-arm off break,2010,FALSE
+P0216,Mashrafe Mortaza,05-10-1983,Bangladesh,Bowler,Right-handed,Right-arm fast-medium,2009,FALSE
+P0217,Ranadeb Bose,25-02-1979,India,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0218,Aavishkar Salvi,29-10-1981,India,Bowler,Right-handed,Right-arm medium-fast,2009,FALSE
+P0219,Karn Sharma,23-09-1987,India,Bowler,Left-handed,Right-arm leg break,2009,TRUE
+P0220,Rahil Shaikh,22-03-1988,India,Bowler,Right-handed,Left-arm fast-medium,2012,FALSE
+P0221,Jaydev Shah,04-05-1983,India,Batter,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0222,Mohammad Ashraful,07-07-1984,Bangladesh,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0223,Kyle Mills,15-03-1979,New Zealand,Bowler,Right-handed,Right-arm fast-medium,2009,FALSE
+P0224,Ryan Mclaren,09-02-1983,South Africa,All-rounder,Left-handed,Right-arm fast-medium,2009,FALSE
+P0225,Parag More,29-04-1978,India,Batter,Right-handed,N\A,2008,FALSE
+P0226,Shaun Tait,22-02-1983,Australia,Bowler,Right-handed,Right-arm fast,2010,FALSE
+P0227,Justin Langer,30-11-1970,Australia,Batter,Left-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0228,Tyron Henderson,31-07-1974,South Africa,All-rounder,Right-handed,Right-arm fast-medium,2009,FALSE
+P0229,Raiphi Gomez,16-10-1984,India,All-rounder,Right-handed,Right-arm medium,2011,FALSE
+P0230,Aditya Angle,25-05-1986,India,All-rounder,Right-handed,Right-arm off break,2010,FALSE
+P0231,Jaskaran Singh,21-09-1982,India,Bowler,Left-handed,Left-arm medium-fast,2009,FALSE
+P0232,Andrew Mcdonald,05-06-1981,Australia,All-rounder,Right-handed,Right-arm fast-medium,2011,FALSE
+P0233,Umesh Yadav,25-10-1987,India,Bowler,Right-handed,Right-arm fast,2010,TRUE
+P0234,Justin Kemp,02-10-1977,South Africa,All-rounder,Right-handed,Right-arm fast-medium,2009,FALSE
+P0235,Anirudh Singh,02-08-1984,India,All-rounder,Right-handed,Slow left-arm orthodox,2008,FALSE
+P0236,Shalabh Srivastava,22-03-1982,India,Bowler,Right-handed,Left-arm medium-fast,2009,FALSE
+P0237,Bipul Sharma,28-09-1983,India,All-rounder,Left-handed,Slow left-arm orthodox,2010,FALSE
+P0238,Adrian Barath,14-04-1990,West Indies,Batter,Right-handed,N\A,2011,FALSE
+P0239,Manvinder Bisla,27-12-1984,India,Batter,Right-handed,N\A,2010,FALSE
+P0240,Paras Dogra,19-11-1984,India,Batter,Right-handed,Right-arm off break,2010,FALSE
+P0241,Adam Voges,04-10-1979,Australia,Batter,Right-handed,Slow left-arm orthodox,2010,FALSE
+P0242,Abhishek Jhunjhunwala,01-12-1982,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0243,Faiz Fazal,07-09-1985,India,Batter,Left-handed,N\A,2010,FALSE
+P0244,Michael Lumb,22-02-1980,England,Batter,Left-handed,Right-arm medium (rarely bowls),2010,FALSE
+P0245,Shane Bond,07-06-1975,New Zealand,Bowler,Right-handed,Right-arm fast,2010,FALSE
+P0246,Cheteshwar Pujara,25-01-1988,India,Batter,Right-handed,Leg break (rarely bowls),2010,FALSE
+P0247,Owais Shah,22-10-1978,England,Batter,Right-handed,Right-arm off break,2009,FALSE
+P0248,Rajagopal Sathish,15-01-1981,India,All-rounder,Right-handed,Right-arm medium,2009,FALSE
+P0249,Kieron Pollard,12-04-1987,West Indies,All-rounder,Right-handed,Right-arm medium-fast,2010,FALSE
+P0250,Ambati Rayudu,23-09-1985,India,Batter,Right-handed,Right-arm off break (rarely bowls),2010,FALSE
+P0251,Aditya Tare,07-11-1987,India,Batter,Right-handed,N\A,2010,FALSE
+P0252,Eoin Morgan,10-09-1986,England,Batter,Left-handed,Right-arm medium (rarely bowls),2010,FALSE
+P0253,Rahul Sharma,30-11-1986,India,Bowler,Right-handed,Right-arm leg break googly,2010,FALSE
+P0254,Mohnish Mishra,02-02-1984,India,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0255,Sarabjit Ladda,10-07-1986,India,Bowler,Right-handed,Right-arm leg break,2010,FALSE
+P0256,Rusty Theron,24-06-1985,South Africa,Bowler,Right-handed,Right-arm fast-medium,2011,FALSE
+P0257,Mandeep Singh,18-12-1991,India,Batter,Right-handed,Right-arm medium (rarely bowls),2010,TRUE
+P0258,Harpreet Singh Bhatia,11-08-1991,India,Batter,Left-handed,Right-arm medium (rarely bowls),2010,TRUE
+P0259,Kedar Jadhav,26-03-1985,India,Batter,Right-handed,Right-arm off break,2010,FALSE
+P0260,Thisara Perera,03-04-1989,Sri Lanka,All-rounder,Left-handed,Right-arm fast-medium,2010,FALSE
+P0261,Sumit Narwal,25-05-1982,India,All-rounder,Left-handed,Left-arm fast-medium,2008,FALSE
+P0262,Arun Karthik,15-02-1986,India,Batter,Right-handed,Right-arm off break,2011,FALSE
+P0263,Kemar Roach,30-06-1988,West Indies,Bowler,Right-handed,Right-arm fast,2011,FALSE
+P0264,Paul Collingwood,26-05-1976,England,All-rounder,Right-handed,Right-arm medium,2010,FALSE
+P0265,Chandrasekar Ganapathy,10-02-1981,India,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0266,Mohnish Parmar,18-04-1987,India,Bowler,Right-handed,Right-arm off break,2011,FALSE
+P0267,Doug Bollinger,24-07-1981,Australia,Bowler,Left-handed,Left-arm fast-medium,2010,FALSE
+P0268,Shrikant Wagh,25-10-1988,India,Bowler,Left-handed,Left-arm medium-fast,2011,FALSE
+P0269,Jaydev Unadkat,18-10-1991,India,Bowler,Right-handed,Left-arm fast-medium,2010,TRUE
+P0270,Aditya Dole,11-10-1987,India,Bowler,Left-handed,Left-arm medium,2011,FALSE
+P0271,Abu Nechim,05-11-1988,India,Bowler,Right-handed,Right-arm fast-medium,2010,FALSE
+P0272,Mitchell Marsh,20-10-1991,Australia,All-rounder,Right-handed,Right-arm fast-medium,2010,TRUE
+P0273,Reetinder Singh Sodhi,18-10-1980,India,All-rounder,Right-handed,Right-arm medium,2008,FALSE
+P0274,Love Ablish,17-11-1982,India,Bowler,Right-handed,Right-arm medium-fast,2010,FALSE
+P0275,Bodapati Sumanth,17-12-1987,India,Batter,Right-handed,N\A,2011,FALSE
+P0276,Sridharan Sriram,21-02-1976,India,All-rounder,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0277,Ali Murtaza,01-01-1990,India,Bowler,Left-handed,Slow left-arm orthodox,2010,FALSE
+P0278,Chandan Madan,15-10-1982,India,Batter,Left-handed,N\A,2010,FALSE
+P0279,Brent Arnel,03-01-1979,New Zealand,Bowler,Right-handed,Right-arm fast-medium,2011,FALSE
+P0280,Aaron Finch,20-11-1986,Australia,Batter,Right-handed,Slow left-arm orthodox (rarely bowls),2010,FALSE
+P0281,Stuart Binny,03-06-1984,India,All-rounder,Right-handed,Right-arm medium,2010,FALSE
+P0282,Nayan Doshi,19-10-1978,India,Bowler,Left-handed,Slow left-arm orthodox,2010,FALSE
+P0283,Rohan Gavaskar,20-02-1976,India,Batter,Left-handed,Slow left-arm orthodox (rarely bowls),2008,FALSE
+P0284,Damien Martyn,21-10-1971,Australia,Batter,Right-handed,Right-arm medium (rarely bowls),2008,FALSE
+P0285,Amit Uniyal,17-11-1981,India,Bowler,Right-handed,Left-arm medium-fast,2009,FALSE
+P0286,Faf Du Plessis,13-07-1984,South Africa,Batter,Right-handed,Leg break (rarely bowls),2012,TRUE
+P0287,Richard Levi,14-01-1988,South Africa,Batter,Right-handed,Right-arm medium (rarely bowls),2012,FALSE
+P0288,James Franklin,07-11-1980,New Zealand,All-rounder,Left-handed,Left-arm medium,2011,FALSE
+P0289,Ben Hilfenhaus,15-03-1983,Australia,Bowler,Right-handed,Right-arm fast-medium,2012,FALSE
+P0290,Suraj Randiv,30-01-1985,Sri Lanka,Bowler,Right-handed,Right-arm off break,2011,FALSE
+P0291,Nuwan Kulasekara,22-07-1982,Sri Lanka,Bowler,Right-handed,Right-arm fast-medium,2008,FALSE
+P0292,K Vasudevadas,18-01-1985,India,Batter,Left-handed,N\A,2011,FALSE
+P0293,Ganapathi Vignesh,17-05-1982,India,All-rounder,Right-handed,Right-arm off break,2010,FALSE
+P0294,Aiden Blizzard,27-06-1984,Australia,Batter,Left-handed,Left-arm medium (rarely bowls),2011,FALSE
+P0295,Yuzvendra Chahal,23-07-1990,India,Bowler,Right-handed,Right-arm leg break,2011,TRUE
+P0296,Davy Jacobs,04-08-1982,South Africa,Batter,Right-handed,N\A,2011,FALSE
+P0297,Mitchell Johnson,02-11-1981,Australia,Bowler,Left-handed,Left-arm fast,2013,FALSE
+P0298,Clint Mckay,22-02-1983,Australia,Bowler,Right-handed,Right-arm fast-medium,2012,FALSE
+P0299,Sushant Marathe,16-09-1986,India,Batter,Left-handed,N\A,2011,FALSE
+P0300,Robin Peterson,04-08-1979,South Africa,All-rounder,Left-handed,Slow left-arm orthodox,2012,FALSE
+P0301,Pawan Suyal,15-10-1989,India,Bowler,Left-handed,Left-arm medium-fast,2012,FALSE
+P0302,Suryakumar Yadav,14-09-1990,India,Batter,Right-handed,Right-arm off break (rarely bowls),2012,TRUE
+P0303,Amitoze Singh,29-12-1989,India,All-rounder,Right-handed,Right-arm medium-fast,2012,FALSE
+P0304,Sujit Nayak,29-12-1989,India,All-rounder,Left-handed,Slow left-arm orthodox,2010,FALSE
+P0305,Rahul Shukla,28-08-1990,India,Bowler,Right-handed,Right-arm medium-fast,2012,FALSE
+P0306,Apoorv Wankhade,14-03-1992,India,Batter,Right-handed,Right-arm off break,2012,FALSE
+P0307,Marchant De Lange,13-09-1990,South Africa,Bowler,Right-handed,Right-arm fast,2012,FALSE
+P0308,Glenn Maxwell,14-10-1988,Australia,All-rounder,Right-handed,Right-arm off break,2012,TRUE
+P0309,Shahbaz Nadeem,12-08-1989,India,Bowler,Right-handed,Slow left-arm orthodox,2011,FALSE
+P0310,Brad Haddin,23-10-1977,Australia,Batter,Right-handed,N\A,2011,FALSE
+P0311,Sunil Narine,26-05-1988,West Indies,All-rounder,Left-handed,Right-arm off break,2012,TRUE
+P0312,James Pattinson,03-05-1990,Australia,Bowler,Left-handed,Right-arm fast,2012,FALSE
+P0313,Ryan Ten Doeschate,30-06-1980,Netherlands/South Africa,All-rounder,Right-handed,Right-arm medium-fast,2011,FALSE
+P0314,Chirag Jani,17-11-1989,India,All-rounder,Right-handed,Right-arm medium,2012,FALSE
+P0315,Sanju Samson,11-11-1994,India,Batter,Right-handed,N\A,2013,TRUE
+P0316,Iresh Saxena,18-05-1987,India,Bowler,Right-handed,Slow left-arm orthodox,2012,FALSE
+P0317,Shakib Al Hasan,24-03-1987,Bangladesh,All-rounder,Left-handed,Slow left-arm orthodox,2011,FALSE
+P0318,Varun Aaron,29-10-1989,India,Bowler,Right-handed,Right-arm fast,2011,FALSE
+P0319,Robin Bist,02-11-1987,India,Batter,Right-handed,Right-arm off break (rarely bowls),2012,FALSE
+P0320,Gulam Bodi,04-01-1979,South Africa,Batter,Left-handed,Right-arm off break,2012,FALSE
+P0321,Doug Bracewell,28-09-1990,New Zealand,All-rounder,Right-handed,Right-arm fast-medium,2013,FALSE
+P0322,Unmukt Chand,26-03-1993,India,Batter,Right-handed,Right-arm off break (rarely bowls),2012,FALSE
+P0323,Prashant Naik,20-01-1986,India,All-rounder,Right-handed,Right-arm leg break,2012,FALSE
+P0324,Vikas Mishra,27-12-1992,India,Bowler,Right-handed,Slow left-arm orthodox,2013,FALSE
+P0325,Tejashwi Yadav,09-11-1989,India,All-rounder,Left-handed,Right-arm off break,N/A (Member of DD Squad),FALSE
+P0326,Travis Birt,22-12-1981,Australia,Batter,Left-handed,Right-arm fast-medium,2011,FALSE
+P0327,Manprit Juneja,05-03-1990,India,Batter,Right-handed,Right-arm off break,2012,FALSE
+P0328,Punit Bisht,21-06-1986,India,Batter,Right-handed,N\A,2008,FALSE
+P0329,Pawan Negi,06-01-1993,India,All-rounder ,Left-handed,Slow left-arm orthodox,2012,FALSE
+P0330,Kuldeep Raval,30-10-1985,India,Batter,Right-handed,Right-arm off break,2011,FALSE
+P0331,Colin Ingram,03-07-1985,South Africa,Batter,Left-handed,Leg break (rarely bowls),2011,FALSE
+P0332,Andre Russell,29-04-1988,West Indies,All-rounder,Right-handed,Right-arm fast,2012,TRUE
+P0333,Callum Ferguson,21-11-1984,Australia,Batter,Right-handed,Right-arm medium (rarely bowls),2011,FALSE
+P0334,Marlon Samuels,05-02-1981,West Indies,Batter,Right-handed,Right-arm off break,2008,FALSE
+P0335,Steven Smith,02-06-1989,Australia,Batter,Right-handed,Right-arm leg break,2010,FALSE
+P0336,Bhuvneshwar Kumar,05-02-1990,India,Bowler,Right-handed,Right-arm medium-fast,2011,TRUE
+P0337,Wayne Parnell,30-07-1989,South Africa,Bowler,Left-handed,Left-arm fast-medium,2011,TRUE
+P0338,Eklavya Dwivedi,22-07-1988,India,Batter,Right-handed,N\A,2015,FALSE
+P0339,Dheeraj Jadhav,03-09-1979,India,Batter,Left-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0340,Harshad Khadiwale,21-10-1988,India,Batter,Right-handed,Right-arm off break,2011,FALSE
+P0341,Nathan Mccullum,01-09-1980,New Zealand,All-rounder,Right-handed,Right-arm off break,2011,FALSE
+P0342,Sachin Rana,18-09-1984,India,All-rounder,Right-handed,Right-arm medium,2011,FALSE
+P0343,Luke Wright,07-03-1985,England,All-rounder,Right-handed,Right-arm fast-medium,2011,FALSE
+P0344,Anustup Majumdar,30-04-1984,India,Batter,Right-handed,Right-arm leg break,2011,FALSE
+P0345,Krishnakant Upadhyay,26-06-1986,India,Bowler,Right-handed,Right-arm fast-medium,2011,FALSE
+P0346,Alfonso Thomas,28-01-1977,South Africa,Bowler,Right-handed,Right-arm fast-medium,2011,FALSE
+P0347,Ashok Menaria,29-10-1990,India,All-rounder,Left-handed,Slow left-arm orthodox,2011,FALSE
+P0348,Ankeet Chavan,06-10-1985,India,Bowler,Left-handed,Slow left-arm orthodox,2013,FALSE
+P0349,Kevon Cooper,02-02-1989,West Indies,All-rounder,Right-handed,Right-arm fast-medium,2012,FALSE
+P0350,James Faulkner,29-04-1990,Australia,All-rounder,Right-handed,Left-arm fast-medium,2011,FALSE
+P0351,Deepak Chahar,07-08-1992,India,Bowler,Right-handed,Right-arm medium,2016,TRUE
+P0352,Dinesh Chandimal,18-11-1989,Sri Lanka,Batter,Right-handed,Right-arm off break (rarely bowls),2012,FALSE
+P0353,Samad Fallah,02-08-1985,India,Bowler,Left-handed,Left-arm medium,2011,FALSE
+P0354,Amit Paunikar,20-04-1988,India,Batter,Right-handed,N\A,2011,FALSE
+P0355,Dishant Yagnik,09-03-1983,India,Batter,Left-handed,N\A,2011,FALSE
+P0356,Brad Hogg,06-02-1971,Australia,Bowler,Left-handed,Left-arm unorthodox spin,2012,FALSE
+P0357,Amit Yadav,22-12-1987,India,All-rounder,Right-handed,Right-arm off break,2011,FALSE
+P0358,Azhar Mahmood,28-02-1975,Pakistan,All-rounder,Right-handed,Right-arm fast-medium,2012,FALSE
+P0359,Bhargav Bhatt,13-05-1990,India,Bowler,Left-handed,Slow left-arm orthodox,2011,FALSE
+P0360,Stuart Broad,24-06-1986,England,Bowler,Left-handed,Right-arm fast-medium,2011,FALSE
+P0361,David Miller,10-06-1989,South Africa,Batter,Left-handed,Right-arm off break (rarely bowls),2012,TRUE
+P0362,Nathan Rimmington,11-11-1982,Australia,Bowler,Right-handed,Right-arm fast-medium,2011,FALSE
+P0363,Nitin Saini,16-10-1988,India,Batter,Right-handed,N\A,2012,FALSE
+P0364,Sunny Singh,18-12-1986,India,Batter,Right-handed,Right-arm off break,2012,FALSE
+P0365,Parvinder Awana,19-07-1986,India,Bowler,Right-handed,Right-arm medium-fast,2012,FALSE
+P0366,Mayank Agarwal,16-02-1991,India,Batter,Right-handed,Right-arm off break (rarely bowls),2011,FALSE
+P0367,Harshal Patel,23-11-1990,India,All-rounder,Right-handed,Right-arm medium-fast,2012,TRUE
+P0368,Raju Bhatkal,29-09-1985,India,Batter,Right-handed,Right-arm medium,2011,FALSE
+P0369,Cm Gautam,08-03-1986,India,Batter,Right-handed,N\A,2011,FALSE
+P0370,Abrar Kazi,28-04-1989,India,All-rounder,Left-handed,Slow left-arm orthodox,2011,FALSE
+P0371,Ryan Ninan,27-08-1985,India,Bowler,Left-handed,Right-arm off break,2011,FALSE
+P0372,Asad Pathan,17-06-1984,India,Batter,Right-handed,Right-arm medium,2012,FALSE
+P0373,Rilee Rossouw,09-10-1989,South Africa,Batter,Left-handed,Right-arm off break (rarely bowls),2014,FALSE
+P0374,Vijay Zol,23-11-1994,India,Batter,Left-handed,Right-arm off break (rarely bowls),2014,FALSE
+P0375,Karun Nair,06-12-1991,India,Batter,Right-handed,Right-arm off break (rarely bowls),2013,FALSE
+P0376,Js Mohammad,26-05-1988,India,All-rounder,Right-handed,Right-arm off break,2013,FALSE
+P0377,Sreenath Aravind,08-04-1984,India,Bowler,Left-handed,Left-arm medium-fast,2011,FALSE
+P0378,Daniel Harris,31-12-1979,Australia,All-rounder,Right-handed,Right-arm medium-fast,2010,FALSE
+P0379,Daniel Christian,04-05-1983,Australia,All-rounder,Right-handed,Right-arm fast-medium,2011,FALSE
+P0380,Ankit Sharma,20-04-1991,India,All-rounder,Left-handed,Slow left-arm orthodox,2012,FALSE
+P0381,Tp Sudhindra,24-04-1984,India,Bowler,Right-handed,Right-arm fast-medium,2012,FALSE
+P0382,Ashish Reddy,24-02-1991,India,All-rounder,Right-handed,Right-arm medium,2012,FALSE
+P0383,Anand Rajan,10-02-1987,India,Bowler,Right-handed,Right-arm medium-fast,2012,FALSE
+P0384,Prakash Bhandari,17-04-1985,India,Bowler,Left-handed,Slow left-arm orthodox,2013,FALSE
+P0385,Darren Bravo,06-02-1989,West Indies,Batter,Left-handed,Right-arm medium (rarely bowls),2017,FALSE
+P0386,Kedar Devdhar,14-12-1989,India,Batter,Right-handed,Right-arm off break (rarely bowls),2011,FALSE
+P0387,Ishank Jaggi,27-01-1989,India,Batter,Right-handed,Right-arm off break,2011,FALSE
+P0388,Chris Lynn,10-04-1990,Australia,Batter,Right-handed,Slow left-arm orthodox (rarely bowls),2012,FALSE
+P0389,Tanmay Mishra,22-12-1986,Kenya,Batter,Right-handed,Right-arm off break,2013,FALSE
+P0390,Atchuta Rao,01-03-1989,India,Bowler,Right-handed,Right-arm medium,2013,FALSE
+P0391,Veer Pratap Singh,03-03-1992,India,Bowler,Right-handed,Right-arm fast-medium,2013,FALSE
+P0392,Sneha Kishore,24-10-1989,India,Bowler,Right-handed,Right-arm off break,2013,FALSE
+P0393,Biplab Samantray,14-12-1988,India,Batter,Right-handed,Right-arm medium,2013,FALSE
+P0394,Akshath Reddy,10-02-1991,India,Batter,Right-handed,Right-arm off break,2013,FALSE
+P0395,Syed Quadri,30-01-1991,India,Bowler,Right-handed,Right-arm off break,2013,FALSE
+P0396,Tamim Iqbal,20-03-1989,Bangladesh,Batter,Left-handed,Right-arm off break (rarely bowls),N/A (PWI Squad Member),FALSE
+P0397,Ajit Chandila,05-12-1983,India,Bowler,Right-handed,Right-arm off break,2012,FALSE
+P0398,Michael Clarke,02-04-1981,Australia,Batter,Right-handed,Slow left-arm orthodox (rarely bowls),2012,FALSE
+P0399,Gurkeerat Singh Mann,29-06-1990,India,All-rounder,Right-handed,Right-arm off break,2012,FALSE
+P0400,Prasanth Parameswaran,29-05-1985,India,Bowler,Right-handed,Left-arm fast-medium,2011,FALSE
+P0401,Sunny Gupta,19-09-1988,India,Bowler,Right-handed,Right-arm off break,2012,FALSE
+P0402,Quinton De Kock,17-12-1992,South Africa,Batter,Left-handed,N\A,2013,TRUE
+P0403,Venkatesh Iyer,25-12-1994,India,All-rounder,Left-handed,Right-arm medium,2021,TRUE
+P0404,Rinku Singh,12-10-1997,India,Batter,Left-handed,Right-arm off break (rarely bowls),2017,TRUE
+P0405,Ramandeep Singh,13-04-1997,India,All-rounder,Right-handed,Right-arm medium-fast,2022,TRUE
+P0406,Spencer Johnson,16-12-1995,Australia,Bowler,Left-handed,Left-arm fast,2024,TRUE
+P0407,Harshit Rana,22-12-2001,India,Bowler,Right-handed,Right-arm medium-fast,2022,TRUE
+P0408,Varun Chakaravarthy,29-08-1991,India,Bowler,Right-handed,Right-arm leg-break (Mystery Spin),2019,TRUE
+P0409,Rajat Patidar,01-06-1993,India,Batter,Right-handed,Right-arm off break (rarely bowls),2021,TRUE
+P0410,Jitesh Sharma,22-10-1993,India,Wicketkeeper,Right-handed,N\A,2022,TRUE
+P0411,Krunal Pandya,24-03-1991,India,All-rounder,Left-handed,Slow left-arm orthodox,2016,TRUE
+P0412,Rasikh Dar Salam,05-04-2000,India,Bowler,Right-handed,Right-arm fast-medium,2019,TRUE
+P0413,Suyash Sharma,15-05-2003,India,Bowler,Right-handed,Right-arm leg break,2023,TRUE
+P0414,Yash Dayal,13-12-1997,India,Bowler,Left-handed,Left-arm fast-medium,2022,TRUE
+P0415,Anrich Nortje,16-11-1993,South Africa,Bowler,Right-handed,Right-arm fast,2020,TRUE
+P0416,Anukul Roy,30-11-1998,India,All-rounder,Left-handed,Slow left-arm orthodox,2019,TRUE
+P0417,Luvnith Sisodia,15-01-2000,India,Batter,Left-handed,N\A,2022,FALSE
+P0418,Devdutt Padikkal,07-07-2000,India,Batter,Left-handed,Right-arm off break (rarely bowls),2020,TRUE
+P0419,Abhinandan Singh,22-10-1992,India,Batter,Right-handed,Right-arm medium,N\A,FALSE
+P0420,Manoj Bhandage,05-10-1998,India,All-rounder,Left-handed,Right-arm medium,N\A,FALSE
+P0421,Swapnil Singh,22-03-1991,India,All-rounder,Left-handed,Slow left-arm orthodox,2008,TRUE
+P0422,Rahmanullah Gurbaz,23-11-2001,Afghanistan,Batter,Right-handed,N\A,2023,TRUE
+P0423,Moeen Ali,18-06-1987,England,All-rounder,Left-handed,Right-arm off break,2018,TRUE
+P0424,Rovman Powell,23-07-1993,West Indies,Batter,Right-handed,Right-arm medium-fast,2022,TRUE
+P0425,Mayank Markande,11-11-1997,India,Bowler,Right-handed,Right-arm leg break,2018,TRUE
+P0426,Chetan Sakariya,28-02-1998,India,Bowler,Left-handed,Left-arm medium-fast,2021,TRUE
+P0427,Mohit Rathee,16-07-1998,India,Bowler,Right-handed,Right-arm leg break,2023,TRUE
+P0428,Swastik Chikara,18-01-2005,India,Batter,Right-handed,Right-arm off break (rarely bowls),N/A (Squad Member),TRUE
+P0429,Chandrakant Pandit,30-09-2061,India,Coach/Manager,,N\A,N\A,FALSE
+P0430,Bharat Arun,14-12-2062,India,Bowler,,N\A,N\A,FALSE
+P0431,Carl Crowe,16-03-1975,England,Bowler,,N\A,N\A,FALSE
+P0432,Malolan Rangarajan,30-05-1989,India,Bowler,Right-handed,Right-arm off break,N/A (Squad Member),FALSE
+P0433,Andy Flower,28-04-2068,Zimbabwe,Head Coach,,N\A,N\A,FALSE
+P0434,Adam Griffith,21-02-1978,Australia,Bowler,,N\A,N\A,FALSE
+P0435,Abhishek Sharma,04-09-2000,India,All-rounder,Left-handed,Slow left-arm orthodox,2018,TRUE
+P0436,Ishan Kishan,18-07-1998,India,Batter,Left-handed,N\A,2016,TRUE
+P0437,Nitish Kumar Reddy,26-05-2003,India,All-rounder,Right-handed,Right-arm medium-fast,2023,TRUE
+P0438,Heinrich Klaasen,30-07-1991,South Africa,Batter,Right-handed,N\A,2019,TRUE
+P0439,Aniket Verma,01-03-1987,India,Bowler,Right-handed,Right-arm medium-fast,2013,FALSE
+P0440,Abhinav Manohar,16-04-1994,India,Batter,Right-handed,Right-arm leg break (rarely bowls),2022,TRUE
+P0441,Pat Cummins,08-05-1993,Australia,Bowler,Right-handed,Right-arm fast,2014,TRUE
+P0442,Simarjeet Singh,17-01-1998,India,Bowler,Right-handed,Right-arm medium,2022,TRUE
+P0443,Mohammed Shami,03-09-1990,India,Bowler,Right-handed,Right-arm fast-medium,2013,FALSE
+P0444,Yashasvi Jaiswal,28-12-2001,India,Batter,Left-handed,Right-arm leg break (rarely bowls),2020,TRUE
+P0445,Shubham Dubey,27-08-1999,India,Batter,Left-handed,N\A,2024,TRUE
+P0446,Nitish Rana,27-12-1993,India,Batter,Left-handed,Right-arm off break,2016,TRUE
+P0447,Riyan Parag,10-11-2001,India,All-rounder,Right-handed,Right-arm off break/Leg break,2019,TRUE
+P0448,Dhruv Jurel,21-01-2001,India,Wicketkeeper/Finisher,Right-handed,N\A,2023,TRUE
+P0449,Tushar Deshpande,15-05-1995,India,Bowler,Right-handed,Right-arm medium-fast,2020,TRUE
+P0450,Sandeep Sharma,18-05-1993,India,Bowler,Right-handed,Right-arm medium,2013,TRUE
+P0451,Sachin Baby,18-12-1988,India,Batter,Left-handed,Right-arm off break,2013,FALSE
+P0452,Zeeshan Ansari,29-12-1995,India,Bowler,Right-handed,Right-arm leg break,N/A (Squad Member),FALSE
+P0453,Wiaan Mulder,19-02-1998,South Africa,All-rounder,Right-handed,Right-arm medium,N/A (Squad Member),FALSE
+P0454,Kunal Singh Rathore,10-10-2002,India,Batter,Left-handed,N\A,N/A (Squad Member),TRUE
+P0455,Akash Madhwal,25-11-1993,India,Bowler,Right-handed,Right-arm medium-fast,2022,TRUE
+P0456,Kumar Kartikeya,26-12-1997,India,Bowler,Right-handed,Slow left-arm orthodox,2022,TRUE
+P0457,Rahul Chahar,04-08-1999,India,Bowler,Right-handed,Right-arm leg break,2017,TRUE
+P0458,Kamindu Mendis,30-09-1998,Sri Lanka,All-rounder,Left-handed,Right-arm off break/Slow left-arm orthodox (Ambidextrous),N/A (Squad Member),TRUE
+P0459,Atharva Taide,27-04-2000,India,Batter,Left-handed,Slow left-arm orthodox,2023,TRUE
+P0460,Eshan Malinga,20-10-2000,Sri Lanka,Bowler,Right-handed,Right-arm fast,N/A (No IPL Record),FALSE
+P0461,Yudhvir Singh Charak,13-12-1997,India,Bowler,Right-handed,Right-arm medium-fast,2023,TRUE
+P0462,Ashok Sharma,10-08-2001,India,Bowler,Right-handed,Right-arm medium-fast,N/A (Squad Member),TRUE
+P0463,Vaibhav Suryavanshi,10-02-2004,India,Batter,Left-handed,Right-arm off break (rarely bowls),N/A (Squad Member),TRUE
+P0464,Simon Helmot,22-10-1971,Australia,Assistant Coach,,N\A,N\A,FALSE
+P0465,Ryan Cook,10-07-1975,South Africa,Fielding Coach,,N\A,N\A,FALSE
+P0466,Vikram Rathour,26-03-1969,India,Batter,,N\A,N\A,FALSE
+P0467,Ruturaj Gaikwad,31-01-1997,India,Batter,Right-handed,Right-arm off break (rarely bowls),2019,TRUE
+P0468,Rachin Ravindra,18-11-1999,New Zealand,All-rounder,Left-handed,Slow left-arm orthodox,2024,TRUE
+P0469,Deepak Hooda,19-04-1995,India,All-rounder,Right-handed,Right-arm off break,2014,TRUE
+P0470,Shivam Dube,26-06-1993,India,All-rounder,Left-handed,Right-arm medium,2019,TRUE
+P0471,Sam Curran,03-06-1998,England,All-rounder,Left-handed,Left-arm fast-medium,2019,TRUE
+P0472,Noor Ahmad,03-01-2005,Afghanistan,Bowler,Right-handed,Left-arm unorthodox spin,2023,TRUE
+P0473,Nathan Ellis,22-09-1997,Australia,Bowler,Right-handed,Right-arm fast-medium,2022,TRUE
+P0474,Tilak Varma,08-11-2002,India,Batter,Left-handed,Right-arm off break (rarely bowls),2022,TRUE
+P0475,Naman Dhir,22-06-2000,India,All-rounder,Right-handed,Right-arm off break,2024,TRUE
+P0476,Robin Minz,13-09-2002,India,Batter,Left-handed,N\A,N/A (Squad Member),TRUE
+P0477,Satyanarayana Raju,21-06-1993,India,All-rounder,Right-handed,Right-arm off break,N/A (Squad Member),FALSE
+P0478,Kamlesh Nagarkoti,28-12-1999,India,Bowler,Right-handed,Right-arm fast,2020,FALSE
+P0479,Vijay Shankar,26-01-1991,India,All-rounder,Right-handed,Right-arm medium,2014,TRUE
+P0480,Jamie Overton,10-04-1994,England,Bowler,Right-handed,Right-arm fast,N/A (Squad Member),TRUE
+P0481,Shaik Rasheed,24-09-2004,India,Batter,Right-handed,Right-arm leg break (rarely bowls),N/A (Squad Member),TRUE
+P0482,Vignesh Puthur,12-10-1997,India,Bowler,Right-handed,Right-arm medium-fast,N/A (Squad Member),TRUE
+P0483,Ashwani Kumar,12-04-2000,India,Bowler,Right-handed,Right-arm medium-fast,N/A (Squad Member),TRUE
+P0484,Raj Bawa,12-11-2002,India,All-rounder,Left-handed,Right-arm fast-medium,N/A (Squad Member),TRUE
+P0485,Devon Conway,05-07-1991,New Zealand,Batter,Left-handed,Right-arm medium (rarely bowls),2022,TRUE
+P0486,Matheesha Pathirana,18-12-2002,Sri Lanka,Bowler,Right-handed,Right-arm fast (Slingy Action),2022,TRUE
+P0487,Mukesh Choudhary,06-07-1996,India,Bowler,Left-handed,Left-arm medium-fast,2022,TRUE
+P0488,Anshul Kamboj,06-12-2000,India,Bowler,Right-handed,Right-arm medium-fast,2024,TRUE
+P0489,Shreyas Gopal,04-09-1993,India,All-rounder,Right-handed,Right-arm leg break,2014,TRUE
+P0490,Gurjapneet Singh,10-12-1999,India,Bowler,Left-handed,Left-arm medium,N/A (Squad Member),FALSE
+P0491,Ramakrishna Ghosh,15-01-2001,India,All-rounder,Right-handed,Right-arm medium-fast,N/A (No IPL Record),FALSE
+P0492,Andre Siddarth C,23-04-1997,India,Bowler,Left-handed,Slow left-arm orthodox,N/A (Squad Member),FALSE
+P0493,Vansh Bedi,07-10-2001,India,Bowler,Right-handed,Right-arm medium-fast,N/A (No IPL Record),FALSE
+P0494,Jasprit Bumrah,06-12-1993,India,Bowler,Right-handed,Right-arm fast,2013,TRUE
+P0495,Hardik Pandya,11-10-1993,India,All-rounder,Right-handed,Right-arm fast-medium,2015,TRUE
+P0496,Krishnan Shrijith,17-01-1998,India,Batter,Right-handed,N\A,N/A (No IPL Record),FALSE
+P0497,Arjun Tendulkar,24-09-1999,India,All-rounder,Left-handed,Left-arm fast-medium,2023,TRUE
+P0498,Eric Simons,09-03-2062,South Africa,Bowler,,N\A,N\A,FALSE
+P0499,Rajiv Kumar,02-12-1976,India,Assistant Coach/Former Player,Right-handed,Right-arm off break (rarely bowls),2008,FALSE
+P0500,Carl Hopkinson,30-05-1980,England,Fielding Coach,,N\A,N\A,FALSE
+P0501,Jake Fraser-Mcgurk,11-04-2002,Australia,Batter,Right-handed,Leg break,2024,TRUE
+P0502,Abishek Porel,02-10-2002,India,Batter,Left-handed,N\A,2023,TRUE
+P0503,Sameer Rizvi,06-12-2003,India,Batter,Right-handed,Right-arm off break (rarely bowls),2024,TRUE
+P0504,Axar Patel,20-01-1994,India,All-rounder,Left-handed,Slow left-arm orthodox,2014,TRUE
+P0505,Tristan Stubbs,14-08-2000,South Africa,Batter,Right-handed,Right-arm off break,2022,TRUE
+P0506,Vipraj Nigam,22-10-1999,India,Bowler,Right-handed,Right-arm medium,N/A (No IPL Record),FALSE
+P0507,Mitchell Starc,30-01-1990,Australia,Bowler,Left-handed,Left-arm fast,2014,TRUE
+P0508,Kuldeep Yadav,14-12-1994,India,Bowler,Left-handed,Left-arm unorthodox spin,2016,TRUE
+P0509,Mohit Sharma,18-09-1988,India,Bowler,Right-handed,Right-arm medium-fast,2013,TRUE
+P0510,Ayush Badoni,03-12-1999,India,Batter,Right-handed,Off break (rarely bowls),2022,TRUE
+P0511,Rishabh Pant,04-10-1997,India,Batter,Left-handed,N\A,2016,TRUE
+P0512,Prince Yadav,22-10-2002,India,All-rounder,Left-handed,Slow left-arm orthodox,N/A (Squad Member),TRUE
+P0513,Digvesh Rathi,11-12-1997,India,Bowler,Right-handed,Right-arm off break,N/A (Squad Member),TRUE
+P0514,Shahbaz Ahmed,12-12-1994,India,All-rounder,Left-handed,Slow left-arm orthodox,2020,TRUE
+P0515,Shardul Thakur,16-10-1991,India,All-rounder ,Right-handed,Right-arm medium-fast,2015,TRUE
+P0516,Ravi Bishnoi,05-09-2000,India,Bowler,Left-handed,Right-arm leg break (Googly Specialist),2020,TRUE
+P0517,Donovan Ferreira,21-07-1998,South Africa,Batter,Right-handed,Right-arm off break,2023,TRUE
+P0518,Tripurana Vijay,12-05-2002,India,All-rounder,Right-handed,Right-arm off break,N/A (No IPL Record),FALSE
+P0519,Darshan Nalkande,04-10-1998,India,Bowler,Right-handed,Right-arm medium-fast,2022,TRUE
+P0520,Manimaran Siddharth,03-07-1998,India,Bowler,Left-handed,Slow left-arm orthodox,N/A (Squad Member),TRUE
+P0521,Abdul Samad,28-10-2001,India,Batter,Right-handed,Leg break (rarely bowls),2020,TRUE
+P0522,Himmat Singh,16-11-1996,India,Batter,Right-handed,Right-arm off break (rarely bowls),2019,FALSE
+P0523,Rs Hangargekar,13-09-2002,India,Bowler,Right-handed,Right-arm fast-medium,N/A (Squad Member),TRUE
+P0524,Akash Maharaj Singh,20-09-1994,India,Bowler,Left-handed,Slow left-arm orthodox,N/A (Squad Member),TRUE
+P0525,T Natarajan,27-05-1991,India,Bowler,Left-handed,Left-arm fast-medium,2017,TRUE
+P0526,Dushmantha Chameera,06-01-1992,Sri Lanka,Bowler,Right-handed,Right-arm fast,2022,FALSE
+P0527,Ajay Jadav Mandal,02-01-1996,India,All-rounder,Left-handed,Slow left-arm orthodox,N/A (Squad Member),TRUE
+P0528,Manvanth Kumar L,31-05-2001,India,Bowler,Right-handed,Right-arm medium-fast,N/A (No IPL Record),FALSE
+P0529,Madhav Tiwari,28-11-1996,India,Bowler,Right-handed,Right-arm off break,N/A (No IPL Record),FALSE
+P0530,Arshin Kulkarni,15-02-2005,India,All-rounder,Right-handed,Right-arm medium-fast,N/A (Squad Member),TRUE
+P0531,Shamar Joseph,31-08-1999,West Indies,Bowler,Right-handed,Right-arm fast,N/A (Squad Member),TRUE
+P0532,Avesh Khan,13-12-1996,India,Bowler,Right-handed,Right-arm fast-medium,2017,TRUE
+P0533,Akash Deep,15-12-1996,India,Bowler,Right-handed,Right-arm fast-medium,2022,TRUE
+P0534,Matthew Breetzke,03-11-1998,South Africa,Batter,Right-handed,Right-arm off break (rarely bowls),N/A (No IPL Record),FALSE
+P0535,Aryan Juyal,01-11-2001,India,Batter,Right-handed,N\A,N/A (Squad Member),TRUE
+P0536,Yuvraj Chaudhary,15-07-2003,India,Bowler,Left-handed,Slow left-arm orthodox,N/A (Squad Member),TRUE
+P0537,Mayank Yadav,01-06-2002,India,Bowler,Right-handed,Right-arm fast,2024,TRUE
+P0538,Hemang Badani,14-11-1976,India,Batter,Left-handed,Slow left-arm orthodox,2008,FALSE
+P0539,Anton Roux,18-11-1983,South Africa,Bowler,,N\A,N\A,FALSE
+P0540,Lance Klusener,04-09-1971,South Africa,Batter,,N\A,N\A,FALSE
+P0541,Jonty Rhodes,27-07-1969,South Africa,Fielding Coach,,N\A,N\A,FALSE
+P0542,Pravin Tambe,08-10-1971,India,Bowler,Right-handed,Right-arm leg break,2013,FALSE
+P0543,Shubman Gill,08-09-1999,India,Batter,Right-handed,Right-arm off break (rarely bowls),2018,TRUE
+P0544,Jos Buttler,23-09-1990,England,Batter,Right-handed,N\A,2016,TRUE
+P0545,Sai Sudharsan,15-10-2001,India,Batter,Left-handed,Right-arm off break (rarely bowls),2022,TRUE
+P0546,Shahrukh Khan,27-05-1995,India,Batter,Right-handed,Right-arm off break,2021,TRUE
+P0547,Rahul Tewatia,20-05-1993,India,All-rounder,Left-handed,Right-arm leg break,2014,TRUE
+P0548,Ravisrinivasan Sai Kishore,06-11-1996,India,Bowler,Left-handed,Slow left-arm orthodox,2022,TRUE
+P0549,Arshad Khan,20-09-1997,India,All-rounder,Left-handed,Left-arm medium-fast,2023,TRUE
+P0550,Rashid Khan,20-09-1998,Afghanistan,Bowler,Right-handed,Right-arm leg break,2017,TRUE
+P0551,Kagiso Rabada,25-05-1995,South Africa,Bowler,Left-handed,Right-arm fast,2017,TRUE
+P0552,Mohammed Siraj,13-03-1994,India,Bowler,Right-handed,Right-arm fast-medium,2017,TRUE
+P0553,Prabhsimran Singh,29-12-2000,India,Batter,Right-handed,N\A,2019,TRUE
+P0554,Priyansh Arya,13-01-2002,India,Batter,Left-handed,Right-arm off break (rarely bowls),N/A (Squad Member),TRUE
+P0555,Shreyas Iyer,06-12-1994,India,Batter,Right-handed,Leg break (rarely bowls),2015,TRUE
+P0556,Shashank Singh,21-11-1991,India,Batter,Right-handed,Right-arm off break,2022,TRUE
+P0557,Suryansh Shedge,20-03-2002,India,All-rounder,Right-handed,Right-arm medium-fast,N/A (Squad Member),TRUE
+P0558,Arshdeep Singh,05-02-1999,India,Bowler,Left-handed,Left-arm medium-fast,2019,TRUE
+P0559,Glenn Phillips,06-12-1996,New Zealand,Batter,Right-handed,Right-arm off break,2021,TRUE
+P0560,Anuj Rawat,17-10-1999,India,Batter,Left-handed,N\A,2020,TRUE
+P0561,Washington Sundar,05-10-1999,India,All-rounder,Left-handed,Right-arm off break,2017,TRUE
+P0562,Nehal Wadhera,04-09-2000,India,Batter,Left-handed,Right-arm leg break (rarely bowls),2023,TRUE
+P0563,Praveen Dubey,01-07-1993,India,Bowler,Right-handed,Right-arm leg break,2020,TRUE
+P0564,Vijaykumar Vyshak,31-01-1997,India,Bowler,Right-handed,Right-arm medium-fast,2023,TRUE
+P0565,Harpreet Brar,16-09-1995,India,Bowler,Left-handed,Slow left-arm orthodox,2019,TRUE
+P0566,Vishnu Vinod,05-12-1993,India,Batter,Right-handed,N\A,2017,TRUE
+P0567,Jayant Yadav,06-01-1990,India,All-rounder,Right-handed,Right-arm off break,2015,TRUE
+P0568,Mahipal Lomror,16-11-1999,India,All-rounder,Left-handed,Right-arm off break,2018,TRUE
+P0569,Karim Janat,11-08-1998,Afghanistan,All-rounder,Right-handed,Right-arm medium-fast,N/A (No IPL Record),FALSE
+P0570,Kulwant Khejroliya,13-03-1992,India,Bowler,Left-handed,Left-arm fast-medium,2017,FALSE
+P0571,Gerald Coetzee,02-10-2000,South Africa,Bowler,Right-handed,Right-arm fast,2024,TRUE
+P0572,Manav Suthar,03-08-2002,India,Bowler,Left-handed,Slow left-arm orthodox,N/A (Squad Member),TRUE
+P0573,Kumar Kushagra,23-10-2004,India,Batter,Right-handed,N\A,2024,TRUE
+P0574,Gurnoor Brar,25-05-2000,India,Bowler,Left-handed,Left-arm fast-medium,2023,TRUE
+P0575,Nishant Sindhu,09-04-2004,India,All-rounder,Left-handed,Slow left-arm orthodox,2024,TRUE
+P0576,Josh Inglis,04-03-1995,Australia,Batter,Right-handed,N\A,N/A (Squad Member),FALSE
+P0577,Lockie Ferguson,13-06-1991,New Zealand,Bowler,Right-handed,Right-arm fast,2017,TRUE
+P0578,Xavier Bartlett,17-12-1998,Australia,Bowler,Right-handed,Right-arm medium-fast,N/A (Squad Member),TRUE
+P0579,Yash Thakur,28-12-1998,India,Bowler,Right-handed,Right-arm medium-fast,2023,TRUE
+P0580,Aaron Hardie,07-01-1999,Australia,All-rounder,Right-handed,Right-arm fast-medium,N/A (No IPL Record),FALSE
+P0581,Kuldeep Sen,07-01-1997,India,Bowler,Right-handed,Right-arm fast,2022,TRUE
+P0582,Harnoor Singh,07-06-2003,India,Batter,Left-handed,Right-arm off break (rarely bowls),N/A (No IPL Record),FALSE
+P0583,Musheer Khan,27-02-2005,India,All-rounder,Right-handed,Slow left-arm orthodox,N/A (No IPL Record),FALSE
+P0584,Pyla Avinash,24-02-2000,India,Bowler,Right-handed,Right-arm off break,N/A (No IPL Record),FALSE
+P0585,Vikram Solanki,01-04-1976,England,Head Coach,,N\A,N\A,FALSE
+P0586,Naeem Amin,12-04-2000,India,Bowler,Right-handed,Right-arm medium-fast,N/A (No IPL Record),FALSE
+P0587,Narender Negi,17-03-2000,India,All-rounder,Right-handed,Right-arm off break,N/A (No IPL Record),FALSE
+P0588,Trevor Gonsalves,29-12-1979,India,Physiotherapist,,N\A,N\A,FALSE
+P0589,Shimron Hetmyer,26-12-1996,West Indies,Batter,Left-handed,Right-arm off break (rarely bowls),2018,TRUE
+P0590,Wanindu Hasaranga,29-07-1997,Sri Lanka,All-rounder,Right-handed,Right-arm leg break,2021,TRUE
+P0591,Jofra Archer,01-04-1995,England,Bowler,Right-handed,Right-arm fast,2018,FALSE
+P0592,Maheesh Theekshana,01-08-2000,Sri Lanka,Bowler,Right-handed,Right-arm off break (Mystery Spin),2022,TRUE
+P0593,Vaibhav Arora,13-12-1997,India,Bowler,Right-handed,Right-arm medium,2021,TRUE
+P0594,Kwena Maphaka,08-04-2006,South Africa,Bowler,Left-handed,Left-arm fast,2024,TRUE
+P0595,Fazalhaq Farooqi,22-09-2000,Afghanistan,Bowler,Left-handed,Left-arm fast-medium,2022,TRUE
+P0596,Rahul Tripathi,02-03-1991,India,Batter,Right-handed,Right-arm medium (rarely bowls),2017,TRUE
+P0597,Khaleel Ahmed,05-12-1997,India,Bowler,Left-handed,Left-arm medium-fast,2018,TRUE
+P0598,Omkar Salvi,26-09-1986,India,Bowler,,N\A,N\A,FALSE
+P0599,Prasidh Krishna,19-02-1996,India,Bowler,Right-handed,Right-arm fast,2018,TRUE
+P0600,Reece Topley,21-02-1994,England,Bowler,Right-handed,Left-arm fast-medium,2023,TRUE
+P0601,Bevon Jacobs,29-04-1999,South Africa,Physiotherapist,,N\A,N\A,FALSE
+P0602,Kl Rahul,18-04-1992,India,Batter,Right-handed,N\A,2013,TRUE
+P0603,Mukesh Kumar,12-10-1993,India,Bowler,Right-handed,Right-arm medium,2023,TRUE
+P0604,Ashutosh Sharma,15-09-1998,India,Batter,Right-handed,Right-arm off break (rarely bowls),2024,TRUE
+P0605,Ryan Rickelton,11-07-1996,South Africa,Batter,Left-handed,N\A,N/A (No IPL Record),FALSE
+P0606,Will Jacks,21-11-1998,England,All-rounder,Right-handed,Right-arm off break,2024,TRUE
+P0607,Mitchell Santner,05-02-1992,New Zealand,All-rounder ,Left-handed,Slow left-arm orthodox,2019,TRUE
+P0608,Trent Boult,22-07-1989,New Zealand,Bowler,Left-handed,Left-arm fast-medium,2015,TRUE
+P0609,Angkrish Raghuvanshi,05-06-2005,India,Batter,Right-handed,Left-arm orthodox,2024,TRUE
+P0610,Corbin Bosch,10-09-1994,South Africa,All-rounder,Right-handed,Right-arm fast-medium,N/A (Squad Member),FALSE
+P0611,Mujeeb Ur Rahman,28-03-2001,Afghanistan,Bowler,Right-handed,Right-arm off break (Mystery Spin),2018,FALSE
+P0612,Aiden Markram,04-10-1994,South Africa,Batter,Right-handed,Right-arm off break,2021,TRUE
+P0613,Nicholas Pooran,02-10-1995,West Indies,Batter,Left-handed,N\A,2019,TRUE
+P0614,Digvesh Singh Rathi,11-12-1997,India,Bowler,Right-handed,Right-arm off break,N/A (Squad Member),TRUE
+P0615,Philip Salt,28-08-1996,England,Batter,Right-handed,N\A,2023,TRUE
+P0616,Liam Livingstone,04-08-1993,England,All-rounder,Right-handed,Leg break/Off break (Ambidextrous),2019,TRUE
+P0617,Tim David,16-03-1996,Australia,Batter,Right-handed,Right-arm off break (rarely bowls),2021,TRUE
+P0618,Josh Hazlewood,08-01-1991,Australia,Bowler,Left-handed,Right-arm fast-medium,2020,TRUE
+P0619,Jacob Bethell,23-10-2003,England,All-rounder,Left-handed,Slow left-arm orthodox,N/A (No IPL Record),FALSE
+P0620,Romario Shepherd,26-11-1994,West Indies,All-rounder,Right-handed,Right-arm fast-medium,2022,TRUE
+P0621,Lungi Ngidi,29-03-1996,South Africa,Bowler,Right-handed,Right-arm fast,2018,FALSE
+P0622,Nuwan Thushara,06-07-1994,Sri Lanka,Bowler,Right-handed,Right-arm fast (Slingy Action),2024,TRUE
+P0623,Adam Zampa,31-03-1992,Australia,Bowler,Right-handed,Right-arm leg break,2016,FALSE
+P0624,Marcus Stoinis,16-08-1989,Australia,All-rounder,Right-handed,Right-arm medium,2015,TRUE
+P0625,Marco Jansen,01-05-2000,South Africa,Bowler,Left-handed,Left-arm fast,2021,TRUE
+P0626,Azmatullah Omarzai,24-03-2000,Afghanistan,All-rounder,Right-handed,Right-arm fast-medium,2024,TRUE
+P0627,Travis Head,29-12-1993,Australia,Batter,Left-handed,Right-arm off break,2016,TRUE
+P0628,Smaran Ravichandran,18-07-1996,India,Batter,Right-handed,Right-arm off break,N/A (No IPL Record),FALSE
+P0629,Dasun Shanaka,09-09-1991,Sri Lanka,All-rounder,Right-handed,Right-arm medium,N/A (Squad Member),FALSE
+P0630,Dewald Brevis,29-04-2003,South Africa,Batter,Right-handed,Leg break (rarely bowls),2022,TRUE
+P0631,Ayush Mhatre,21-09-2002,India,All-rounder,Left-handed,Slow left-arm orthodox,N/A (No IPL Record),FALSE
+P0632,Raghu Sharma,29-03-1999,India,Bowler,Right-handed,Right-arm off break,N/A (No IPL Record),FALSE
+P0633,Sherfane Rutherford,15-08-1998,West Indies,All-rounder,Left-handed,Right-arm fast-medium,2019,TRUE
+P0634,Mitchell Owen,30-12-2000,Australia,All-rounder,Right-handed,Right-arm fast-medium,N/A (No IPL Record),FALSE
+P0635,Harsh Dubey,21-12-2002,India,All-rounder,Left-handed,Slow left-arm orthodox,N/A (No IPL Record),FALSE
+P0636,Sachithra Senanayake,09-02-1985,Sri Lanka,Bowler,Right-handed,Right-arm off break,2013,FALSE
+P0637,Jeevan Mendis,15-01-1983,Sri Lanka,All-rounder,Left-handed,Leg break,N/A (No IPL Record),FALSE
+P0638,Aristh Singhvi,30-01-2004,India,Bowler,Right-handed,Right-arm medium-fast,N/A (No IPL Record),FALSE
+P0639,Royston Dias,18-12-1993,India,Bowler,Left-handed,Left-arm medium-fast,N/A (Squad Member),FALSE
+P0640,Ben Rohrer,26-03-1981,Australia,Batter,Left-handed,N\A,2013,FALSE
+P0641,Sandeep Warrier,04-04-1991,India,Bowler,Right-handed,Right-arm medium-fast,2019,TRUE
+P0642,Ravi Rampaul,05-07-1984,West Indies,Bowler,Left-handed,Right-arm fast-medium,2013,FALSE
+P0643,Christopher Barnwell,06-01-1987,West Indies,All-rounder,Right-handed,Right-arm medium-fast,2013,FALSE
+P0644,Jalaj Saxena,15-12-1986,India,All-rounder,Right-handed,Right-arm off break,N/A (Squad Member),FALSE
+P0645,Rishi Dhawan,20-02-1990,India,All-rounder,Right-handed,Right-arm medium-fast,2013,TRUE
+P0646,Phillip Hughes,30-11-1988,Australia,Batter,Left-handed,N\A,2013,FALSE
+P0647,Nathan Coulter-Nile,11-10-1987,Australia,Bowler,Right-handed,Right-arm fast,2013,FALSE
+P0648,Hanuma Vihari,13-10-1993,India,Batter,Right-handed,Right-arm off break,2013,FALSE
+P0649,Daren Sammy,20-12-1983,West Indies,All-rounder,Right-handed,Right-arm medium-fast,2013,FALSE
+P0650,Thalaivan Sargunam,17-05-1985,India,Batter,Right-handed,Right-arm off break (rarely bowls),2012,FALSE
+P0651,Ishwar Pandey,15-08-1989,India,Bowler,Right-handed,Right-arm medium-fast,2013,FALSE
+P0652,Udit Birla,02-11-1990,India,Batter,Right-handed,Right-arm off break,N/A (Squad Member),FALSE
+P0653,Kane Richardson,12-02-1991,Australia,Bowler,Right-handed,Right-arm fast-medium,2013,FALSE
+P0654,Parvez Rasool,13-02-1989,India,All-rounder,Right-handed,Right-arm off break,2013,FALSE
+P0655,Kusal Perera,17-08-1990,Sri Lanka,Batter,Left-handed,N\A,N/A (No IPL Record),FALSE
+P0656,Samuel Badree,09-03-1981,West Indies,Bowler,Right-handed,Right-arm leg break,2013,FALSE
+P0657,Harmeet Singh,07-09-1992,India,Bowler,Left-handed,Slow left-arm orthodox,2013,FALSE
+P0658,Kumar Boresa,14-03-1991,India,Bowler,Right-handed,Leg break,N/A (No IPL Record),FALSE
+P0659,Ben Laughlin,03-10-1982,Australia,Bowler,Right-handed,Right-arm fast-medium,2010,FALSE
+P0660,Ankit Rajpoot,04-12-1993,India,Bowler,Right-handed,Right-arm fast-medium,2013,FALSE
+P0661,Baba Aparajith,08-07-1994,India,All-rounder,Right-handed,Right-arm off break,2012,FALSE
+P0662,Akila Dananjaya,04-10-1993,Sri Lanka,Bowler,Right-handed,Right-arm off break (Mystery Spin),2018,FALSE
+P0663,Chris Morris,30-04-1987,South Africa,All-rounder,Right-handed,Right-arm fast-medium,2013,FALSE
+P0664,Jason Holder,05-11-1991,West Indies,All-rounder,Right-handed,Right-arm medium-fast,2013,FALSE
+P0665,Ronit More,11-02-1992,India,Bowler,Right-handed,Right-arm medium-fast,2015,FALSE
+P0666,Imtiaz Ahmed,10-11-1985,India,Bowler,Right-handed,Left-arm fast-medium,N/A (No IPL Record),FALSE
+P0667,Ravi Karthikeyan,02-06-1988,India,All-rounder,Right-handed,Slow left-arm orthodox,2012,FALSE
+P0668,Manan Vohra,18-07-1993,India,Batter,Right-handed,Right-arm medium (rarely bowls),2013,FALSE
+P0669,Aniket Choudhary,28-01-1990,India,Bowler,Left-handed,Left-arm fast-medium,2017,FALSE
+P0670,Nandre Burger,11-08-1995,South Africa,Bowler,Left-handed,Left-arm fast-medium,2024,TRUE
+P0671,Lhuan-Dre Pretorius,29-04-2004,South Africa,Batter,Left-handed,N\A,N/A (No IPL Record),FALSE
+P0672,Mustafizur Rahman,06-09-1995,Bangladesh,Bowler,Left-handed,Left-arm fast-medium,2016,TRUE
+P0673,Sediqullah Atal,12-08-2001,Afghanistan,Batter,Left-handed,Right-arm medium,N/A (No IPL Record),FALSE
+P0674,Kusal Mendis,02-02-1995,Sri Lanka,Batter,Right-handed,Leg break (rarely bowls),N/A (No IPL Record),FALSE
+P0675,William O'Rourke,24-11-2001,New Zealand,Bowler,Right-handed,Right-arm fast-medium,N/A (No IPL Record),FALSE
+P0676,Urvil Patel,17-10-1998,India,Batter,Right-handed,N\A,N/A (No IPL Record),FALSE
+P0677,Kyle Jamieson,30-12-1994,New Zealand,Bowler,Right-handed,Right-arm fast,2021,FALSE
+P0678,Shivam Shukla,25-12-1999,India,Bowler,Right-handed,Right-arm medium-fast,N/A (No IPL Record),FALSE
+P0679,Blessing Muzarabani,02-10-1996,Zimbabwe,Bowler,Right-handed,Right-arm fast-medium,N/A (No IPL Record),FALSE
+P0680,Charith Asalanka,29-06-1997,Sri Lanka,Batter,Left-handed,Right-arm off break,N/A (No IPL Record),FALSE
+P0681,Tim Seifert,14-12-1994,New Zealand,Batter,Right-handed,N\A,2020,FALSE
+P0682,Michael Neser,29-03-1990,Australia,Bowler,Right-handed,Right-arm fast-medium,N/A (No IPL Record),FALSE
+P0683,Prasanth Padmanabhan,14-09-1982,India,Bowler,Left-handed,Slow left-arm orthodox,2013,FALSE
+P0684,Javed Khan,10-02-1990,India,Bowler,Right-handed,Right-arm medium-fast,2013,FALSE
+P0685,Sheldon Jackson,27-09-1986,India,Batter,Right-handed,N\A,2017,FALSE
+P0686,Corey Anderson,13-12-1990,New Zealand,All-rounder,Left-handed,Right-arm medium-fast,2014,FALSE
+P0687,Krishmar Santokie,20-10-1984,West Indies,Bowler,Left-handed,Left-arm medium,2013,FALSE
+P0688,Ben Dunk,11-03-1987,Australia,Batter,Left-handed,Right-arm off break (rarely bowls),2014,FALSE
+P0689,Sayan Mondal,10-11-1989,India,All-rounder,Right-handed,Right-arm fast-medium,N/A (No IPL Record),FALSE
+P0690,James Neesham,17-09-1990,New Zealand,All-rounder,Left-handed,Right-arm medium-fast,2014,FALSE
+P0691,Nic Maddinson,21-12-1991,Australia,Batter,Left-handed,Slow left-arm orthodox,2013,FALSE
+P0692,Milind Kumar,15-02-1991,India,Batter,Right-handed,Right-arm off break,N/A (Squad Member),FALSE
+P0693,Hs Sharath,14-05-1993,India,Bowler,Right-handed,Right-arm fast-medium,N/A (No IPL Record),FALSE
+P0694,Matt Henry,14-12-1991,New Zealand,Bowler,Right-handed,Right-arm fast-medium,2017,FALSE
+P0695,John Hastings,04-11-1985,Australia,All-rounder,Right-handed,Right-arm fast-medium,2014,FALSE
+P0696,Beuran Hendricks,08-07-1990,South Africa,Bowler,Left-handed,Left-arm fast-medium,2014,FALSE
+P0697,Karanveer Singh,24-10-1987,India,Bowler,Right-handed,Leg break googly,2014,FALSE
+P0698,Shivam Sharma,09-09-1993,India,Bowler,Right-handed,Off break,2014,FALSE
+P0699,Brendan Taylor,26-02-1986,Zimbabwe,Batter,Right-handed,Right-arm off break (rarely bowls),N/A (No IPL Record),FALSE
+P0700,Ricky Bhui,29-09-1996,India,Batter,Right-handed,Leg break,2018,FALSE
+P0701,Chama V Milind,04-09-1994,India,Bowler,Left-handed,Left-arm fast-medium,2022,FALSE
+P0702,Ben Cutting,30-01-1987,Australia,All-rounder,Right-handed,Right-arm fast-medium,2014,FALSE
+P0703,Tim Southee,11-12-1988,New Zealand,Bowler,Right-handed,Right-arm fast-medium,2011,FALSE
+P0704,Ankush Bains,16-12-1995,India,Batter,Right-handed,N\A,N/A (Squad Member),FALSE
+P0705,Lendl Simmons,25-01-1985,West Indies,Batter,Right-handed,Right-arm medium-fast,2014,FALSE
+P0706,Imran Tahir,27-03-1979,South Africa,Bowler,Right-handed,Leg break googly,2014,FALSE
+P0707,Aditya Garhwal,14-04-1996,India,All-rounder,Right-handed,Leg break googly,N/A (Squad Member),FALSE
+P0708,Kc Cariappa,13-04-1994,India,Bowler,Right-handed,Leg break,2015,FALSE
+P0709,Vaibhav Rawal,21-11-1991,India,Batter,Left-handed,N\A,N/A (Squad Member),FALSE
+P0710,Mitchell Mcclenaghan,11-06-1986,New Zealand,Bowler,Left-handed,Left-arm fast,2015,FALSE
+P0711,Akshay Wakhare,03-10-1985,India,Bowler,Right-handed,Off break,N/A (No IPL Record),FALSE
+P0712,Siddhesh Lad,23-05-1992,India,Batter,Right-handed,Right-arm off break (rarely bowls),2019,FALSE
+P0713,Jagadeesha Suchith,16-01-1994,India,Bowler,Left-handed,Slow left-arm orthodox,2015,FALSE
+P0714,Domnic Muthuswami,09-03-1981,India,Bowler,Right-handed,Right-arm medium-fast,2015,FALSE
+P0715,Kyle Abbott,18-06-1987,South Africa,Bowler,Right-handed,Right-arm fast-medium,2016,FALSE
+P0716,Pratyush Singh,04-09-1994,India,Batter,Right-handed,Leg break (rarely bowls),N/A (Squad Member),FALSE
+P0717,Gurinder Sandhu,14-06-1993,Australia,Bowler,Right-handed,Right-arm medium-fast,N/A (No IPL Record),FALSE
+P0718,Srikar Bharat,03-10-1993,India,Batter,Right-handed,Leg break googly (rarely bowls),2021,TRUE
+P0719,Kk Jiyas,19-11-1990,India,Bowler,Right-handed,Slow left-arm orthodox,2015,FALSE
+P0720,Nikhil Naik,09-11-1994,India,Batter,Right-handed,Right-arm off break (rarely bowls),2016,FALSE
+P0721,Yogesh Golwalkar,07-10-1989,India,Bowler,Right-handed,Leg break,N/A (Squad Member),FALSE
+P0722,Pardeep Sahu,21-08-1985,India,Bowler,Right Handed Bat,Right Arm Leg Break,2016,FALSE
+P0723,Barinder Sran,12-10-1992,India,Bowler,Left Handed Bat,Left Arm Medium,2015,FALSE
+P0724,Sagar Trivedi,20-10-1991,India,,,N\A,N\A,FALSE
+P0725,Kane Williamson,08-08-1990,New Zealand,Batter,Right Handed Bat,Right Arm Off Break,2015,TRUE
+P0726,Andrew Tye,12-12-1986,Australia,Bowler,Right Handed Bat,Right Arm Medium Fast,2017,FALSE
+P0727,Sean Abbott,29-02-1992,Australia,Bowler,Right Handed Bat,Right Arm Fast-Medium,2015,FALSE
+P0728,David Wiese,18-05-1985,Namibia,All-Rounder,Right Handed Bat,Right Arm Medium Fast,2015,TRUE
+P0729,Sarfaraz Khan,27-10-1997,India,Batter,Right Handed Bat,Leg Break,2015,TRUE
+P0730,Shishir Bhavane,24-09-1991,India,Batter,Left Handed Bat,N\A,N\A,FALSE
+P0731,Adam Milne,13-04-1992,New Zealand,Bowler,Right Handed Bat,Right Arm Fast,2016,FALSE
+P0732,Colin Munro,03-11-1987,New Zealand,Batter,Left Handed Bat,Right Arm Medium Fast,2016,FALSE
+P0733,Alex Hales,01-03-1989,England,Batter,Right Handed Bat,Right Arm Medium,2018,FALSE
+P0734,Murugan Ashwin,09-08-1990,India,Bowler,Right Handed Bat,Right Arm Leg Break,2016,TRUE
+P0735,Deepak Punia,27-09-1993,India,Bowler,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0736,Nathu Singh,09-08-1995,India,Bowler,Right Handed Bat,Right Arm Medium,2017,FALSE
+P0737,Kishore Kamat,31-01-1995,India,All-Rounder,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0738,Peter Handscomb,26-04-1991,Australia,Batter,Right Handed Bat,Right Arm Off Break,2016,FALSE
+P0739,Scott Boland,04-11-1989,Australia,Bowler,Right Handed Bat,Right Arm Fast Medium,2016,FALSE
+P0740,Carlos Brathwaite,18-07-1988,West Indies,All-Rounder,Right Handed Bat,Right Arm Fast-Medium,2016,FALSE
+P0741,Manan Sharma,19-03-1991,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0742,Sam Billings,15-06-1991,England,Batter,Right Handed Bat,N\A,2016,FALSE
+P0743,Akhil Herwadkar,31-10-1994,India,Batter,Left Handed Bat,Off Break,N\A,FALSE
+P0744,Farhaan Behardien,10-09-1983,South Africa,Batter,Right Handed Bat,Right Arm Fast-Medium,2016,FALSE
+P0745,Armaan Jaffer,24-10-1998,India,Batter,Right Handed Bat,Right Arm Off Break,2016,FALSE
+P0746,Akshdeep Nath,05-10-1993,India,Batter,Right Handed Bat,Right Arm Medium-Fast,2016,FALSE
+P0747,Umang Sharma,18-10-1989,India,Batter,Right Handed Bat,Right Arm Off Break,2017,FALSE
+P0748,Shivil Koushik,07-09-1995,India,Bowler,Left Handed Bat,Slow Left Arm Orthodox (Chinaman),2016,FALSE
+P0749,Vikas Tokas,09-08-1990,India,Bowler,Right Handed Bat,Right Arm Fast-Medium,2016,FALSE
+P0750,Akshay Karnewar,10-12-1992,India,All-Rounder,Left Handed Bat,Ambidextrous Spinner,2016,FALSE
+P0751,Martin Guptill,30-09-1986,New Zealand,Batter,Right Handed Bat,Right Arm Off Break,2016,FALSE
+P0752,Tabraiz Shamsi,18-02-1990,South Africa,Bowler,Right Handed Bat,Slow Left Arm Chinaman,2016,FALSE
+P0753,Jerome Taylor,26-06-1984,West Indies,Bowler,Right Handed Bat,Right Arm Fast,2011,FALSE
+P0754,Usman Khawaja,18-12-1986,Australia,Batter,Left Handed Bat,N\A,2016,FALSE
+P0755,Chris Jordan,10-04-1988,England,Bowler,Right Handed Bat,Right Arm Fast-Medium,2016,TRUE
+P0756,Hashim Amla,31-03-1983,South Africa,Batter,Right Handed Bat,Right Arm Medium,2016,FALSE
+P0757,Tymal Mills,08-12-1992,England,Bowler,Right Handed Bat,Left Arm Fast,2017,FALSE
+P0758,Mohammad Nabi,01-01-1985,Afghanistan,All-Rounder,Right Handed Bat,Right Arm Off Break,2017,FALSE
+P0759,Tanmay Agarwal,05-03-1995,India,Batter,Left Handed Bat,Right Arm Off Break,2017,FALSE
+P0760,Billy Stanlake,11-04-1994,Australia,Bowler,Left Handed Bat,Right Arm Fast,2017,FALSE
+P0761,Ben Stokes,06-04-1991,England,All-Rounder,Left Handed Bat,Right Arm Fast-Medium,2017,TRUE
+P0762,Saurabh Kumar,05-01-1993,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0763,Milind Tandon,19-12-1990,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0764,Krishnappa Gowtham,20-10-1988,India,All-Rounder,Right Handed Bat,Right Arm Off Break,2017,TRUE
+P0765,Jason Roy,21-07-1990,England,Batter,Right Handed Bat,Right Arm Medium,2017,TRUE
+P0766,Chris Woakes,03-02-1989,England,All-Rounder,Right Handed Bat,Right Arm Fast-Medium,2017,FALSE
+P0767,Chirag Suri,27-02-1995,Uae,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0768,Basil Thampi,09-11-1993,India,Bowler,Right Handed Bat,Right Arm Fast-Medium,2017,FALSE
+P0769,Shubham Agarwal,28-10-1993,India,Bowler,Right Handed Bat,Leg Break,2017,FALSE
+P0770,Tejas Baroka,15-12-1993,India,Bowler,Right Handed Bat,Right Arm Leg Break,2017,FALSE
+P0771,Pratham Singh,31-08-1992,India,Batter,Left Handed Bat,Right Arm Off Break,N\A,FALSE
+P0772,Shelley Shaurya,27-10-1995,India,All-Rounder,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0773,Sayan Ghosh,16-09-1992,India,Bowler,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0774,Ramsingh Sanjay Yadav,25-06-1995,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0775,Colin De Grandhomme,22-07-1986,New Zealand,All-Rounder,Right Handed Bat,Right Arm Fast-Medium,2017,FALSE
+P0776,Ankit Bawne,17-12-1992,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0777,Navdeep Saini,23-11-1992,India,Bowler,Right Handed Bat,Right Arm Fast,2019,TRUE
+P0778,Asela Gunaratne,01-08-1986,Sri Lanka,All-Rounder,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0779,Ankit Soni,18-02-1993,India,Bowler,Right Handed Bat,Leg Break,N\A,FALSE
+P0780,Evin Lewis,27-12-1991,West Indies,Batter,Left Handed Bat,Right Arm Medium,2018,FALSE
+P0781,Mark Wood,01-11-1990,England,Bowler,Right Handed Bat,Right Arm Fast,2018,TRUE
+P0782,Tajinder Dhillon,06-03-1992,India,All-Rounder,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0783,Sharad Lumba,09-08-1991,India,Batter,Right Handed Bat,Leg Break,N\A,FALSE
+P0784,Mohsin Khan,15-07-1998,India,Bowler,Left Handed Bat,Left Arm Fast,2022,TRUE
+P0785,M Nidheesh,05-05-1990,India,Bowler,Right Handed Bat,Right Arm Fast-Medium,N\A,FALSE
+P0786,Km Asif,24-07-1993,India,Bowler,Right Handed Bat,Right Arm Fast-Medium,2018,FALSE
+P0787,Kanishk Seth,22-11-1997,India,Bowler,Left Handed Bat,Left Arm Medium-Fast,N\A,FALSE
+P0788,Dhruv Shorey,06-05-1992,India,Batter,Right Handed Bat,Right Arm Off Break,2018,FALSE
+P0789,Kshitiz Sharma,21-12-1990,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0790,Monu Kumar,11-04-1996,India,Bowler,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0791,Chaitanya Bishnoi,25-08-1994,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0792,N Jagadeesan,24-12-1995,India,Batter,Right Handed Bat,Right Arm Off Break,2020,FALSE
+P0793,Ben Dwarshuis,23-06-1994,Australia,Bowler,Right Handed Bat,Left Arm Fast-Medium,2022,FALSE
+P0794,Mayank Dagar,11-11-1996,India,All-Rounder,Right Handed Bat,Slow Left Arm Orthodox,2023,TRUE
+P0795,Manzoor Dar,15-11-1993,India,All-Rounder,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0796,Prithvi Shaw,11-09-1999,India,Batter,Right Handed Bat,Right Arm Off Break,2018,TRUE
+P0797,Manjot Kalra,15-01-1999,India,Batter,Left Handed Bat,Right Arm Off Break,N\A,FALSE
+P0798,Sandeep Lamichhane,08-02-2000,Nepal,Bowler,Right Handed Bat,Leg Break Googly,2018,FALSE
+P0799,Liam Plunkett,04-06-1985,England,Bowler,Right Handed Bat,Right Arm Fast-Medium,2018,FALSE
+P0800,Shivam Mavi,26-11-1998,India,Bowler,Right Handed Bat,Right Arm Fast-Medium,2018,TRUE
+P0801,Cameron Delport,30-05-1989,South Africa,All-Rounder,Left Handed Bat,Right Arm Medium,2018,FALSE
+P0802,Javon Searles,21-12-1986,West Indies,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,2018,FALSE
+P0803,Tom Curran,15-03-1995,England,All-Rounder,Right Handed Bat,Right Arm Fast-Medium,2018,FALSE
+P0804,Aniruddha Joshi,11-07-1987,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0805,Pavan Deshpande,16-09-1990,India,All-Rounder,Left Handed Bat,Right Arm Off Break,N\A,FALSE
+P0806,D Arcy Short,08-09-1990,Australia,Batter,Left Handed Bat,Left Arm Chinaman,2018,FALSE
+P0807,Mehdi Hassan,14-02-1990,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0808,Zahir Khan,20-12-1999,Afghanistan,Bowler,Left Handed Bat,Leg Break Chinaman,N\A,FALSE
+P0809,Prashant Chopra,10-07-1992,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0810,Aryaman Birla,24-07-1997,India,Batter,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0811,Jatin Saxena,08-04-1982,India,All-Rounder,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0812,Ish Sodhi,31-10-1992,New Zealand,Bowler,Right Handed Bat,Leg Break Googly,2018,FALSE
+P0813,David Willey,28-02-1990,England,All-Rounder,Left Handed Bat,Left Arm Fast-Medium,2018,FALSE
+P0814,Junior Dala,29-12-1989,South Africa,Bowler,Right Handed Bat,Right Arm Fast-Medium,N\A,FALSE
+P0815,Prayas Barman,21-10-2002,India,All-Rounder,Right Handed Bat,Leg Break,2019,FALSE
+P0816,Jonny Bairstow,26-09-1989,England,Batter,Right Handed Bat,Right Arm Off Break,2019,TRUE
+P0817,Joe Denly,16-03-1986,England,Batter,Right Handed Bat,Leg Break Googly,2019,FALSE
+P0818,Shrikant Mundhe,27-08-1988,India,All-Rounder,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0819,Harry Gurney,25-10-1986,England,Bowler,Left Handed Bat,Left Arm Fast-Medium,2019,FALSE
+P0820,Prithvi Raj Yarra,20-12-1998,India,Bowler,Left Handed Bat,Left Arm Medium-Fast,2019,FALSE
+P0821,Keemo Paul,21-02-1998,West Indies,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,2019,FALSE
+P0822,Anmolpreet Singh,28-03-1998,India,Batter,Right Handed Bat,Right Arm Off Break,2021,FALSE
+P0823,Pankaj Jaiswal,09-12-1995,India,All-Rounder,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0824,Bandaru Ayyappa,19-12-1992,India,Bowler,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0825,Shubham Ranjane,03-10-1994,India,All-Rounder,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0826,Ashton Turner,25-01-1993,Australia,All-Rounder,Right Handed Bat,Right Arm Off Break,2019,FALSE
+P0827,Oshane Thomas,18-02-1997,West Indies,Bowler,Right Handed Bat,Right Arm Fast,2019,FALSE
+P0828,Hardus Viljoen,03-06-1989,South Africa,Bowler,Right Handed Bat,Right Arm Fast-Medium,2019,FALSE
+P0829,Agnivesh Ayachi,28-09-1998,India,Bowler,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0830,Jason Behrendorff,20-04-1990,Australia,Bowler,Right Handed Bat,Left Arm Fast-Medium,2019,TRUE
+P0831,Alzarri Joseph,20-11-1996,West Indies,Bowler,Right Handed Bat,Right Arm Fast,2019,TRUE
+P0832,Scott Kuggeleijn,13-01-1992,New Zealand,All-Rounder,Right Handed Bat,Right Arm Fast-Medium,2019,FALSE
+P0833,Matthew Kelly,12-07-1994,Australia,Bowler,Right Handed Bat,Right Arm Fast-Medium,N\A,FALSE
+P0834,Digvijay Deshmukh,14-04-1998,India,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0835,Prince Balwant Rai,05-02-1998,India,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0836,Sheldon Cottrell,19-08-1989,West Indies,Bowler,Left Handed Bat,Left Arm Fast-Medium,2020,FALSE
+P0837,Alex Carey,27-08-1991,Australia,Batter,Left Handed Bat,N\A,2020,FALSE
+P0838,Daniel Sams,27-10-1992,Australia,All-Rounder,Right Handed Bat,Left Arm Fast-Medium,2020,FALSE
+P0839,Lalit Yadav,01-03-1997,India,All-Rounder,Right Handed Bat,Right Arm Off Break,2020,TRUE
+P0840,Ishan Porel,09-05-1998,India,Bowler,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0841,Priyam Garg,30-11-2000,India,Batter,Right Handed Bat,Right Arm Medium,2020,FALSE
+P0842,Josh Philippe,06-01-1997,Australia,Batter,Right Handed Bat,N\A,2020,FALSE
+P0843,Virat Singh,12-08-1997,India,Batter,Left Handed Bat,Right Arm Leg Break,2021,FALSE
+P0844,Bavanaka Sandeep,21-04-1992,India,Batter,Left Handed Bat,Right Arm Leg Break,N\A,FALSE
+P0845,Fabian Allen,05-07-1995,West Indies,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,2021,FALSE
+P0846,Sanjay Yadav,05-05-1995,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,2022,TRUE
+P0847,Isuru Udana,17-02-1988,Sri Lanka,Bowler,Right Handed Bat,Left Arm Medium-Fast,2020,FALSE
+P0848,Kartik Tyagi,11-08-2000,India,Bowler,Right Handed Bat,Right Arm Fast-Medium,2020,TRUE
+P0849,Chris Green,16-10-1993,Australia,All-Rounder,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0850,Ali Khan,13-12-1990,Usa,Bowler,Right Handed Bat,Right Arm Fast-Medium,N\A,FALSE
+P0851,Tom Banton,11-03-1998,England,Batter,Right Handed Bat,Right Arm Leg Break,2020,FALSE
+P0852,Finn Allen,22-04-1999,New Zealand,Batter,Right Handed Bat,Right Arm Off Break,N\A,TRUE
+P0853,Suyash Prabhudessai,12-06-1997,India,Batter,Right Handed Bat,Right Arm Medium,2022,TRUE
+P0854,Mohammed Azharuddeen,22-03-1994,India,Batter,Right Handed Bat,N\A,N\A,FALSE
+P0855,Bhagath Varma,21-09-1998,India,All-Rounder,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0856,Harishankar Reddy,06-02-1998,India,Bowler,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0857,Hari Nishanth,16-08-1996,India,Batter,Left Handed Bat,Right Arm Off Break,N\A,FALSE
+P0858,Lukman Meriwala,12-11-1991,India,Bowler,Left Handed Bat,Left Arm Medium-Fast,2021,FALSE
+P0859,Ripal Patel,28-09-1995,India,All-Rounder,Right Handed Bat,Right Arm Off Break,2021,TRUE
+P0860,Jhye Richardson,20-09-1996,Australia,Bowler,Right Handed Bat,Right Arm Fast-Medium,2021,FALSE
+P0861,Riley Meredith,21-06-1996,Australia,Bowler,Right Handed Bat,Right Arm Fast,2021,FALSE
+P0862,Kuldip Yadav,15-09-1996,India,Bowler,Left Handed Bat,Slow Left Arm Orthodox,2017,FALSE
+P0863,Dawid Malan,09-03-1987,England,Batter,Left Handed Bat,Leg Break,2021,FALSE
+P0864,Utkarsh Singh,27-05-1994,India,All-Rounder,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0865,Shams Mulani,13-03-1997,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,2023,TRUE
+P0866,Roosh Kalaria,16-01-1993,India,Bowler,Left Handed Bat,Left Arm Medium,N\A,FALSE
+P0867,George Garton,15-04-1997,England,All-Rounder,Left Handed Bat,Left Arm Fast-Medium,2021,FALSE
+P0868,Adil Rashid,17-02-1988,England,Bowler,Right Handed Bat,Leg Break Googly,2023,FALSE
+P0869,Umran Malik,22-11-1999,India,Bowler,Right Handed Bat,Right Arm Fast,2021,TRUE
+P0870,Dominic Drakes,02-06-1998,West Indies,All-Rounder,Left Handed Bat,Left Arm Fast-Medium,2021,FALSE
+P0871,Subhranshu Senapati,30-12-1996,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0872,Prashant Solanki,22-02-2000,India,Bowler,Right Handed Bat,Leg Break Googly,2022,TRUE
+P0873,Chamika Karunaratne,29-05-1996,Sri Lanka,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0874,Baba Indrajith,07-08-1994,India,Batter,Right Handed Bat,Right Arm Leg Break,2022,FALSE
+P0875,Abhijeet Tomar,14-03-1999,India,Batter,Right Handed Bat,Right Arm Off Break,2022,FALSE
+P0876,Ramesh Kumar,22-11-1994,India,Bowler,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0877,Ashwin Hebbar,29-11-1995,India,Batter,Right Handed Bat,Right Arm Medium,2022,FALSE
+P0878,Yash Dhull,11-11-2002,India,Batter,Right Handed Bat,Right Arm Off Break,2023,TRUE
+P0879,Vicky Ostwal,09-01-2002,India,Bowler,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0880,Hrithik Shokeen,14-08-2000,India,All-Rounder,Right Handed Bat,Right Arm Off Break,2022,TRUE
+P0881,Rahul Buddhi,20-09-1997,India,Batter,Left Handed Bat,Right Arm Off Break,N\A,FALSE
+P0882,Bhanuka Rajapaksa,24-10-1991,Sri Lanka,Batter,Left Handed Bat,Right Arm Medium,2022,FALSE
+P0883,Odean Smith,11-01-1996,West Indies,All-Rounder,Right Handed Bat,Right Arm Fast-Medium,2022,FALSE
+P0884,Benny Howell,10-05-1988,England,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0885,Baltej Singh,20-11-1990,India,Bowler,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0886,Writtick Chatterjee,28-09-1992,India,All-Rounder,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0887,Prerak Mankad,23-04-1994,India,All-Rounder,Right Handed Bat,Right Arm Medium,2023,TRUE
+P0888,Ansh Patel,19-12-1999,India,Bowler,Left Handed Bat,Left Arm Medium-Fast,N\A,FALSE
+P0889,Aneeshwar Gautam,27-01-2002,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0890,Matthew Wade,26-12-1987,Australia,Batter,Left Handed Bat,Right Arm Medium,2011,FALSE
+P0891,Karan Sharma,31-10-1988,India,All-Rounder,Right Handed Bat,Leg Break Googly,2013,TRUE
+P0892,Ravikumar Samarth,22-01-1993,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0893,Saurabh Dubey,18-05-1998,India,Bowler,Left Handed Bat,Left Arm Medium-Fast,N\A,FALSE
+P0894,Rassie Van Der Dussen,02-07-1989,South Africa,Batter,Right Handed Bat,Leg Break Googly,2022,FALSE
+P0895,Daryl Mitchell,20-05-1991,New Zealand,All-Rounder,Right Handed Bat,Right Arm Medium,2022,TRUE
+P0896,Obed Mccoy,01-04-1997,West Indies,Bowler,Left Handed Bat,Left Arm Fast-Medium,2022,TRUE
+P0897,Anunay Singh,01-03-1999,India,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0898,Shubham Garhwal,18-10-1995,India,All-Rounder,Left Handed Bat,Right Arm Medium,N\A,FALSE
+P0899,Dwaine Pretorius,29-03-1989,South Africa,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,2022,FALSE
+P0900,Kyle Mayers,09-08-1992,West Indies,All-Rounder,Left Handed Bat,Right Arm Medium,2023,TRUE
+P0901,Sushant Mishra,23-12-2000,India,Bowler,Right Handed Bat,Left Arm Medium-Fast,N\A,TRUE
+P0902,Joshua Little,23-12-1999,Ireland,Bowler,Right Handed Bat,Left Arm Fast-Medium,2023,TRUE
+P0903,Gary Kirsten,23-11-2067,South Africa,Head Coach,Left Handed Bat,Right Arm Off Break,2011,TRUE
+P0904,Aashish Kapoor,25-03-1971,India,Support Staff/Selector,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0905,Sikandar Raza,24-04-1986,Zimbabwe,All-Rounder,Right Handed Bat,Right Arm Off Break,2023,TRUE
+P0906,Matthew Short,11-08-1995,Australia,All-Rounder,Right Handed Bat,Right Arm Off Break,2023,FALSE
+P0907,Vidhwath Kaverappa,25-02-1999,India,Bowler,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0908,Shivam Singh,20-11-1994,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0909,Trevor Bayliss,21-12-2062,Australia,Head Coach,Right Handed Bat,Right Arm Off Break,2011,TRUE
+P0910,James Foster,15-01-1980,England,Assistant Coach,Right Handed Bat,N\A,N\A,TRUE
+P0911,Chris Donaldson,27-05-1975,New Zealand,Fitness Trainer,,N\A,N\A,TRUE
+P0912,Naveen-Ul-Haq,23-09-1999,Afghanistan,Bowler,Right Handed Bat,Right Arm Medium-Fast,2023,TRUE
+P0913,Vijay Dahiya,05-10-1973,India,Assistant Coach,Right Handed Bat,N\A,2008,TRUE
+P0914,Biju George,06-05-2066,India,Fielding Coach,,N\A,N\A,TRUE
+P0915,Pravin Amre,14-08-2068,India,Assistant Coach,Right Handed Bat,Right Arm Off Break,2008,TRUE
+P0916,Harry Brook,22-02-1999,England,Batter,Right Handed Bat,Right Arm Medium,2023,TRUE
+P0917,Vivrant Sharma,22-10-2002,India,All-Rounder,Left Handed Bat,Right Arm Leg Break,2023,TRUE
+P0918,Upendra Yadav,10-08-1996,India,Batter,Right Handed Bat,N\A,N\A,FALSE
+P0919,Akeal Hosein,25-04-1993,West Indies,Bowler,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0920,Samarth Vyas,28-11-1995,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0921,Sanvir Singh,10-12-1996,India,All-Rounder,Right Handed Bat,Right Arm Medium,2023,TRUE
+P0922,Abdul Basith,10-04-1998,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0923,Akash Vasisht,29-12-1994,India,All-Rounder,Left Handed Bat,Right Arm Off Break,N\A,FALSE
+P0924,Joe Root,30-12-1990,England,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0925,Brian Lara,05-02-1969,West Indies,Head Coach,Left Handed Bat,Leg Break Googly,N\A,FALSE
+P0926,Trevor Penney,06-04-2068,Zimbabwe,Assistant Coach,Right Handed Bat,N\A,N\A,TRUE
+P0927,Siddhartha Lahiri,08-01-1971,India,Assistant Coach,Right Handed Bat,N\A,N\A,TRUE
+P0928,Michael Bracewell,14-02-1991,New Zealand,All-Rounder,Left Handed Bat,Right Arm Off Break,2023,FALSE
+P0929,Sonu Yadav,22-11-1999,India,All-Rounder,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0930,Rajan Kumar,07-08-1996,India,Bowler,Left Handed Bat,Left Arm Fast-Medium,N\A,FALSE
+P0931,Avinash Singh,28-07-1999,India,Bowler,Right Handed Bat,Right Arm Fast,N\A,FALSE
+P0932,Himanshu Sharma,06-06-1998,India,Bowler,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0933,Duan Jansen,05-01-2000,South Africa,Bowler,Right Handed Bat,Left Arm Fast,2023,FALSE
+P0934,Raghav Goyal,02-12-2001,India,Bowler,Left Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0935,Mike Hesson,30-10-1974,New Zealand,Director of Cricket,,N\A,2018,FALSE
+P0936,James Pamment,05-09-1969,New Zealand,Fielding Coach,Right Handed Bat,N\A,N\A,FALSE
+P0937,Cameron Green,06-03-1999,Australia,All-Rounder,Right Handed Bat,Right Arm Fast-Medium,2023,TRUE
+P0938,Litton Das,13-10-1994,Bangladesh,Batter,Right Handed Bat,N\A,2023,FALSE
+P0939,Aarya Desai,05-03-2002,India,Batter,Left Handed Bat,Right Arm Off Break,N\A,FALSE
+P0940,Sisanda Magala,01-07-1991,South Africa,Bowler,Right Handed Bat,Right Arm Fast-Medium,2023,FALSE
+P0941,Arpit Guleria,04-12-1997,India,Bowler,Right Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0942,Johnson Charles,14-01-1989,West Indies,Batter,Right Handed Bat,N\A,N\A,FALSE
+P0943,Aravelly Avanish,06-02-2005,India,Batter,Left Handed Bat,N\A,N\A,TRUE
+P0944,Saurav Chauhan,27-05-2000,India,Batter,Left Handed Bat,Right Arm Off Break,2024,TRUE
+P0945,Sumit Kumar,16-12-1996,India,All-Rounder,Right Handed Bat,Right Arm Medium,N\A,TRUE
+P0946,Tanay Thyagarajan,20-11-1995,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,N\A,TRUE
+P0947,Prince Choudhary,09-08-2002,India,Bowler,Right Handed Bat,Leg Break,N\A,TRUE
+P0948,Vishwanath Singh,14-10-1998,India,All-Rounder,Right Handed Bat,Right Arm Medium,N\A,TRUE
+P0949,Gnaneswara Rao,20-11-1994,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,TRUE
+P0950,Sakib Hussain,12-12-2004,India,Bowler,Right Handed Bat,Right Arm Medium-Fast,N\A,TRUE
+P0951,Jhatavedh Subramanyan,03-08-1999,India,Bowler,Right Handed Bat,Leg Break Googly,N\A,TRUE
+P0952,Tanush Kotian,16-10-1998,India,All-Rounder,Right Handed Bat,Right Arm Off Break,2024,TRUE
+P0953,Tom Kohler-Cadmore,19-08-1994,England,Batter,Right Handed Bat,Right Arm Off Break,N\A,TRUE
+P0954,Abid Mushtaq,17-01-1997,India,All-Rounder,Left Handed Bat,Slow Left Arm Orthodox,N\A,TRUE
+P0955,Sharath Br,28-10-1996,India,Batter,Right Handed Bat,N\A,N\A,TRUE
+P0956,Shivalik Sharma,26-09-1998,India,Batter,Left Handed Bat,Right Arm Off Break,N\A,TRUE
+P0957,Allah Ghazanfar,15-03-2007,Afghanistan,Bowler,Right Handed Bat,Right Arm Off Break,N\A,TRUE
+P0958,Neil Mckenzie,24-11-1975,South Africa,Batter,Right Handed Bat,Right Arm Off Break,N\A,TRUE
+P0959,Shai Hope,22-11-1993,West Indies,Batter,Right Handed Bat,N\A,2024,TRUE
+P0960,Luke Wood,08-02-1995,England,Bowler,Left Handed Bat,Left Arm Fast-Medium,2024,TRUE
+P0961,Keshav Maharaj,02-07-1990,South Africa,Bowler,Left Handed Bat,Slow Left Arm Orthodox,2024,TRUE
+P0962,Vijayakanth Viyaskanth,12-05-2001,Sri Lanka,Bowler,Right Handed Bat,Leg Break,2024,TRUE
+P0963,Harvik Desai,10-04-1999,India,Batter,Right Handed Bat,N\A,N\A,TRUE
+P0964,Lizaad Williams,10-01-1993,South Africa,Bowler,Right Handed Bat,Right Arm Fast-Medium,N\A,TRUE
+P0965,Richard Gleeson,12-02-1987,England,Bowler,Right Handed Bat,Right Arm Fast-Medium,N\A,TRUE
+P0966,Gulbadin Naib,16-03-1991,Afghanistan,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,N\A,TRUE
+P0967,Ishan Malhotra,23-05-1985,India,All-Rounder,Right Handed Bat,Right Arm Medium,2010,FALSE
+P0968,Deepak Chougule,25-06-1984,India,Batter,Right Handed Bat,Right Arm Off Break,N\A,FALSE
+P0969,Michael Klinger,07-04-1980,Australia,Batter,Right Handed Bat,N\A,2011,FALSE
+P0970,Steve O'Keefe,12-09-1984,Australia,Bowler,Right Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0971,Bhareth Np,20-11-1994,India,All-Rounder,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0972,Nuwan Pradeep,19-10-1986,Sri Lanka,Bowler,Right Handed Bat,Right Arm Fast-Medium,N\A,FALSE
+P0973,Jonathan Vandiar,25-04-1990,South Africa,Batter,Left Handed Bat,Right Arm Leg Break,N\A,FALSE
+P0974,Johan Van Der Wath,01-10-1978,South Africa,All-Rounder,Right Handed Bat,Right Arm Fast-Medium,2010,FALSE
+P0975,Robbie Frylinck,17-09-1984,South Africa,All-Rounder,Left Handed Bat,Right Arm Medium-Fast,N\A,FALSE
+P0976,Vivek Yadav,16-12-1984,India,Bowler,Right Handed Bat,Right Arm Leg Break,2011,FALSE
+P0977,Sarul Kanwar,11-08-1988,India,Batter,Right Handed Bat,Right Arm Off Break,2011,FALSE
+P0978,Santosh Yadav,12-07-1989,India,All-Rounder,Right Handed Bat,Right Arm Medium,N\A,FALSE
+P0979,Imtiyaz Ahmed,16-11-1985,India,Bowler,Left Handed Bat,Left Arm Medium-Fast,2011,FALSE
+P0980,Ganesh Gaikwad,21-10-1989,India,Batter,Right Handed Bat,N\A,N\A,FALSE
+P0981,Tim Paine,12-08-1984,Australia,Batter,Right Handed Bat,N\A,2011,FALSE
+P0982,Ray Price,06-12-1976,Zimbabwe,Bowler,Right Handed Bat,Slow Left Arm Orthodox,N\A,FALSE
+P0983,Aman Hakim Khan,23-11-1996,India,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,2022,TRUE
+P0984,Akash Singh,26-04-2002,India,Bowler,Right Handed Bat,Left Arm Medium-Fast,2023,TRUE
+P0985,Rajvardhan Hangargekar,10-10-2002,India,All-Rounder,Right Handed Bat,Right Arm Medium-Fast,2023,TRUE
+P0986,Sudhesan Midhun,23-10-1994,India,Bowler,Right Handed Bat,Leg Break Googly,N\A,FALSE
+P0987,Dilshan Madushanka,18-09-2000,Sri Lanka,Bowler,Right Handed Bat,Left Arm Fast Medium-Fast,2024,TRUE
+P0988,Joel Paris,11-12-1992,Australia,Bowler,Left Handed Bat,Left Arm Fast Medium-Fast,2016,FALSE
+P0989,Gus Atkinson,19-01-1998,England,Bowler,Right Handed Bat,Right Arm Fats Medium-Fast,2023,TRUE
+P0990,Brydon Carse,31-07-1995,England,All-Rounder,Right Handed Bat,Right Arm Fats Medium-Fast,N\A,TRUE

@@ -1,0 +1,687 @@
+season,player_id,age_season_wise,primary_role,nationality_type,auction_type,played_ipl_matches,experience_level,capped_status,base_price_lkh,final_price_lkh,role_impact_score,final_confidence_flag,Indian_Role_Impact,Overseas_Role_Impact,Role Dependency Index,role_dependency_class,PIR
+2014,P0286,30,BAT_MO,Overseas,mega,13,Early,Capped,150.0,475.0,49.167,High,418.58,516.24,0.55,Balanced,3.167
+2014,P0127,33,BAT_PP,Overseas,mega,48,Core,Capped,200.0,325.0,56.8,High,822.6,450.28,0.35,Indian Dominated,1.625
+2014,P0071,31,BAT_PP,Overseas,mega,35,Core,Capped,150.0,450.0,89.6,High,822.6,450.28,0.35,Indian Dominated,3.0
+2014,P0062,35,BOWL_PP,Indian,mega,54,Core,Capped,200.0,200.0,66.667,High,171.67,178.33,0.51,Balanced,1.0
+2014,P0509,26,BAT_FN,Indian,mega,15,Early,Capped,100.0,200.0,12.538,Low Sample,1631.15,1021.38,0.39,Balanced,2.0
+2014,P0656,33,BOWL_PP,Overseas,mega,1,Rookie,Capped,30.0,30.0,54.167,High,171.67,178.33,0.51,Balanced,1.0
+2014,P0289,31,BOWL_PP,Overseas,mega,9,Early,Capped,100.0,100.0,55.833,High,171.67,178.33,0.51,Balanced,1.0
+2014,P0113,35,BAT_FN,Indian,mega,43,Core,Uncapped,30.0,30.0,65.592,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0651,25,BOWL_PP,Indian,mega,2,Rookie,Uncapped,10.0,150.0,55.0,High,171.67,178.33,0.51,Balanced,15.0
+2014,P0402,22,BAT_PP,Overseas,mega,3,Rookie,Capped,100.0,350.0,64.8,High,822.6,450.28,0.35,Indian Dominated,3.5
+2014,P0443,24,BAT_FN,Indian,mega,3,Rookie,Capped,100.0,425.0,15.017,Low Sample,1631.15,1021.38,0.39,Balanced,4.25
+2014,P0208,34,BAT_PP,Overseas,mega,21,Early,Capped,200.0,900.0,61.6,High,822.6,450.28,0.35,Indian Dominated,4.5
+2014,P0178,30,BAT_PP,Indian,mega,64,Core,Capped,200.0,500.0,22.4,High,822.6,450.28,0.35,Indian Dominated,2.5
+2014,P0006,29,BAT_AN,Indian,mega,92,Veteran,Capped,200.0,1250.0,31.667,High,351.67,291.08,0.45,Balanced,6.25
+2014,P0172,30,BAT_MO,Overseas,mega,39,Core,Capped,100.0,220.0,68.333,High,418.58,516.24,0.55,Balanced,2.2
+2014,P0153,30,BAT_FN,Overseas,mega,51,Core,Capped,200.0,200.0,44.342,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0008,29,BAT_MO,Indian,mega,65,Core,Capped,200.0,280.0,44.444,High,418.58,516.24,0.55,Balanced,1.4
+2014,P0091,33,BAT_MO,Indian,mega,42,Core,Capped,50.0,150.0,10.625,Low Sample,418.58,516.24,0.55,Balanced,3.0
+2014,P0269,23,BAT_FN,Indian,mega,24,Early,Capped,100.0,280.0,9.35,Low Sample,1631.15,1021.38,0.39,Balanced,2.8
+2014,P0690,24,BAT_FN,Overseas,mega,0,Rookie,Capped,30.0,100.0,42.429,Low Sample,1631.15,1021.38,0.39,Balanced,3.333
+2014,P0366,23,BAT_PP,Indian,mega,29,Core,Uncapped,10.0,160.0,39.44,Low Sample,822.6,450.28,0.35,Indian Dominated,16.0
+2014,P0129,24,BAT_FN,Indian,mega,6,Early,Uncapped,20.0,45.0,31.096,Low Sample,1631.15,1021.38,0.39,Balanced,2.25
+2014,P0305,24,BAT_FN,Indian,mega,4,Rookie,Uncapped,20.0,40.0,41.083,Low Sample,1631.15,1021.38,0.39,Balanced,2.0
+2014,P0337,25,BAT_FN,Overseas,mega,18,Early,Capped,100.0,100.0,31.096,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0259,29,BAT_FN,Indian,mega,23,Early,Uncapped,30.0,200.0,88.333,High,1631.15,1021.38,0.39,Balanced,6.667
+2014,P0309,25,BAT_FN,Indian,mega,29,Core,Uncapped,30.0,85.0,15.3,Low Sample,1631.15,1021.38,0.39,Balanced,2.833
+2014,P0297,33,BAT_FN,Overseas,mega,17,Early,Capped,200.0,650.0,62.9,Low Sample,1631.15,1021.38,0.39,Balanced,3.25
+2014,P0010,36,BAT_PP,Indian,mega,79,Veteran,Capped,200.0,320.0,86.4,High,822.6,450.28,0.35,Indian Dominated,1.6
+2014,P0197,32,BAT_FN,Overseas,mega,4,Rookie,Capped,200.0,325.0,82.333,High,1631.15,1021.38,0.39,Balanced,1.625
+2014,P0246,26,BAT_PP,Indian,mega,24,Early,Capped,150.0,190.0,30.4,High,822.6,450.28,0.35,Indian Dominated,1.267
+2014,P0090,30,BAT_AN,Indian,mega,47,Core,Capped,100.0,220.0,70.833,High,351.67,291.08,0.45,Balanced,2.2
+2014,P0308,26,BAT_AN,Overseas,mega,5,Early,Capped,100.0,600.0,90.0,High,351.67,291.08,0.45,Balanced,6.0
+2014,P0023,33,BAT_FN,Indian,mega,64,Core,Capped,50.0,180.0,12.538,Low Sample,1631.15,1021.38,0.39,Balanced,3.6
+2014,P0645,24,BAT_FN,Indian,mega,6,Early,Uncapped,20.0,300.0,56.808,Low Sample,1631.15,1021.38,0.39,Balanced,15.0
+2014,P0257,23,BAT_PP,Indian,mega,41,Core,Uncapped,30.0,80.0,3.4,Low Sample,822.6,450.28,0.35,Indian Dominated,2.667
+2014,P0450,21,BAT_FN,Indian,mega,4,Rookie,Uncapped,30.0,85.0,16.221,Low Sample,1631.15,1021.38,0.39,Balanced,2.833
+2014,P0504,20,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,75.0,52.842,Low Sample,1631.15,1021.38,0.39,Balanced,3.75
+2014,P0696,24,BAT_FN,Overseas,mega,0,Rookie,Uncapped,30.0,180.0,7.933,Low Sample,1631.15,1021.38,0.39,Balanced,6.0
+2014,P0365,28,BOWL_PP,Indian,mega,26,Core,Capped,50.0,65.0,50.0,High,171.67,178.33,0.51,Balanced,1.3
+2014,P0698,21,BAT_FN,Indian,mega,0,Rookie,Uncapped,10.0,10.0,76.712,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0697,27,BAT_FN,Indian,mega,0,Rookie,Uncapped,10.0,10.0,29.892,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0104,39,BAT_AN,Overseas,mega,90,Veteran,Capped,200.0,550.0,20.0,High,351.67,291.08,0.45,Balanced,2.75
+2014,P0067,29,BAT_PP,Indian,mega,91,Veteran,Capped,200.0,500.0,76.8,High,822.6,450.28,0.35,Indian Dominated,2.5
+2014,P0317,27,BAT_MO,Overseas,mega,15,Early,Capped,100.0,280.0,64.722,High,418.58,516.24,0.55,Balanced,2.8
+2014,P0015,32,BAT_MO,Indian,mega,91,Veteran,Capped,200.0,325.0,84.722,High,418.58,516.24,0.55,Balanced,1.625
+2014,P0188,30,BAT_FN,Overseas,mega,41,Core,Capped,150.0,280.0,32.158,Low Sample,1631.15,1021.38,0.39,Balanced,1.867
+2014,P0051,30,BAT_FN,Indian,mega,77,Veteran,Capped,150.0,280.0,22.242,Low Sample,1631.15,1021.38,0.39,Balanced,1.867
+2014,P0233,27,BAT_FN,Indian,mega,47,Core,Capped,100.0,260.0,18.7,Low Sample,1631.15,1021.38,0.39,Balanced,2.6
+2014,P0034,26,BAT_FN,Indian,mega,87,Veteran,Capped,50.0,425.0,73.808,Low Sample,1631.15,1021.38,0.39,Balanced,8.5
+2014,P0064,25,BAT_AN,Indian,mega,48,Core,Uncapped,20.0,170.0,36.667,High,351.67,291.08,0.45,Balanced,8.5
+2014,P0302,24,BAT_FN,Indian,mega,1,Rookie,Uncapped,20.0,70.0,81.5,High,1631.15,1021.38,0.39,Balanced,3.5
+2014,P0313,34,BAT_FN,Overseas,mega,13,Early,Uncapped,100.0,100.0,74.092,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0159,39,BAT_PP,Overseas,mega,46,Core,Capped,200.0,500.0,34.4,High,822.6,450.28,0.35,Indian Dominated,2.5
+2014,P0686,24,BAT_AN,Overseas,mega,0,Rookie,Capped,100.0,450.0,67.5,High,351.67,291.08,0.45,Balanced,4.5
+2014,P0369,28,BAT_PP,Indian,mega,3,Rookie,Uncapped,20.0,20.0,45.6,High,822.6,450.28,0.35,Indian Dominated,1.0
+2014,P0251,27,BAT_PP,Indian,mega,12,Early,Uncapped,20.0,160.0,63.2,High,822.6,450.28,0.35,Indian Dominated,8.0
+2014,P0494,21,BAT_FN,Indian,mega,2,Rookie,Uncapped,20.0,120.0,10.412,Low Sample,1631.15,1021.38,0.39,Balanced,6.0
+2014,P0489,21,BAT_FN,Indian,mega,0,Rookie,Uncapped,10.0,10.0,49.654,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0077,28,BAT_FN,Indian,mega,79,Veteran,Capped,200.0,325.0,19.763,Low Sample,1631.15,1021.38,0.39,Balanced,1.625
+2014,P0688,27,BAT_PP,Overseas,mega,0,Rookie,Uncapped,20.0,20.0,41.48,Low Sample,822.6,450.28,0.35,Indian Dominated,1.0
+2014,P0124,40,BAT_FN,Overseas,mega,62,Core,Capped,200.0,240.0,70.125,Low Sample,1631.15,1021.38,0.39,Balanced,1.2
+2014,P0335,25,BAT_FN,Overseas,mega,22,Early,Capped,200.0,400.0,77.0,High,1631.15,1021.38,0.39,Balanced,2.0
+2014,P0066,31,BAT_PP,Indian,mega,55,Core,Capped,30.0,100.0,19.04,Low Sample,822.6,450.28,0.35,Indian Dominated,3.333
+2014,P0653,23,BAT_FN,Overseas,mega,3,Rookie,Capped,100.0,100.0,17.496,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0703,26,BAT_FN,Overseas,mega,5,Early,Capped,50.0,120.0,58.508,Low Sample,1631.15,1021.38,0.39,Balanced,2.4
+2014,P0118,28,BAT_FN,Indian,mega,68,Core,Uncapped,30.0,170.0,61.2,Low Sample,1631.15,1021.38,0.39,Balanced,5.667
+2014,P0349,25,BAT_AN,Overseas,mega,20,Early,Uncapped,30.0,30.0,41.083,Low Sample,351.67,291.08,0.45,Balanced,1.0
+2014,P0063,26,BAT_FN,Indian,mega,33,Core,Uncapped,30.0,110.0,62.262,Low Sample,1631.15,1021.38,0.39,Balanced,3.667
+2014,P0375,23,BAT_PP,Indian,mega,2,Rookie,Uncapped,10.0,75.0,78.4,High,822.6,450.28,0.35,Indian Dominated,7.5
+2014,P0547,21,BAT_FN,Indian,mega,0,Rookie,Uncapped,10.0,10.0,54.683,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0002,32,BAT_FN,Indian,mega,0,Rookie,Uncapped,10.0,10.0,23.304,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0542,43,BAT_FN,Indian,mega,3,Rookie,Uncapped,10.0,10.0,23.162,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0041,33,BAT_MO,Indian,mega,70,Core,Capped,200.0,1400.0,80.556,High,418.58,516.24,0.55,Balanced,7.0
+2014,P0033,29,BAT_PP,Indian,mega,67,Core,Capped,100.0,275.0,41.6,High,822.6,450.28,0.35,Indian Dominated,2.75
+2014,P0024,33,BAT_FN,Overseas,mega,78,Veteran,Capped,150.0,240.0,57.092,Low Sample,1631.15,1021.38,0.39,Balanced,1.6
+2014,P0094,30,BAT_FN,Indian,mega,55,Core,Capped,100.0,150.0,13.742,Low Sample,1631.15,1021.38,0.39,Balanced,1.5
+2014,P0507,24,BAT_FN,Overseas,mega,0,Rookie,Capped,200.0,500.0,48.733,Low Sample,1631.15,1021.38,0.39,Balanced,2.5
+2014,P0026,42,BOWL_PP,Overseas,mega,61,Core,Capped,100.0,100.0,68.333,High,171.67,178.33,0.51,Balanced,1.0
+2014,P0318,25,BAT_FN,Indian,mega,12,Early,Capped,150.0,200.0,50.504,Low Sample,1631.15,1021.38,0.39,Balanced,1.333
+2014,P0271,26,BAT_FN,Indian,mega,10,Early,Uncapped,30.0,30.0,79.05,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0295,24,BAT_FN,Indian,mega,1,Rookie,Uncapped,10.0,10.0,17.496,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0070,30,BAT_PP,Indian,mega,11,Early,Uncapped,10.0,10.0,50.32,Low Sample,822.6,450.28,0.35,Indian Dominated,1.0
+2014,P0342,30,BAT_FN,Indian,mega,2,Rookie,Uncapped,20.0,20.0,58.508,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0367,24,BAT_FN,Indian,mega,12,Early,Uncapped,30.0,40.0,77.775,Low Sample,1631.15,1021.38,0.39,Balanced,1.333
+2014,P0182,28,BAT_AN,Overseas,mega,55,Core,Capped,150.0,550.0,72.5,High,351.67,291.08,0.45,Balanced,3.667
+2014,P0002,32,BAT_FN,Indian,mega,76,Veteran,Capped,200.0,475.0,23.304,Low Sample,1631.15,1021.38,0.39,Balanced,2.375
+2014,P0649,31,BAT_MO,Overseas,mega,10,Early,Capped,100.0,350.0,36.361,Low Sample,418.58,516.24,0.55,Balanced,3.5
+2014,P0280,28,BAT_PP,Overseas,mega,23,Early,Capped,100.0,400.0,48.0,High,822.6,450.28,0.35,Indian Dominated,4.0
+2014,P0175,31,BAT_AN,Indian,mega,56,Core,Capped,50.0,50.0,75.833,High,351.67,291.08,0.45,Balanced,1.0
+2014,P0036,30,BAT_FN,Indian,mega,88,Veteran,Capped,150.0,240.0,40.517,Low Sample,1631.15,1021.38,0.39,Balanced,1.6
+2014,P0336,24,BAT_FN,Indian,mega,31,Core,Capped,150.0,425.0,10.412,Low Sample,1631.15,1021.38,0.39,Balanced,2.833
+2014,P0087,26,BOWL_MO,Indian,mega,59,Core,Capped,150.0,425.0,80.0,High,139.5,0.0,0.0,Indian Dominated,2.833
+2014,P0191,27,BAT_FN,Overseas,mega,15,Early,Capped,100.0,100.0,37.4,Low Sample,1631.15,1021.38,0.39,Balanced,1.0
+2014,P0080,32,BAT_MO,Indian,mega,58,Core,Capped,30.0,55.0,24.083,Low Sample,418.58,516.24,0.55,Balanced,1.833
+2014,P0602,22,BAT_MO,Indian,mega,5,Early,Uncapped,10.0,100.0,20.833,High,418.58,516.24,0.55,Balanced,10.0
+2014,P0654,25,BOWL_MO,Indian,mega,2,Rookie,Uncapped,20.0,95.0,59.5,Low Sample,139.5,0.0,0.0,Indian Dominated,4.75
+2014,P0219,27,BAT_FN,Indian,mega,14,Early,Uncapped,30.0,375.0,69.629,Low Sample,1631.15,1021.38,0.39,Balanced,12.5
+2015,P0159,40,BAT_PP,Overseas,mini,55,Core,Capped,150.0,150.0,11.632,Low Sample,474.78,485.9,0.51,Balanced,1.0
+2015,P0041,34,BAT_MO,Indian,mini,84,Veteran,Capped,200.0,1600.0,45.526,High,497.11,500.39,0.5,Balanced,8.0
+2015,P0186,28,BAT_MO,Overseas,mini,35,Core,Capped,150.0,750.0,58.158,High,497.11,500.39,0.5,Balanced,5.0
+2015,P0002,33,BAT_FN,Indian,mini,86,Veteran,Capped,10.0,350.0,15.775,Low Sample,1711.1,895.14,0.34,Indian Dominated,35.0
+2015,P0555,21,BAT_PP,Indian,mini,0,Rookie,Uncapped,10.0,260.0,62.105,High,474.78,485.9,0.51,Balanced,26.0
+2015,P0714,34,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,75.0,10.373,Low Sample,1711.1,895.14,0.34,Indian Dominated,7.5
+2015,P0024,34,AR_B,Overseas,mini,85,Veteran,Capped,30.0,30.0,42.5,Low Sample,0.0,42.5,1.0,Overseas Dominated,1.0
+2015,P0178,31,AR_BT,Indian,mini,75,Core,Capped,50.0,300.0,39.844,Low Sample,35.86,157.54,0.81,Overseas Dominated,6.0
+2015,P0356,44,BAT_FN,Overseas,mini,10,Early,Capped,50.0,50.0,29.75,Low Sample,1711.1,895.14,0.34,Indian Dominated,1.0
+2015,P0280,29,BAT_PP,Overseas,mini,36,Core,Capped,100.0,320.0,33.105,Low Sample,474.78,485.9,0.51,Balanced,3.2
+2015,P0710,29,BAT_FN,Overseas,mini,0,Rookie,Capped,30.0,30.0,80.894,Low Sample,1711.1,895.14,0.34,Indian Dominated,1.0
+2015,P0495,22,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,10.0,73.475,Low Sample,1711.1,895.14,0.34,Indian Dominated,1.0
+2015,P0713,21,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,10.0,60.653,Low Sample,1711.1,895.14,0.34,Indian Dominated,1.0
+2015,P0663,28,BAT_FN,Overseas,mini,16,Early,Capped,50.0,140.0,62.093,Low Sample,1711.1,895.14,0.34,Indian Dominated,2.8
+2015,P0006,30,BAT_MO,Indian,mini,106,Veteran,Capped,200.0,1050.0,35.263,High,497.11,500.39,0.5,Balanced,5.25
+2015,P0728,30,BAT_FN,Overseas,mini,0,Rookie,Capped,30.0,280.0,56.547,Low Sample,1711.1,895.14,0.34,Indian Dominated,9.333
+2015,P0729,18,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,50.0,57.339,Low Sample,1711.1,895.14,0.34,Indian Dominated,5.0
+2015,P0608,26,BOWL_PP,Overseas,mini,0,Rookie,Capped,50.0,380.0,67.0,High,155.0,145.0,0.48,Balanced,7.6
+2015,P0055,29,BAT_FN,Indian,mini,85,Veteran,Capped,50.0,220.0,23.483,Low Sample,1711.1,895.14,0.34,Indian Dominated,4.4
+2015,P0252,29,BAT_MO,Overseas,mini,32,Core,Capped,150.0,150.0,56.842,High,497.11,500.39,0.5,Balanced,1.0
+2015,P0207,30,BAT_MO,Overseas,mini,15,Early,Capped,100.0,100.0,42.105,High,497.11,500.39,0.5,Balanced,1.0
+2015,P0648,22,BAT_FN,Indian,mini,17,Early,Uncapped,10.0,10.0,48.983,Low Sample,1711.1,895.14,0.34,Indian Dominated,1.0
+2016,P0315,22,BAT_AN,Indian,mini,30,Core,Uncapped,200.0,420.0,27.5,High,281.67,363.08,0.56,Balanced,2.1
+2016,P0663,29,BAT_FN,Overseas,mini,24,Early,Capped,50.0,700.0,91.311,High,1644.86,1029.06,0.38,Balanced,14.0
+2016,P0740,28,BAT_FN,Overseas,mini,0,Rookie,Capped,30.0,420.0,81.795,Low Sample,1644.86,1029.06,0.38,Balanced,14.0
+2016,P0375,25,BAT_AN,Indian,mini,11,Early,Uncapped,10.0,400.0,59.167,High,281.67,363.08,0.56,Balanced,40.0
+2016,P0511,19,BAT_MO,Indian,mini,0,Rookie,Uncapped,10.0,190.0,63.75,High,724.01,478.63,0.4,Balanced,19.0
+2016,P0329,23,BAT_FN,Indian,mini,12,Early,Capped,30.0,850.0,37.414,Low Sample,1644.86,1029.06,0.38,Balanced,28.333
+2016,P0742,25,BAT_MO,Overseas,mini,0,Rookie,Capped,30.0,30.0,39.047,Low Sample,724.01,478.63,0.4,Balanced,1.0
+2016,P0071,33,BAT_PP,Overseas,mini,76,Veteran,Capped,50.0,230.0,89.167,High,662.34,564.91,0.46,Balanced,4.6
+2016,P0006,31,BAT_MO,Indian,mini,116,Veteran,Capped,200.0,230.0,43.125,High,724.01,478.63,0.4,Balanced,1.15
+2016,P0063,28,BAT_FN,Indian,mini,47,Core,Capped,200.0,230.0,58.803,Low Sample,1644.86,1029.06,0.38,Balanced,1.15
+2016,P0055,30,BAT_FN,Indian,mini,100,Veteran,Capped,50.0,350.0,37.066,Low Sample,1644.86,1029.06,0.38,Balanced,7.0
+2016,P0436,18,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,35.0,45.844,Low Sample,1644.86,1029.06,0.38,Balanced,3.5
+2016,P0542,45,BAT_FN,Indian,mini,33,Core,Uncapped,10.0,20.0,31.98,Low Sample,1644.86,1029.06,0.38,Balanced,2.0
+2016,P0748,21,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,10.0,6.967,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0280,30,BAT_AN,Overseas,mini,58,Core,Capped,100.0,100.0,80.833,High,281.67,363.08,0.56,Balanced,1.0
+2016,P0169,36,BAT_FN,Indian,mini,38,Core,Uncapped,20.0,20.0,13.447,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0746,23,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,10.0,26.197,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0002,34,BAT_FN,Indian,mini,112,Veteran,Capped,10.0,10.0,10.102,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0509,28,BAT_FN,Indian,mini,47,Core,Capped,150.0,650.0,54.693,Low Sample,1644.86,1029.06,0.38,Balanced,4.333
+2016,P0624,27,AR_B,Overseas,mini,0,Rookie,Capped,30.0,55.0,50.0,High,0.0,50.0,1.0,Overseas Dominated,1.833
+2016,P0715,29,BAT_FN,Overseas,mini,0,Rookie,Capped,30.0,210.0,59.779,Low Sample,1644.86,1029.06,0.38,Balanced,7.0
+2016,P0708,22,BAT_FN,Indian,mini,1,Rookie,Uncapped,10.0,80.0,49.328,Low Sample,1644.86,1029.06,0.38,Balanced,8.0
+2016,P0722,31,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,10.0,60.266,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0744,33,BAT_FN,Overseas,mini,0,Rookie,Capped,30.0,30.0,50.791,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0732,29,BAT_PP,Overseas,mini,0,Rookie,Capped,30.0,30.0,15.583,Low Sample,662.34,564.91,0.46,Balanced,1.0
+2016,P0660,23,BOWL_PP,Indian,mini,0,Rookie,Uncapped,10.0,150.0,46.25,High,366.88,83.12,0.18,Indian Dominated,15.0
+2016,P0664,25,BAT_FN,Overseas,mini,1,Rookie,Capped,50.0,70.0,54.344,Low Sample,1644.86,1029.06,0.38,Balanced,1.4
+2016,P0248,35,BAT_FN,Indian,mini,20,Early,Uncapped,20.0,20.0,35.254,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0544,26,BAT_MO,Overseas,mini,21,Early,Capped,150.0,380.0,66.042,High,724.01,478.63,0.4,Balanced,2.533
+2016,P0703,28,BAT_FN,Overseas,mini,22,Early,Capped,100.0,250.0,60.754,Low Sample,1644.86,1029.06,0.38,Balanced,2.5
+2016,P0411,25,BAT_MO,Indian,mini,0,Rookie,Uncapped,10.0,200.0,94.792,High,724.01,478.63,0.4,Balanced,20.0
+2016,P0208,36,BAT_AN,Overseas,mini,36,Core,Capped,200.0,300.0,29.75,Low Sample,281.67,363.08,0.56,Balanced,1.5
+2016,P0087,28,BOWL_PP,Indian,mini,68,Core,Capped,200.0,380.0,19.375,High,366.88,83.12,0.18,Indian Dominated,1.9
+2016,P0036,32,BAT_MO,Indian,mini,98,Veteran,Capped,100.0,100.0,3.542,Low Sample,724.01,478.63,0.4,Balanced,1.0
+2016,P0272,25,BAT_FN,Overseas,mini,15,Early,Capped,200.0,480.0,17.766,Low Sample,1644.86,1029.06,0.38,Balanced,2.4
+2016,P0075,31,BOWL_PP,Indian,mini,82,Veteran,Capped,30.0,30.0,35.625,High,366.88,83.12,0.18,Indian Dominated,1.0
+2016,P0380,25,BAT_FN,Indian,mini,19,Early,Uncapped,10.0,10.0,25.57,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0118,30,BAT_FN,Indian,mini,78,Veteran,Uncapped,30.0,60.0,64.656,Low Sample,1644.86,1029.06,0.38,Balanced,2.0
+2016,P0734,26,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,450.0,6.967,Low Sample,1644.86,1029.06,0.38,Balanced,45.0
+2016,P0260,27,BAT_FN,Overseas,mini,30,Core,Capped,100.0,100.0,69.254,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0094,32,BOWL_PP,Indian,mini,78,Veteran,Capped,50.0,50.0,81.875,High,366.88,83.12,0.18,Indian Dominated,1.0
+2016,P0623,24,BAT_FN,Overseas,mini,0,Rookie,Capped,30.0,30.0,6.967,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0016,35,BAT_MO,Overseas,mini,102,Veteran,Capped,200.0,950.0,56.458,High,724.01,478.63,0.4,Balanced,4.75
+2016,P0281,32,BAT_FN,Indian,mini,50,Core,Capped,200.0,200.0,72.877,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0627,23,BAT_MO,Overseas,mini,0,Rookie,Capped,30.0,50.0,42.5,Low Sample,724.01,478.63,0.4,Balanced,1.667
+2016,P0451,28,BAT_MO,Indian,mini,5,Early,Uncapped,10.0,10.0,57.021,Low Sample,724.01,478.63,0.4,Balanced,1.0
+2016,P0123,27,BAT_FN,Indian,mini,27,Core,Uncapped,10.0,10.0,64.168,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0653,25,BAT_FN,Overseas,mini,14,Early,Capped,200.0,200.0,24.594,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2016,P0062,37,BAT_FN,Indian,mini,88,Veteran,Capped,200.0,550.0,24.594,Low Sample,1644.86,1029.06,0.38,Balanced,2.75
+2016,P0041,35,BAT_MO,Indian,mini,120,Veteran,Capped,200.0,700.0,62.5,High,724.01,478.63,0.4,Balanced,3.5
+2016,P0672,21,BOWL_PP,Overseas,mini,0,Rookie,Capped,50.0,140.0,83.125,High,366.88,83.12,0.18,Indian Dominated,2.8
+2016,P0723,24,BAT_FN,Indian,mini,0,Rookie,Uncapped,50.0,120.0,25.848,Low Sample,1644.86,1029.06,0.38,Balanced,2.4
+2016,P0469,21,BAT_MO,Indian,mini,10,Early,Uncapped,10.0,420.0,20.0,High,724.01,478.63,0.4,Balanced,42.0
+2016,P0702,29,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,50.0,80.541,Low Sample,1644.86,1029.06,0.38,Balanced,1.0
+2017,P0686,27,BAT_FN,Overseas,mini,27,Core,Capped,100.0,100.0,70.735,High,1831.88,1168.57,0.39,Balanced,1.0
+2017,P0551,22,AR_B,Overseas,mini,0,Rookie,Capped,100.0,500.0,42.5,Low Sample,0.0,42.5,1.0,Overseas Dominated,5.0
+2017,P0441,24,BAT_FN,Overseas,mini,16,Early,Capped,200.0,450.0,66.875,Low Sample,1831.88,1168.57,0.39,Balanced,2.25
+2017,P0251,30,BAT_PP,Indian,mini,35,Core,Uncapped,20.0,25.0,22.037,Low Sample,513.33,856.32,0.63,Balanced,1.25
+2017,P0768,24,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,85.0,41.125,Low Sample,1831.88,1168.57,0.39,Balanced,8.5
+2017,P0765,27,BAT_PP,Overseas,mini,0,Rookie,Capped,100.0,100.0,66.111,Low Sample,513.33,856.32,0.63,Balanced,1.0
+2017,P0252,31,BAT_MO,Overseas,mini,52,Core,Capped,200.0,200.0,30.155,Low Sample,722.19,336.64,0.32,Indian Dominated,1.0
+2017,P0547,24,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,25.0,77.188,Low Sample,1831.88,1168.57,0.39,Balanced,2.5
+2017,P0525,26,BOWL_PP,Indian,mini,0,Rookie,Uncapped,10.0,300.0,63.333,High,200.0,0.0,0.0,Indian Dominated,30.0
+2017,P0318,28,BAT_FN,Indian,mini,29,Core,Capped,30.0,280.0,13.25,Low Sample,1831.88,1168.57,0.39,Balanced,9.333
+2017,P0751,31,BAT_PP,Overseas,mini,0,Rookie,Capped,50.0,50.0,68.0,Low Sample,513.33,856.32,0.63,Balanced,1.0
+2017,P0608,28,BAT_FN,Overseas,mini,16,Early,Capped,150.0,500.0,19.5,Low Sample,1831.88,1168.57,0.39,Balanced,3.333
+2017,P0766,28,BAT_FN,Overseas,mini,0,Rookie,Capped,200.0,420.0,46.625,Low Sample,1831.88,1168.57,0.39,Balanced,2.1
+2017,P0647,30,BAT_FN,Overseas,mini,11,Early,Capped,100.0,350.0,61.375,Low Sample,1831.88,1168.57,0.39,Balanced,3.5
+2017,P0297,36,BAT_FN,Overseas,mini,48,Core,Capped,200.0,200.0,56.625,Low Sample,1831.88,1168.57,0.39,Balanced,1.0
+2017,P0219,30,BAT_FN,Indian,mini,34,Core,Capped,30.0,320.0,60.5,Low Sample,1831.88,1168.57,0.39,Balanced,10.667
+2017,P0761,26,BAT_MO,Overseas,mini,0,Rookie,Capped,200.0,1450.0,71.905,High,722.19,336.64,0.32,Indian Dominated,7.25
+2017,P0269,26,BAT_FN,Indian,mini,26,Core,Capped,30.0,30.0,12.875,Low Sample,1831.88,1168.57,0.39,Balanced,1.0
+2017,P0379,34,BAT_FN,Overseas,mini,34,Core,Capped,100.0,100.0,70.625,Low Sample,1831.88,1168.57,0.39,Balanced,1.0
+2017,P0596,26,BAT_PP,Indian,mini,0,Rookie,Uncapped,10.0,10.0,76.296,High,513.33,856.32,0.63,Balanced,1.0
+2017,P0577,26,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,50.0,30.562,Low Sample,1831.88,1168.57,0.39,Balanced,1.0
+2017,P0008,32,BAT_MO,Indian,mini,98,Veteran,Capped,50.0,50.0,71.429,High,722.19,336.64,0.32,Indian Dominated,1.0
+2017,P0329,24,BAT_FN,Indian,mini,12,Early,Capped,30.0,100.0,73.971,High,1831.88,1168.57,0.39,Balanced,3.333
+2017,P0757,25,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,1200.0,44.375,Low Sample,1831.88,1168.57,0.39,Balanced,24.0
+2017,P0669,27,BAT_FN,Indian,mini,0,Rookie,Uncapped,10.0,200.0,53.5,Low Sample,1831.88,1168.57,0.39,Balanced,20.0
+2017,P0758,32,BAT_FN,Overseas,mini,0,Rookie,Capped,30.0,30.0,19.125,Low Sample,1831.88,1168.57,0.39,Balanced,1.0
+2017,P0550,19,BAT_FN,Overseas,mini,0,Rookie,Uncapped,50.0,400.0,56.25,Low Sample,1831.88,1168.57,0.39,Balanced,8.0
+2017,P0552,23,BOWL_PP,Indian,mini,0,Rookie,Uncapped,20.0,260.0,55.0,High,200.0,0.0,0.0,Indian Dominated,13.0
+2018,P0164,38,BAT_MO,Indian,mega,136,Veteran,Capped,200.0,200.0,30.136,Low Sample,693.66,407.79,0.37,Balanced,1.0
+2018,P0016,37,BAT_PP,Overseas,mega,102,Veteran,Capped,100.0,400.0,84.0,High,533.52,731.08,0.58,Balanced,4.0
+2018,P0250,33,BAT_AN,Indian,mega,114,Veteran,Capped,50.0,220.0,84.444,High,331.26,165.55,0.33,Indian Dominated,4.4
+2018,P0706,39,BAT_FN,Overseas,mega,32,Core,Capped,100.0,100.0,26.961,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0219,31,BOWL_MO,Indian,mega,56,Core,Capped,200.0,500.0,85.0,Low Sample,135.0,0.0,0.0,Indian Dominated,2.5
+2018,P0515,27,BAT_FN,Indian,mega,13,Early,Capped,75.0,260.0,80.219,Low Sample,1535.41,1285.69,0.46,Balanced,3.467
+2018,P0351,26,BAT_FN,Indian,mega,5,Early,Uncapped,20.0,80.0,65.609,Low Sample,1535.41,1285.69,0.46,Balanced,4.0
+2018,P0621,22,BOWL_PP,Overseas,mega,0,Rookie,Capped,50.0,50.0,92.5,High,38.75,211.25,0.84,Overseas Dominated,1.0
+2018,P0742,27,BAT_MO,Overseas,mega,11,Early,Capped,100.0,100.0,44.625,Low Sample,693.66,407.79,0.37,Balanced,1.0
+2018,P0286,34,BAT_PP,Overseas,mega,53,Core,Capped,150.0,160.0,40.0,High,533.52,731.08,0.58,Balanced,1.067
+2018,P0134,35,BAT_FN,Overseas,mega,106,Veteran,Capped,200.0,640.0,71.055,Low Sample,1535.41,1285.69,0.46,Balanced,3.2
+2018,P0308,30,BAT_PP,Overseas,mega,57,Core,Capped,200.0,900.0,49.6,High,533.52,731.08,0.58,Balanced,4.5
+2018,P0011,37,BAT_PP,Indian,mega,148,Veteran,Capped,200.0,280.0,8.84,Low Sample,533.52,731.08,0.58,Balanced,1.4
+2018,P0765,28,BAT_PP,Overseas,mega,3,Rookie,Capped,150.0,150.0,36.04,Low Sample,533.52,731.08,0.58,Balanced,1.0
+2018,P0732,31,BAT_PP,Overseas,mega,4,Rookie,Capped,50.0,190.0,66.64,Low Sample,533.52,731.08,0.58,Balanced,3.8
+2018,P0002,36,BAT_FN,Indian,mega,126,Veteran,Capped,150.0,400.0,14.742,Low Sample,1535.41,1285.69,0.46,Balanced,2.667
+2018,P0796,19,BAT_PP,Indian,mega,0,Rookie,Uncapped,20.0,120.0,71.2,High,533.52,731.08,0.58,Balanced,6.0
+2018,P0547,25,BAT_FN,Indian,mega,7,Early,Uncapped,20.0,300.0,46.75,Low Sample,1535.41,1285.69,0.46,Balanced,15.0
+2018,P0479,27,BAT_MO,Indian,mega,5,Early,Uncapped,40.0,320.0,66.591,High,693.66,407.79,0.37,Balanced,8.0
+2018,P0367,28,AR_B,Indian,mega,36,Core,Uncapped,20.0,20.0,42.5,Low Sample,42.5,0.0,0.0,Indian Dominated,1.0
+2018,P0532,22,BOWL_PP,Indian,mega,1,Rookie,Uncapped,20.0,70.0,38.75,High,38.75,211.25,0.84,Overseas Dominated,3.5
+2018,P0309,29,BAT_FN,Indian,mega,55,Core,Uncapped,40.0,320.0,21.051,Low Sample,1535.41,1285.69,0.46,Balanced,8.0
+2018,P0379,35,BAT_FN,Overseas,mega,36,Core,Capped,100.0,150.0,31.676,Low Sample,1535.41,1285.69,0.46,Balanced,1.5
+2018,P0608,29,BAT_FN,Overseas,mega,14,Early,Capped,150.0,220.0,6.375,Low Sample,1535.41,1285.69,0.46,Balanced,1.467
+2018,P0435,18,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,55.0,76.234,Low Sample,1535.41,1285.69,0.46,Balanced,2.75
+2018,P0798,18,BOWL_PP,Overseas,mega,0,Rookie,Associate,20.0,20.0,77.5,High,38.75,211.25,0.84,Overseas Dominated,1.0
+2018,P0443,28,BAT_FN,Indian,mega,39,Core,Capped,100.0,300.0,53.391,Low Sample,1535.41,1285.69,0.46,Balanced,3.0
+2018,P0213,32,BAT_FN,Indian,mega,111,Veteran,Capped,200.0,760.0,59.633,Low Sample,1535.41,1285.69,0.46,Balanced,3.8
+2018,P0041,37,BAT_MO,Indian,mega,120,Veteran,Capped,200.0,200.0,22.216,Low Sample,693.66,407.79,0.37,Balanced,1.0
+2018,P0375,27,BAT_MO,Indian,mega,55,Core,Capped,50.0,560.0,62.273,High,693.66,407.79,0.37,Balanced,11.2
+2018,P0602,26,BAT_PP,Indian,mega,39,Core,Capped,200.0,1100.0,87.2,High,533.52,731.08,0.58,Balanced,5.5
+2018,P0280,32,BAT_MO,Overseas,mega,65,Core,Capped,150.0,620.0,47.273,High,693.66,407.79,0.37,Balanced,4.133
+2018,P0366,27,BAT_AN,Indian,mega,53,Core,Uncapped,20.0,100.0,17.944,Low Sample,331.26,165.55,0.33,Indian Dominated,5.0
+2018,P0660,25,BAT_FN,Indian,mega,11,Early,Uncapped,30.0,300.0,24.902,Low Sample,1535.41,1285.69,0.46,Balanced,10.0
+2018,P0008,33,BAT_MO,Indian,mega,93,Veteran,Capped,50.0,100.0,23.182,Low Sample,693.66,407.79,0.37,Balanced,2.0
+2018,P0611,17,BAT_FN,Overseas,mega,0,Rookie,Capped,50.0,400.0,69.328,Low Sample,1535.41,1285.69,0.46,Balanced,8.0
+2018,P0723,26,BAT_FN,Indian,mega,16,Early,Capped,50.0,220.0,14.012,Low Sample,1535.41,1285.69,0.46,Balanced,4.4
+2018,P0726,32,BAT_FN,Overseas,mega,6,Early,Capped,100.0,720.0,33.734,Low Sample,1535.41,1285.69,0.46,Balanced,7.2
+2018,P0128,39,BAT_PP,Overseas,mega,101,Veteran,Capped,200.0,200.0,84.8,High,533.52,731.08,0.58,Balanced,1.0
+2018,P0361,29,BAT_MO,Overseas,mega,66,Core,Capped,150.0,300.0,33.614,Low Sample,693.66,407.79,0.37,Balanced,2.0
+2018,P0624,29,BAT_FN,Overseas,mega,12,Early,Capped,200.0,620.0,53.125,Low Sample,1535.41,1285.69,0.46,Balanced,3.1
+2018,P0509,30,BAT_FN,Indian,mega,75,Core,Capped,150.0,240.0,29.551,Low Sample,1535.41,1285.69,0.46,Balanced,1.6
+2018,P0388,28,BAT_PP,Overseas,mega,12,Early,Capped,200.0,960.0,58.4,High,533.52,731.08,0.58,Balanced,4.8
+2018,P0006,33,BAT_MO,Indian,mega,152,Veteran,Capped,200.0,740.0,84.091,High,693.66,407.79,0.37,Balanced,3.7
+2018,P0543,19,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,180.0,78.281,High,1535.41,1285.69,0.46,Balanced,9.0
+2018,P0446,25,BAT_MO,Indian,mega,17,Early,Uncapped,20.0,340.0,59.545,High,693.66,407.79,0.37,Balanced,17.0
+2018,P0404,21,BAT_MO,Indian,mega,0,Rookie,Uncapped,20.0,80.0,18.352,Low Sample,693.66,407.79,0.37,Balanced,4.0
+2018,P0800,20,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,300.0,31.078,Low Sample,1535.41,1285.69,0.46,Balanced,15.0
+2018,P0297,37,BAT_FN,Overseas,mega,48,Core,Capped,200.0,200.0,58.836,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0802,32,BAT_FN,Overseas,mega,0,Rookie,Uncapped,30.0,30.0,65.078,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0067,33,BAT_PP,Indian,mega,149,Veteran,Capped,200.0,640.0,55.2,High,533.52,731.08,0.58,Balanced,3.2
+2018,P0034,30,BAT_FN,Indian,mega,129,Veteran,Capped,100.0,420.0,29.352,Low Sample,1535.41,1285.69,0.46,Balanced,4.2
+2018,P0508,24,BAT_FN,Indian,mega,15,Early,Capped,150.0,580.0,24.836,Low Sample,1535.41,1285.69,0.46,Balanced,3.867
+2018,P0672,23,BAT_FN,Overseas,mega,17,Early,Capped,100.0,220.0,12.086,Low Sample,1535.41,1285.69,0.46,Balanced,2.2
+2018,P0302,28,BAT_PP,Indian,mega,55,Core,Uncapped,30.0,320.0,60.0,High,533.52,731.08,0.58,Balanced,10.667
+2018,P0436,20,BAT_AN,Indian,mega,16,Early,Uncapped,40.0,620.0,62.222,High,331.26,165.55,0.33,Indian Dominated,15.5
+2018,P0780,27,BAT_PP,Overseas,mega,0,Rookie,Capped,150.0,380.0,70.4,High,533.52,731.08,0.58,Balanced,2.533
+2018,P0702,31,BAT_FN,Overseas,mega,9,Early,Capped,100.0,220.0,73.844,Low Sample,1535.41,1285.69,0.46,Balanced,2.2
+2018,P0425,21,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,34.531,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0249,31,BAT_FN,Overseas,mega,123,Veteran,Capped,200.0,540.0,72.969,High,1535.41,1285.69,0.46,Balanced,2.7
+2018,P0411,27,BAT_FN,Indian,mega,37,Core,Uncapped,40.0,880.0,78.125,High,1535.41,1285.69,0.46,Balanced,22.0
+2018,P0761,27,BAT_MO,Overseas,mega,12,Early,Capped,200.0,1250.0,29.318,High,693.66,407.79,0.37,Balanced,6.25
+2018,P0281,34,BAT_FN,Indian,mega,80,Veteran,Capped,50.0,50.0,47.016,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0315,24,BAT_AN,Indian,mega,66,Core,Capped,100.0,800.0,37.778,High,331.26,165.55,0.33,Indian Dominated,8.0
+2018,P0544,28,BAT_AN,Overseas,mega,24,Early,Capped,150.0,440.0,93.333,High,331.26,165.55,0.33,Indian Dominated,2.933
+2018,P0596,27,BAT_AN,Indian,mega,14,Early,Uncapped,20.0,340.0,33.333,High,331.26,165.55,0.33,Indian Dominated,17.0
+2018,P0806,28,BAT_PP,Overseas,mega,0,Rookie,Uncapped,20.0,400.0,24.8,High,533.52,731.08,0.58,Balanced,20.0
+2018,P0591,23,BAT_FN,Overseas,mega,0,Rookie,Uncapped,40.0,720.0,33.602,Low Sample,1535.41,1285.69,0.46,Balanced,18.0
+2018,P0764,30,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,620.0,77.164,Low Sample,1535.41,1285.69,0.46,Balanced,31.0
+2018,P0269,27,BAT_FN,Indian,mega,47,Core,Capped,150.0,1150.0,59.367,Low Sample,1535.41,1285.69,0.46,Balanced,7.667
+2018,P0210,30,BAT_FN,Indian,mega,20,Early,Uncapped,30.0,30.0,19.988,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0489,25,BAT_FN,Indian,mega,6,Early,Uncapped,20.0,20.0,43.762,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0659,36,BAT_FN,Overseas,mega,2,Rookie,Capped,50.0,50.0,10.758,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0154,30,BAT_PP,Indian,mega,111,Veteran,Capped,200.0,400.0,22.4,High,533.52,731.08,0.58,Balanced,2.0
+2018,P0063,30,BAT_FN,Indian,mega,72,Core,Capped,50.0,75.0,25.035,Low Sample,1535.41,1285.69,0.46,Balanced,1.5
+2018,P0127,37,BAT_PP,Overseas,mega,103,Veteran,Capped,200.0,360.0,61.2,Low Sample,533.52,731.08,0.58,Balanced,1.8
+2018,P0766,29,BAT_FN,Overseas,mega,13,Early,Capped,200.0,740.0,47.414,Low Sample,1535.41,1285.69,0.46,Balanced,3.7
+2018,P0775,32,BAT_FN,Overseas,mega,12,Early,Capped,75.0,220.0,67.07,Low Sample,1535.41,1285.69,0.46,Balanced,2.933
+2018,P0423,31,BAT_MO,Overseas,mega,0,Rookie,Capped,150.0,170.0,65.102,Low Sample,693.66,407.79,0.37,Balanced,1.133
+2018,P0402,26,BAT_PP,Overseas,mega,26,Core,Capped,200.0,280.0,36.0,High,533.52,731.08,0.58,Balanced,1.4
+2018,P0233,31,BAT_FN,Indian,mega,94,Veteran,Capped,100.0,420.0,10.293,Low Sample,1535.41,1285.69,0.46,Balanced,4.2
+2018,P0668,25,BAT_PP,Indian,mega,45,Core,Uncapped,20.0,110.0,8.84,Low Sample,533.52,731.08,0.58,Balanced,5.5
+2018,P0570,26,BOWL_MO,Indian,mega,0,Rookie,Uncapped,20.0,85.0,50.0,High,135.0,0.0,0.0,Indian Dominated,4.25
+2018,P0257,27,BAT_MO,Indian,mega,70,Core,Capped,50.0,140.0,52.5,High,693.66,407.79,0.37,Balanced,2.8
+2018,P0561,19,BAT_FN,Indian,mega,11,Early,Capped,150.0,320.0,71.32,Low Sample,1535.41,1285.69,0.46,Balanced,2.133
+2018,P0552,24,BAT_FN,Indian,mega,6,Early,Capped,100.0,260.0,50.137,Low Sample,1535.41,1285.69,0.46,Balanced,2.6
+2018,P0033,33,BAT_PP,Indian,mega,119,Veteran,Capped,100.0,170.0,70.4,High,533.52,731.08,0.58,Balanced,1.7
+2018,P0703,30,BAT_FN,Overseas,mega,29,Core,Capped,100.0,100.0,51.73,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0295,28,BAT_FN,Indian,mega,56,Core,Capped,200.0,600.0,6.375,Low Sample,1535.41,1285.69,0.46,Balanced,3.0
+2018,P0317,31,BAT_MO,Overseas,mega,43,Core,Capped,100.0,200.0,54.545,High,693.66,407.79,0.37,Balanced,2.0
+2018,P0725,28,BAT_AN,Overseas,mega,15,Early,Capped,150.0,300.0,72.222,High,331.26,165.55,0.33,Indian Dominated,2.0
+2018,P0064,29,BAT_MO,Indian,mega,103,Veteran,Capped,100.0,1100.0,37.5,High,693.66,407.79,0.37,Balanced,11.0
+2018,P0740,30,BAT_FN,Overseas,mega,10,Early,Capped,100.0,200.0,67.734,Low Sample,1535.41,1285.69,0.46,Balanced,2.0
+2018,P0015,36,AR_BT,Indian,mega,149,Veteran,Capped,75.0,190.0,42.5,Low Sample,39.95,0.0,0.0,Indian Dominated,2.533
+2018,P0090,34,BAT_PP,Indian,mega,104,Veteran,Capped,100.0,500.0,20.0,High,533.52,731.08,0.58,Balanced,5.0
+2018,P0129,28,BAT_FN,Indian,mega,21,Early,Uncapped,30.0,380.0,10.227,Low Sample,1535.41,1285.69,0.46,Balanced,12.667
+2018,P0768,25,BAT_FN,Indian,mega,12,Early,Uncapped,30.0,95.0,15.672,Low Sample,1535.41,1285.69,0.46,Balanced,3.167
+2018,P0450,25,BAT_FN,Indian,mega,56,Core,Capped,50.0,300.0,6.375,Low Sample,1535.41,1285.69,0.46,Balanced,6.0
+2018,P0760,24,BAT_FN,Overseas,mega,2,Rookie,Capped,50.0,50.0,76.102,Low Sample,1535.41,1285.69,0.46,Balanced,1.0
+2018,P0060,29,BAT_PP,Indian,mega,23,Early,Uncapped,20.0,100.0,19.04,Low Sample,533.52,731.08,0.58,Balanced,5.0
+2018,P0009,33,BAT_PP,Indian,mega,127,Veteran,Capped,200.0,520.0,56.0,High,533.52,731.08,0.58,Balanced,2.6
+2018,P0550,20,BAT_FN,Overseas,mega,14,Early,Capped,200.0,900.0,79.023,Low Sample,1535.41,1285.69,0.46,Balanced,4.5
+2018,P0469,23,BAT_FN,Indian,mega,41,Core,Uncapped,40.0,360.0,37.719,Low Sample,1535.41,1285.69,0.46,Balanced,9.0
+2019,P0504,25,BAT_FN,Indian,mini,68,Core,Capped,100.0,500.0,54.32,Low Sample,1735.37,1085.38,0.38,Balanced,5.0
+2019,P0087,31,BAT_FN,Indian,mini,76,Veteran,Capped,75.0,110.0,81.613,Low Sample,1735.37,1085.38,0.38,Balanced,1.467
+2019,P0331,34,BAT_MO,Overseas,mini,3,Rookie,Capped,200.0,640.0,47.0,High,744.0,521.18,0.41,Balanced,3.2
+2019,P0633,21,BAT_FN,Overseas,mini,0,Rookie,Uncapped,40.0,200.0,67.203,Low Sample,1735.37,1085.38,0.38,Balanced,5.0
+2019,P0821,21,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,50.0,37.785,Low Sample,1735.37,1085.38,0.38,Balanced,1.0
+2019,P0613,24,BAT_MO,Overseas,mini,0,Rookie,Capped,75.0,420.0,83.4,High,744.0,521.18,0.41,Balanced,5.6
+2019,P0443,29,BAT_FN,Indian,mini,35,Core,Capped,100.0,480.0,17.996,Low Sample,1735.37,1085.38,0.38,Balanced,4.8
+2019,P0729,22,BAT_MO,Indian,mini,25,Early,Uncapped,20.0,25.0,66.0,High,744.0,521.18,0.41,Balanced,1.25
+2019,P0471,21,BAT_FN,Overseas,mini,0,Rookie,Capped,200.0,720.0,78.359,Low Sample,1735.37,1085.38,0.38,Balanced,3.6
+2019,P0828,30,BAT_FN,Overseas,mini,0,Rookie,Capped,75.0,75.0,17.066,Low Sample,1735.37,1085.38,0.38,Balanced,1.0
+2019,P0558,20,BOWL_PP,Indian,mini,0,Rookie,Uncapped,20.0,20.0,40.0,High,155.72,244.29,0.61,Balanced,1.0
+2019,P0734,29,BAT_FN,Indian,mini,12,Early,Uncapped,20.0,20.0,20.055,Low Sample,1735.37,1085.38,0.38,Balanced,1.0
+2019,P0577,28,BOWL_PP,Overseas,mini,4,Rookie,Capped,100.0,160.0,25.0,High,155.72,244.29,0.61,Balanced,1.6
+2019,P0819,33,BAT_FN,Overseas,mini,0,Rookie,Capped,75.0,75.0,12.352,Low Sample,1735.37,1085.38,0.38,Balanced,1.0
+2019,P0171,36,BOWL_PP,Overseas,mini,110,Veteran,Capped,200.0,200.0,65.0,High,155.72,244.29,0.61,Balanced,1.0
+2019,P0041,38,BAT_MO,Indian,mini,128,Veteran,Capped,100.0,100.0,51.34,Low Sample,744.0,521.18,0.41,Balanced,1.0
+2019,P0269,28,BAT_FN,Indian,mini,62,Core,Capped,150.0,840.0,14.676,Low Sample,1735.37,1085.38,0.38,Balanced,5.6
+2019,P0318,30,BAT_FN,Indian,mini,42,Core,Capped,50.0,240.0,17.73,Low Sample,1735.37,1085.38,0.38,Balanced,4.8
+2019,P0827,22,BOWL_PP,Overseas,mini,0,Rookie,Capped,50.0,110.0,87.857,High,155.72,244.29,0.61,Balanced,2.2
+2019,P0616,26,BAT_PP,Overseas,mini,0,Rookie,Capped,50.0,50.0,61.524,Low Sample,348.66,701.49,0.67,Overseas Dominated,1.0
+2019,P0826,26,BAT_MO,Overseas,mini,0,Rookie,Capped,50.0,50.0,3.91,Low Sample,744.0,521.18,0.41,Balanced,1.0
+2019,P0447,18,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,20.0,72.5,High,1735.37,1085.38,0.38,Balanced,1.0
+2019,P0589,23,BAT_MO,Overseas,mini,0,Rookie,Capped,50.0,420.0,42.585,Low Sample,744.0,521.18,0.41,Balanced,8.4
+2019,P0399,29,BAT_MO,Indian,mini,30,Core,Capped,50.0,50.0,60.52,Low Sample,744.0,521.18,0.41,Balanced,1.0
+2019,P0470,26,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,500.0,53.988,Low Sample,1735.37,1085.38,0.38,Balanced,25.0
+2019,P0746,26,BAT_MO,Indian,mini,6,Early,Uncapped,20.0,360.0,21.25,Low Sample,744.0,521.18,0.41,Balanced,18.0
+2019,P0816,30,BAT_PP,Overseas,mini,0,Rookie,Capped,150.0,220.0,76.19,High,348.66,701.49,0.67,Overseas Dominated,1.467
+2019,P0090,35,BAT_PP,Indian,mini,115,Veteran,Capped,100.0,120.0,53.429,Low Sample,348.66,701.49,0.67,Overseas Dominated,1.2
+2019,P0751,33,BAT_PP,Overseas,mini,10,Early,Capped,100.0,100.0,59.095,Low Sample,348.66,701.49,0.67,Overseas Dominated,1.0
+2020,P0471,22,BAT_MO,Overseas,mini,16,Early,Capped,100.0,550.0,64.048,High,470.66,591.39,0.56,Balanced,5.5
+2020,P0034,32,BOWL_MO,Indian,mini,157,Veteran,Capped,100.0,675.0,67.5,High,197.5,52.5,0.21,Indian Dominated,6.75
+2020,P0618,29,BOWL_PP,Overseas,mini,0,Rookie,Capped,200.0,200.0,50.0,High,0.0,50.0,1.0,Overseas Dominated,1.0
+2020,P0837,29,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,240.0,45.289,Low Sample,1693.16,1145.41,0.4,Balanced,4.8
+2020,P0589,24,BAT_MO,Overseas,mini,5,Early,Capped,50.0,775.0,69.524,High,470.66,591.39,0.56,Balanced,15.5
+2020,P0449,25,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,20.0,79.422,Low Sample,1693.16,1145.41,0.4,Balanced,1.0
+2020,P0624,31,BAT_MO,Overseas,mini,29,Core,Capped,100.0,480.0,68.095,High,470.66,591.39,0.56,Balanced,4.8
+2020,P0308,32,BAT_MO,Overseas,mini,69,Core,Capped,200.0,1075.0,15.476,High,470.66,591.39,0.56,Balanced,5.375
+2020,P0836,31,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,850.0,9.164,Low Sample,1693.16,1145.41,0.4,Balanced,17.0
+2020,P0469,25,BAT_FN,Indian,mini,61,Core,Uncapped,40.0,50.0,64.414,Low Sample,1693.16,1145.41,0.4,Balanced,1.25
+2020,P0516,20,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,200.0,35.926,Low Sample,1693.16,1145.41,0.4,Balanced,10.0
+2020,P0690,30,BAT_FN,Overseas,mini,4,Rookie,Capped,50.0,50.0,41.172,Low Sample,1693.16,1145.41,0.4,Balanced,1.0
+2020,P0755,32,BAT_FN,Overseas,mini,11,Early,Capped,75.0,300.0,36.258,Low Sample,1693.16,1145.41,0.4,Balanced,4.0
+2020,P0252,34,BAT_MO,Overseas,mini,52,Core,Capped,200.0,525.0,82.143,High,470.66,591.39,0.56,Balanced,2.625
+2020,P0441,27,BAT_FN,Overseas,mini,16,Early,Capped,200.0,1550.0,73.906,High,1693.16,1145.41,0.4,Balanced,7.75
+2020,P0596,29,BAT_PP,Indian,mini,34,Core,Uncapped,20.0,60.0,61.818,High,669.65,471.51,0.41,Balanced,3.0
+2020,P0408,29,BAT_FN,Indian,mini,1,Rookie,Uncapped,30.0,400.0,20.785,Low Sample,1693.16,1145.41,0.4,Balanced,13.333
+2020,P0647,33,BAT_FN,Overseas,mini,26,Core,Capped,100.0,800.0,75.637,Low Sample,1693.16,1145.41,0.4,Balanced,8.0
+2020,P0148,31,BAT_MO,Indian,mini,81,Veteran,Capped,50.0,50.0,36.833,Low Sample,470.66,591.39,0.56,Balanced,1.0
+2020,P0067,35,BAT_PP,Indian,mini,177,Veteran,Capped,150.0,300.0,44.545,High,669.65,471.51,0.41,Balanced,2.0
+2020,P0269,29,BAT_FN,Indian,mini,73,Core,Capped,100.0,300.0,25.035,Low Sample,1693.16,1145.41,0.4,Balanced,3.0
+2020,P0444,19,BAT_PP,Indian,mini,0,Rookie,Uncapped,20.0,240.0,8.5,Low Sample,669.65,471.51,0.41,Balanced,12.0
+2020,P0848,20,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,130.0,21.383,Low Sample,1693.16,1145.41,0.4,Balanced,6.5
+2020,P0803,25,AR_B,Overseas,mini,5,Early,Capped,100.0,100.0,42.5,Low Sample,0.0,42.5,1.0,Overseas Dominated,1.0
+2020,P0280,34,BAT_PP,Overseas,mini,75,Core,Capped,100.0,440.0,40.909,High,669.65,471.51,0.41,Balanced,4.4
+2020,P0663,33,BAT_FN,Overseas,mini,61,Core,Capped,150.0,1000.0,74.375,Low Sample,1693.16,1145.41,0.4,Balanced,6.667
+2020,P0842,23,BAT_PP,Overseas,mini,0,Rookie,Uncapped,20.0,20.0,22.409,Low Sample,669.65,471.51,0.41,Balanced,1.0
+2020,P0053,37,BAT_FN,Overseas,mini,92,Veteran,Capped,200.0,200.0,14.078,Low Sample,1693.16,1145.41,0.4,Balanced,1.0
+2020,P0847,32,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,50.0,66.938,Low Sample,1693.16,1145.41,0.4,Balanced,1.0
+2020,P0841,20,BAT_MO,Indian,mini,0,Rookie,Uncapped,20.0,190.0,27.143,High,470.66,591.39,0.56,Balanced,9.5
+2020,P0521,19,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,20.0,71.52,Low Sample,1693.16,1145.41,0.4,Balanced,1.0
+2021,P0423,34,BAT_AN,Overseas,mini,19,Early,Capped,200.0,700.0,66.667,High,446.75,200.0,0.31,Indian Dominated,3.5
+2021,P0335,32,BAT_AN,Overseas,mini,95,Veteran,Capped,200.0,220.0,28.333,High,446.75,200.0,0.31,Indian Dominated,1.1
+2021,P0803,26,BAT_FN,Overseas,mini,10,Early,Capped,150.0,525.0,52.7,Low Sample,1596.54,1299.06,0.45,Balanced,3.5
+2021,P0317,34,BAT_FN,Overseas,mini,63,Core,Capped,200.0,320.0,36.092,Low Sample,1596.54,1299.06,0.45,Balanced,1.6
+2021,P0164,41,BAT_FN,Indian,mini,160,Veteran,Capped,200.0,200.0,26.35,Low Sample,1596.54,1299.06,0.45,Balanced,1.0
+2021,P0403,27,AR_BT,Indian,mini,0,Rookie,Uncapped,20.0,20.0,42.5,Low Sample,36.12,0.0,0.0,Indian Dominated,1.0
+2021,P0731,29,BAT_FN,Overseas,mini,5,Early,Capped,50.0,320.0,32.3,Low Sample,1596.54,1299.06,0.45,Balanced,6.4
+2021,P0647,34,BAT_FN,Overseas,mini,33,Core,Capped,150.0,500.0,19.615,Low Sample,1596.54,1299.06,0.45,Balanced,3.333
+2021,P0690,31,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,50.0,5.885,Low Sample,1596.54,1299.06,0.45,Balanced,1.0
+2021,P0860,25,BAT_FN,Overseas,mini,0,Rookie,Capped,150.0,1400.0,34.0,Low Sample,1596.54,1299.06,0.45,Balanced,9.333
+2021,P0546,26,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,525.0,83.692,High,1596.54,1299.06,0.45,Balanced,26.25
+2021,P0861,25,BOWL_PP,Overseas,mini,0,Rookie,Uncapped,40.0,800.0,36.25,High,55.0,195.0,0.78,Overseas Dominated,20.0
+2021,P0191,34,BAT_FN,Overseas,mini,57,Core,Capped,100.0,420.0,32.038,Low Sample,1596.54,1299.06,0.45,Balanced,4.2
+2021,P0470,28,BAT_MO,Indian,mini,15,Early,Capped,50.0,440.0,58.6,High,655.17,571.87,0.47,Balanced,8.8
+2021,P0663,34,BAT_FN,Overseas,mini,70,Core,Capped,75.0,1625.0,60.808,Low Sample,1596.54,1299.06,0.45,Balanced,21.667
+2021,P0672,26,BAT_FN,Overseas,mini,24,Early,Capped,100.0,100.0,41.977,Low Sample,1596.54,1299.06,0.45,Balanced,1.0
+2021,P0426,23,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,120.0,30.796,Low Sample,1596.54,1299.06,0.45,Balanced,6.0
+2021,P0616,28,BAT_MO,Overseas,mini,4,Rookie,Capped,75.0,75.0,11.22,Low Sample,655.17,571.87,0.47,Balanced,1.0
+2021,P0308,33,BAT_MO,Overseas,mini,82,Veteran,Capped,200.0,1425.0,88.4,High,655.17,571.87,0.47,Balanced,7.125
+2021,P0409,28,BAT_AN,Indian,mini,0,Rookie,Uncapped,20.0,20.0,18.417,Low Sample,446.75,200.0,0.31,Indian Dominated,1.0
+2021,P0677,27,BAT_FN,Overseas,mini,0,Rookie,Capped,75.0,1500.0,62.9,Low Sample,1596.54,1299.06,0.45,Balanced,20.0
+2021,P0379,38,BAT_FN,Overseas,mini,40,Core,Capped,75.0,480.0,20.335,Low Sample,1596.54,1299.06,0.45,Balanced,6.4
+2021,P0718,28,BAT_AN,Indian,mini,0,Rookie,Uncapped,20.0,20.0,55.0,High,446.75,200.0,0.31,Indian Dominated,1.0
+2021,P0259,36,BAT_MO,Indian,mini,87,Veteran,Capped,200.0,200.0,17.51,Low Sample,655.17,571.87,0.47,Balanced,1.0
+2022,P0067,37,BAT_PP,Indian,mega,193,Veteran,Capped,200.0,200.0,67.5,High,940.69,684.74,0.42,Balanced,1.0
+2022,P0134,39,BAT_FN,Overseas,mega,151,Veteran,Capped,150.0,440.0,34.056,Low Sample,1852.0,1555.3,0.46,Balanced,2.933
+2022,P0250,37,BAT_MO,Indian,mega,175,Veteran,Capped,200.0,675.0,52.593,High,832.35,532.56,0.39,Balanced,3.375
+2022,P0470,29,BAT_MO,Indian,mega,24,Early,Capped,50.0,400.0,72.222,High,832.35,532.56,0.39,Balanced,8.0
+2022,P0592,22,BAT_FN,Overseas,mega,0,Rookie,Capped,50.0,70.0,58.885,Low Sample,1852.0,1555.3,0.46,Balanced,1.4
+2022,P0442,24,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,24.27,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0485,31,BAT_PP,Overseas,mega,0,Rookie,Capped,100.0,100.0,78.125,High,940.69,684.74,0.42,Balanced,1.0
+2022,P0899,33,BAT_FN,Overseas,mega,0,Rookie,Capped,50.0,50.0,68.112,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0607,30,BAT_PP,Overseas,mega,6,Early,Capped,100.0,190.0,13.812,Low Sample,940.69,684.74,0.42,Balanced,1.9
+2022,P0487,26,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,48.931,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0755,34,BAT_FN,Overseas,mega,24,Early,Capped,200.0,360.0,38.138,Low Sample,1852.0,1555.3,0.46,Balanced,1.8
+2022,P0182,36,BAT_PP,Overseas,mega,150,Veteran,Capped,200.0,625.0,86.25,High,940.69,684.74,0.42,Balanced,3.125
+2022,P0272,31,AR_BT,Overseas,mega,21,Early,Capped,200.0,650.0,80.0,High,55.34,80.0,0.59,Balanced,3.25
+2022,P0515,31,BAT_FN,Indian,mega,61,Core,Capped,200.0,1075.0,55.921,Low Sample,1852.0,1555.3,0.46,Balanced,5.375
+2022,P0672,27,BAT_FN,Overseas,mega,38,Core,Capped,200.0,200.0,17.951,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0508,28,BAT_FN,Indian,mega,45,Core,Capped,100.0,200.0,40.151,Low Sample,1852.0,1555.3,0.46,Balanced,2.0
+2022,P0729,25,BAT_MO,Indian,mega,40,Core,Uncapped,20.0,20.0,34.787,Low Sample,832.35,532.56,0.39,Balanced,1.0
+2022,P0257,31,BAT_PP,Indian,mega,105,Veteran,Capped,50.0,110.0,40.906,Low Sample,940.69,684.74,0.42,Balanced,2.2
+2022,P0597,25,BAT_FN,Indian,mega,24,Early,Capped,50.0,525.0,8.388,Low Sample,1852.0,1555.3,0.46,Balanced,10.5
+2022,P0426,24,BOWL_PP,Indian,mega,14,Early,Capped,50.0,420.0,61.667,High,310.0,40.0,0.11,Indian Dominated,8.4
+2022,P0839,25,BAT_MO,Indian,mega,7,Early,Uncapped,20.0,65.0,25.0,High,832.35,532.56,0.39,Balanced,3.25
+2022,P0424,29,BAT_FN,Overseas,mega,0,Rookie,Capped,75.0,280.0,82.237,High,1852.0,1555.3,0.46,Balanced,3.733
+2022,P0443,32,BOWL_PP,Indian,mega,77,Veteran,Capped,200.0,625.0,70.833,High,310.0,40.0,0.11,Indian Dominated,3.125
+2022,P0577,31,BAT_FN,Overseas,mega,22,Early,Capped,200.0,1000.0,62.576,Low Sample,1852.0,1555.3,0.46,Balanced,5.0
+2022,P0440,28,BAT_MO,Indian,mega,0,Rookie,Uncapped,20.0,260.0,42.815,Low Sample,832.35,532.56,0.39,Balanced,13.0
+2022,P0547,29,BAT_FN,Indian,mega,48,Core,Uncapped,40.0,900.0,76.513,High,1852.0,1555.3,0.46,Balanced,22.5
+2022,P0479,31,BAT_PP,Indian,mega,47,Core,Capped,50.0,140.0,5.312,Low Sample,940.69,684.74,0.42,Balanced,2.8
+2022,P0414,25,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,320.0,8.388,Low Sample,1852.0,1555.3,0.46,Balanced,16.0
+2022,P0831,26,BAT_FN,Overseas,mega,3,Rookie,Capped,75.0,240.0,21.194,Low Sample,1852.0,1555.3,0.46,Balanced,3.2
+2022,P0112,32,BAT_FN,Indian,mega,39,Core,Uncapped,20.0,20.0,14.148,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0361,33,BAT_MO,Overseas,mega,89,Veteran,Capped,100.0,300.0,64.815,High,832.35,532.56,0.39,Balanced,3.0
+2022,P0090,38,BAT_PP,Indian,mega,133,Veteran,Capped,100.0,190.0,60.625,High,940.69,684.74,0.42,Balanced,1.9
+2022,P0890,35,BAT_PP,Overseas,mega,3,Rookie,Capped,200.0,240.0,47.5,High,940.69,684.74,0.42,Balanced,1.2
+2022,P0545,21,BAT_AN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,42.857,High,301.44,98.57,0.25,Indian Dominated,1.0
+2022,P0441,29,BAT_FN,Overseas,mega,37,Core,Capped,200.0,725.0,82.204,Low Sample,1852.0,1555.3,0.46,Balanced,3.625
+2022,P0555,28,BAT_AN,Indian,mega,87,Veteran,Capped,200.0,1225.0,40.0,High,301.44,98.57,0.25,Indian Dominated,6.125
+2022,P0446,29,BAT_MO,Indian,mega,77,Veteran,Capped,150.0,800.0,68.333,High,832.35,532.56,0.39,Balanced,5.333
+2022,P0800,24,BAT_FN,Indian,mega,26,Core,Uncapped,40.0,725.0,15.099,Low Sample,1852.0,1555.3,0.46,Balanced,18.125
+2022,P0685,36,BAT_FN,Indian,mega,4,Rookie,Uncapped,30.0,60.0,30.924,Low Sample,1852.0,1555.3,0.46,Balanced,2.0
+2022,P0154,34,BAT_PP,Indian,mega,151,Veteran,Capped,100.0,100.0,33.75,High,940.69,684.74,0.42,Balanced,1.0
+2022,P0404,25,BAT_MO,Indian,mega,11,Early,Uncapped,20.0,55.0,64.63,High,832.35,532.56,0.39,Balanced,2.75
+2022,P0874,28,BAT_PP,Indian,mega,0,Rookie,Uncapped,20.0,20.0,8.5,Low Sample,940.69,684.74,0.42,Balanced,1.0
+2022,P0742,31,BAT_MO,Overseas,mega,22,Early,Capped,200.0,200.0,28.148,High,832.35,532.56,0.39,Balanced,1.0
+2022,P0703,34,BAT_FN,Overseas,mega,43,Core,Capped,150.0,150.0,11.967,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0233,35,BAT_FN,Indian,mega,121,Veteran,Capped,200.0,200.0,66.099,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0402,30,BAT_PP,Overseas,mega,77,Veteran,Capped,200.0,675.0,78.75,High,940.69,684.74,0.42,Balanced,3.375
+2022,P0064,33,BAT_PP,Indian,mega,154,Veteran,Capped,150.0,460.0,20.188,Low Sample,940.69,684.74,0.42,Balanced,3.067
+2022,P0664,31,BAT_FN,Overseas,mega,26,Core,Capped,150.0,875.0,63.862,Low Sample,1852.0,1555.3,0.46,Balanced,5.833
+2022,P0469,27,AR_BT,Indian,mega,80,Veteran,Capped,75.0,575.0,59.5,Low Sample,55.34,80.0,0.59,Balanced,7.667
+2022,P0411,31,BAT_MO,Indian,mega,84,Veteran,Capped,200.0,825.0,21.667,High,832.35,532.56,0.39,Balanced,4.125
+2022,P0532,26,BAT_FN,Indian,mega,25,Early,Uncapped,20.0,1000.0,78.849,Low Sample,1852.0,1555.3,0.46,Balanced,50.0
+2022,P0764,34,BAT_PP,Indian,mega,24,Early,Capped,50.0,90.0,2.656,Low Sample,940.69,684.74,0.42,Balanced,1.8
+2022,P0526,30,BAT_FN,Overseas,mega,0,Rookie,Capped,50.0,200.0,65.428,Low Sample,1852.0,1555.3,0.46,Balanced,4.0
+2022,P0784,24,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,55.586,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0510,23,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,56.842,High,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0780,31,BAT_MO,Overseas,mega,21,Early,Capped,200.0,200.0,39.667,Low Sample,832.35,532.56,0.39,Balanced,1.0
+2022,P0436,24,BAT_PP,Indian,mega,61,Core,Capped,150.0,1525.0,51.25,High,940.69,684.74,0.42,Balanced,10.167
+2022,P0630,19,BAT_PP,Overseas,mega,0,Rookie,Uncapped,20.0,300.0,82.188,High,940.69,684.74,0.42,Balanced,15.0
+2022,P0768,29,BOWL_PP,Indian,mega,20,Early,Uncapped,30.0,30.0,51.667,High,310.0,40.0,0.11,Indian Dominated,1.0
+2022,P0734,32,BAT_FN,Indian,mega,34,Core,Uncapped,20.0,160.0,50.385,Low Sample,1852.0,1555.3,0.46,Balanced,8.0
+2022,P0269,31,BAT_FN,Indian,mega,86,Veteran,Capped,75.0,130.0,63.862,Low Sample,1852.0,1555.3,0.46,Balanced,1.733
+2022,P0474,20,BAT_MO,Indian,mega,0,Rookie,Uncapped,20.0,170.0,48.519,High,832.35,532.56,0.39,Balanced,8.5
+2022,P0838,30,BAT_FN,Overseas,mega,5,Early,Capped,100.0,260.0,40.487,Low Sample,1852.0,1555.3,0.46,Balanced,2.6
+2022,P0757,30,BAT_FN,Overseas,mega,5,Early,Capped,100.0,150.0,8.388,Low Sample,1852.0,1555.3,0.46,Balanced,1.5
+2022,P0617,26,BAT_FN,Overseas,mega,1,Rookie,Capped,40.0,825.0,80.135,Low Sample,1852.0,1555.3,0.46,Balanced,20.625
+2022,P0861,26,BAT_FN,Overseas,mega,5,Early,Capped,100.0,100.0,8.388,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0405,25,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,43.842,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0880,22,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,38.25,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0009,37,BAT_PP,Indian,mega,192,Veteran,Capped,200.0,825.0,46.25,High,940.69,684.74,0.42,Balanced,4.125
+2022,P0551,27,BAT_FN,Overseas,mega,50,Core,Capped,200.0,925.0,52.174,Low Sample,1852.0,1555.3,0.46,Balanced,4.625
+2022,P0816,33,BAT_PP,Overseas,mega,28,Core,Capped,100.0,675.0,82.188,High,940.69,684.74,0.42,Balanced,6.75
+2022,P0457,23,BAT_FN,Indian,mega,42,Core,Capped,75.0,525.0,54.914,Low Sample,1852.0,1555.3,0.46,Balanced,7.0
+2022,P0546,27,BAT_FN,Indian,mega,11,Early,Uncapped,40.0,900.0,55.132,High,1852.0,1555.3,0.46,Balanced,22.5
+2022,P0565,27,BAT_FN,Indian,mega,10,Early,Uncapped,20.0,380.0,48.316,Low Sample,1852.0,1555.3,0.46,Balanced,19.0
+2022,P0410,29,BAT_MO,Indian,mega,0,Rookie,Uncapped,20.0,20.0,74.074,High,832.35,532.56,0.39,Balanced,1.0
+2022,P0616,29,BAT_MO,Overseas,mega,9,Early,Capped,100.0,1150.0,90.926,High,832.35,532.56,0.39,Balanced,11.5
+2022,P0883,26,BAT_FN,Overseas,mega,0,Rookie,Capped,100.0,600.0,52.901,Low Sample,1852.0,1555.3,0.46,Balanced,6.0
+2022,P0450,29,BOWL_PP,Indian,mega,99,Veteran,Capped,50.0,50.0,53.333,High,310.0,40.0,0.11,Indian Dominated,1.0
+2022,P0645,32,BAT_FN,Indian,mega,26,Core,Capped,50.0,55.0,55.474,Low Sample,1852.0,1555.3,0.46,Balanced,1.1
+2022,P0593,25,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,200.0,14.931,Low Sample,1852.0,1555.3,0.46,Balanced,10.0
+2022,P0882,31,BAT_AN,Overseas,mega,0,Rookie,Capped,50.0,50.0,57.143,High,301.44,98.57,0.25,Indian Dominated,1.0
+2022,P0213,36,BAT_MO,Indian,mega,167,Veteran,Capped,200.0,500.0,38.333,High,832.35,532.56,0.39,Balanced,2.5
+2022,P0608,33,BAT_FN,Overseas,mega,62,Core,Capped,200.0,800.0,49.938,Low Sample,1852.0,1555.3,0.46,Balanced,4.0
+2022,P0589,26,BAT_MO,Overseas,mega,31,Core,Capped,150.0,850.0,78.148,High,832.35,532.56,0.39,Balanced,5.667
+2022,P0418,22,BAT_MO,Indian,mega,332,Veteran,Capped,150.0,775.0,37.037,High,832.35,532.56,0.39,Balanced,5.167
+2022,P0599,26,BAT_FN,Indian,mega,34,Core,Capped,100.0,1000.0,17.783,Low Sample,1852.0,1555.3,0.46,Balanced,10.0
+2022,P0295,32,BAT_FN,Indian,mega,114,Veteran,Capped,200.0,650.0,18.957,Low Sample,1852.0,1555.3,0.46,Balanced,3.25
+2022,P0447,21,BAT_FN,Indian,mega,30,Core,Uncapped,30.0,380.0,66.447,High,1852.0,1555.3,0.46,Balanced,12.667
+2022,P0896,25,BAT_FN,Overseas,mega,0,Rookie,Capped,75.0,75.0,71.691,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0581,25,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,8.388,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0894,33,BAT_MO,Overseas,mega,0,Rookie,Capped,100.0,100.0,5.352,Low Sample,832.35,532.56,0.39,Balanced,1.0
+2022,P0286,38,BAT_PP,Overseas,mega,100,Veteran,Capped,200.0,700.0,53.125,High,940.69,684.74,0.42,Balanced,3.5
+2022,P0367,32,BAT_FN,Indian,mega,63,Core,Capped,150.0,1075.0,49.546,Low Sample,1852.0,1555.3,0.46,Balanced,7.167
+2022,P0590,25,BAT_FN,Overseas,mega,2,Rookie,Capped,100.0,1075.0,34.671,Low Sample,1852.0,1555.3,0.46,Balanced,10.75
+2022,P0006,37,BAT_FN,Indian,mega,213,Veteran,Capped,200.0,550.0,90.789,High,1852.0,1555.3,0.46,Balanced,2.75
+2022,P0618,31,BAT_FN,Overseas,mega,12,Early,Capped,150.0,775.0,29.135,Low Sample,1852.0,1555.3,0.46,Balanced,5.167
+2022,P0514,28,BAT_FN,Indian,mega,13,Early,Uncapped,30.0,240.0,57.237,High,1852.0,1555.3,0.46,Balanced,8.0
+2022,P0560,23,BAT_PP,Indian,mega,2,Rookie,Uncapped,20.0,340.0,40.625,High,940.69,684.74,0.42,Balanced,17.0
+2022,P0533,26,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,8.388,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0568,23,BAT_MO,Indian,mega,11,Early,Uncapped,40.0,95.0,38.88,Low Sample,832.35,532.56,0.39,Balanced,2.375
+2022,P0853,25,BAT_MO,Indian,mega,0,Rookie,Uncapped,20.0,30.0,18.102,Low Sample,832.35,532.56,0.39,Balanced,1.5
+2022,P0813,32,BAT_MO,Overseas,mega,3,Rookie,Capped,200.0,200.0,19.204,Low Sample,832.35,532.56,0.39,Balanced,1.0
+2022,P0561,23,BAT_FN,Indian,mega,42,Core,Capped,150.0,875.0,51.671,Low Sample,1852.0,1555.3,0.46,Balanced,5.833
+2022,P0613,27,BAT_MO,Overseas,mega,33,Core,Capped,150.0,1075.0,60.926,High,832.35,532.56,0.39,Balanced,7.167
+2022,P0525,31,BOWL_PP,Indian,mega,24,Early,Capped,100.0,400.0,72.5,High,310.0,40.0,0.11,Indian Dominated,4.0
+2022,P0336,32,BAT_FN,Indian,mega,132,Veteran,Capped,200.0,420.0,33.664,Low Sample,1852.0,1555.3,0.46,Balanced,2.1
+2022,P0596,31,BAT_AN,Indian,mega,62,Core,Uncapped,40.0,850.0,80.0,High,301.44,98.57,0.25,Indian Dominated,21.25
+2022,P0435,22,BAT_PP,Indian,mega,22,Early,Uncapped,20.0,650.0,62.5,High,940.69,684.74,0.42,Balanced,32.5
+2022,P0713,28,BAT_FN,Indian,mega,17,Early,Uncapped,20.0,20.0,12.974,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0612,28,BAT_MO,Overseas,mega,6,Early,Capped,100.0,260.0,62.037,High,832.35,532.56,0.39,Balanced,2.6
+2022,P0625,22,BAT_FN,Overseas,mega,2,Rookie,Capped,50.0,420.0,57.822,Low Sample,1852.0,1555.3,0.46,Balanced,8.4
+2022,P0620,28,BAT_FN,Overseas,mega,0,Rookie,Capped,75.0,775.0,63.638,Low Sample,1852.0,1555.3,0.46,Balanced,10.333
+2022,P0556,31,BAT_FN,Indian,mega,0,Rookie,Uncapped,20.0,20.0,63.526,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2022,P0595,22,BAT_FN,Overseas,mega,0,Rookie,Capped,50.0,50.0,13.309,Low Sample,1852.0,1555.3,0.46,Balanced,1.0
+2023,P0154,35,BAT_AN,Indian,mini,158,Veteran,Capped,50.0,50.0,74.444,High,395.56,102.11,0.21,Indian Dominated,1.0
+2023,P0616,30,BAT_MO,Overseas,mini,0,Rookie,Capped,200.0,200.0,80.172,High,894.6,560.47,0.39,Balanced,1.0
+2023,P0087,35,BAT_FN,Indian,mini,93,Veteran,Capped,50.0,50.0,27.427,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0603,30,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,550.0,22.98,Low Sample,2484.86,1351.04,0.35,Indian Dominated,27.5
+2023,P0064,34,BAT_MO,Indian,mini,160,Veteran,Capped,100.0,240.0,22.241,High,894.6,560.47,0.39,Balanced,2.4
+2023,P0902,24,BOWL_PP,Overseas,mini,0,Rookie,Capped,50.0,440.0,68.125,High,307.71,140.0,0.31,Indian Dominated,8.8
+2023,P0509,35,BAT_FN,Indian,mini,86,Veteran,Capped,50.0,50.0,8.698,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0792,28,BAT_PP,Indian,mini,7,Early,Uncapped,20.0,90.0,29.613,Low Sample,883.54,677.13,0.43,Balanced,4.5
+2023,P0593,26,BAT_FN,Indian,mini,5,Early,Uncapped,20.0,60.0,45.119,Low Sample,2484.86,1351.04,0.35,Indian Dominated,3.0
+2023,P0413,20,BOWL_MO,Indian,mini,0,Rookie,Uncapped,20.0,20.0,53.333,High,240.0,106.25,0.31,Indian Dominated,1.0
+2023,P0728,38,BAT_FN,Overseas,mini,15,Early,Associate,100.0,100.0,81.491,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0257,32,BAT_PP,Indian,mini,108,Veteran,Capped,50.0,50.0,3.839,Low Sample,883.54,677.13,0.43,Balanced,1.0
+2023,P0613,28,BAT_FN,Overseas,mini,47,Core,Capped,200.0,1600.0,92.791,High,2484.86,1351.04,0.35,Indian Dominated,8.0
+2023,P0269,32,BAT_FN,Indian,mini,91,Veteran,Capped,50.0,50.0,49.863,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0579,25,BOWL_PP,Indian,mini,0,Rookie,Uncapped,20.0,45.0,81.25,High,307.71,140.0,0.31,Indian Dominated,2.25
+2023,P0002,41,BAT_FN,Indian,mini,154,Veteran,Capped,50.0,50.0,34.692,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0887,29,BAT_PP,Indian,mini,0,Rookie,Uncapped,20.0,180.0,38.113,Low Sample,883.54,677.13,0.43,Balanced,9.0
+2023,P0912,24,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,50.0,37.953,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0461,26,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,20.0,15.666,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0937,24,BAT_AN,Overseas,mini,0,Rookie,Capped,200.0,1750.0,88.889,High,395.56,102.11,0.21,Indian Dominated,8.75
+2023,P0034,35,BAT_FN,Indian,mini,165,Veteran,Capped,50.0,50.0,44.674,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0566,30,BAT_MO,Indian,mini,3,Rookie,Uncapped,20.0,20.0,20.224,Low Sample,894.6,560.47,0.39,Balanced,1.0
+2023,P0562,23,BAT_MO,Indian,mini,0,Rookie,Uncapped,20.0,20.0,64.828,High,894.6,560.47,0.39,Balanced,1.0
+2023,P0471,25,BAT_FN,Overseas,mini,32,Core,Capped,200.0,1850.0,71.628,High,2484.86,1351.04,0.35,Indian Dominated,9.25
+2023,P0905,37,BAT_MO,Overseas,mini,0,Rookie,Capped,50.0,50.0,45.345,High,894.6,560.47,0.39,Balanced,1.0
+2023,P0258,32,BAT_MO,Indian,mini,4,Rookie,Uncapped,20.0,40.0,55.03,Low Sample,894.6,560.47,0.39,Balanced,2.0
+2023,P0664,32,BAT_MO,Overseas,mini,38,Core,Capped,200.0,575.0,11.578,Low Sample,894.6,560.47,0.39,Balanced,2.875
+2023,P0623,31,BAT_FN,Overseas,mini,14,Early,Capped,150.0,150.0,19.372,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0786,30,BAT_FN,Indian,mini,3,Rookie,Uncapped,20.0,30.0,8.698,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.5
+2023,P0373,34,BAT_MO,Overseas,mini,5,Early,Capped,200.0,460.0,64.483,High,894.6,560.47,0.39,Balanced,2.3
+2023,P0916,24,BAT_PP,Overseas,mini,0,Rookie,Capped,150.0,1325.0,24.516,High,883.54,677.13,0.43,Balanced,8.833
+2023,P0366,32,BAT_PP,Indian,mini,113,Veteran,Capped,100.0,825.0,26.452,High,883.54,677.13,0.43,Balanced,8.25
+2023,P0438,32,BAT_MO,Overseas,mini,7,Early,Capped,100.0,525.0,81.897,High,894.6,560.47,0.39,Balanced,5.25
+2023,P0425,26,BAT_FN,Indian,mini,20,Early,Capped,50.0,50.0,72.547,Low Sample,2484.86,1351.04,0.35,Indian Dominated,1.0
+2023,P0794,27,BOWL_MO,Indian,mini,0,Rookie,Uncapped,20.0,180.0,51.667,High,240.0,106.25,0.31,Indian Dominated,9.0
+2023,P0822,25,BAT_PP,Indian,mini,3,Rookie,Uncapped,20.0,20.0,41.677,Low Sample,883.54,677.13,0.43,Balanced,1.0
+2024,P0468,25,BAT_PP,Overseas,mini,0,Rookie,Capped,50.0,180.0,62.353,High,907.93,810.65,0.47,Balanced,3.6
+2024,P0515,33,BAT_FN,Indian,mini,86,Veteran,Capped,200.0,400.0,50.696,Low Sample,2312.69,838.55,0.27,Indian Dominated,2.0
+2024,P0895,33,AR_BT,Overseas,mini,2,Rookie,Capped,100.0,1400.0,57.375,Low Sample,0.0,117.36,1.0,Overseas Dominated,14.0
+2024,P0503,21,BAT_MO,Indian,mini,0,Rookie,Uncapped,20.0,840.0,16.089,Low Sample,827.7,574.94,0.41,Balanced,42.0
+2024,P0672,29,BOWL_PP,Overseas,mini,48,Core,Capped,200.0,200.0,65.667,High,515.87,275.33,0.35,Indian Dominated,1.0
+2024,P0505,24,BAT_MO,Overseas,mini,4,Rookie,Capped,50.0,50.0,93.036,High,827.7,574.94,0.41,Balanced,1.0
+2024,P0573,20,BAT_PP,Indian,mini,0,Rookie,Uncapped,20.0,720.0,2.5,Low Sample,907.93,810.65,0.47,Balanced,36.0
+2024,P0412,24,BAT_FN,Indian,mini,3,Rookie,Uncapped,20.0,20.0,33.454,Low Sample,2312.69,838.55,0.27,Indian Dominated,1.0
+2024,P0945,28,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,100.0,41.164,Low Sample,2312.69,838.55,0.27,Indian Dominated,5.0
+2024,P0959,31,BAT_PP,Overseas,mini,0,Rookie,Capped,75.0,75.0,43.529,High,907.93,810.65,0.47,Balanced,1.0
+2024,P0626,24,BAT_MO,Overseas,mini,0,Rookie,Capped,50.0,50.0,13.509,Low Sample,827.7,574.94,0.41,Balanced,1.0
+2024,P0233,37,BAT_FN,Indian,mini,141,Veteran,Capped,200.0,580.0,27.504,Low Sample,2312.69,838.55,0.27,Indian Dominated,2.9
+2024,P0546,29,BAT_MO,Indian,mini,33,Core,Uncapped,20.0,740.0,63.143,Low Sample,827.7,574.94,0.41,Balanced,37.0
+2024,P0406,29,BAT_FN,Overseas,mini,0,Rookie,Capped,50.0,1000.0,38.432,Low Sample,2312.69,838.55,0.27,Indian Dominated,20.0
+2024,P0507,34,BAT_FN,Overseas,mini,27,Core,Capped,200.0,2475.0,25.379,Low Sample,2312.69,838.55,0.27,Indian Dominated,12.375
+2024,P0609,19,BAT_PP,Indian,mini,0,Rookie,Uncapped,20.0,20.0,52.353,High,907.93,810.65,0.47,Balanced,1.0
+2024,P0405,27,BAT_FN,Indian,mini,5,Early,Uncapped,20.0,20.0,74.314,Low Sample,2312.69,838.55,0.27,Indian Dominated,1.0
+2024,P0520,26,BOWL_PP,Indian,mini,0,Rookie,Uncapped,20.0,240.0,49.867,Low Sample,515.87,275.33,0.35,Indian Dominated,12.0
+2024,P0549,27,BAT_FN,Indian,mini,6,Early,Uncapped,20.0,20.0,62.414,Low Sample,2312.69,838.55,0.27,Indian Dominated,1.0
+2024,P0571,24,BAT_FN,Overseas,mini,0,Rookie,Capped,200.0,500.0,19.429,Low Sample,2312.69,838.55,0.27,Indian Dominated,2.5
+2024,P0489,31,BOWL_MO,Indian,mini,49,Core,Uncapped,20.0,20.0,42.5,Low Sample,362.5,80.0,0.18,Indian Dominated,1.0
+2024,P0622,30,BOWL_PP,Overseas,mini,0,Rookie,Capped,50.0,480.0,37.333,High,515.87,275.33,0.35,Indian Dominated,9.6
+2024,P0475,24,BAT_PP,Indian,mini,0,Rookie,Uncapped,20.0,20.0,64.0,Low Sample,907.93,810.65,0.47,Balanced,1.0
+2024,P0488,24,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,20.0,21.979,Low Sample,2312.69,838.55,0.27,Indian Dominated,1.0
+2024,P0758,39,BAT_PP,Overseas,mini,17,Early,Capped,150.0,150.0,12.5,Low Sample,907.93,810.65,0.47,Balanced,1.0
+2024,P0367,34,BAT_FN,Indian,mini,92,Veteran,Capped,200.0,1175.0,39.1,Low Sample,2312.69,838.55,0.27,Indian Dominated,5.875
+2024,P0604,26,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,20.0,79.857,High,2312.69,838.55,0.27,Indian Dominated,1.0
+2024,P0556,33,BAT_FN,Indian,mini,10,Early,Uncapped,20.0,20.0,79.714,High,2312.69,838.55,0.27,Indian Dominated,1.0
+2024,P0373,35,BAT_PP,Overseas,mini,14,Early,Capped,200.0,800.0,81.176,High,907.93,810.65,0.47,Balanced,4.0
+2024,P0424,31,BAT_FN,Overseas,mini,17,Early,Capped,100.0,740.0,65.936,Low Sample,2312.69,838.55,0.27,Indian Dominated,7.4
+2024,P0445,25,BAT_MO,Indian,mini,0,Rookie,Uncapped,20.0,580.0,55.25,Low Sample,827.7,574.94,0.41,Balanced,29.0
+2024,P0953,30,BAT_PP,Overseas,mini,0,Rookie,Uncapped,40.0,40.0,24.25,Low Sample,907.93,810.65,0.47,Balanced,1.0
+2024,P0670,29,BOWL_PP,Overseas,mini,0,Rookie,Capped,50.0,50.0,71.333,High,515.87,275.33,0.35,Indian Dominated,1.0
+2024,P0831,28,BOWL_PP,Overseas,mini,19,Early,Capped,100.0,1150.0,9.667,High,515.87,275.33,0.35,Indian Dominated,11.5
+2024,P0414,27,BOWL_PP,Indian,mini,14,Early,Uncapped,20.0,500.0,45.333,High,515.87,275.33,0.35,Indian Dominated,25.0
+2024,P0577,33,BAT_FN,Overseas,mini,38,Core,Capped,200.0,200.0,21.371,Low Sample,2312.69,838.55,0.27,Indian Dominated,1.0
+2024,P0421,33,BAT_FN,Indian,mini,7,Early,Uncapped,20.0,20.0,73.707,Low Sample,2312.69,838.55,0.27,Indian Dominated,1.0
+2024,P0944,24,BAT_FN,Indian,mini,0,Rookie,Uncapped,20.0,20.0,38.918,Low Sample,2312.69,838.55,0.27,Indian Dominated,1.0
+2024,P0627,31,AR_BT,Overseas,mini,10,Early,Capped,200.0,680.0,70.125,Low Sample,0.0,117.36,1.0,Overseas Dominated,3.4
+2024,P0441,31,BAT_FN,Overseas,mini,42,Core,Capped,200.0,2050.0,55.736,Low Sample,2312.69,838.55,0.27,Indian Dominated,10.25
+2024,P0269,33,BAT_FN,Indian,mini,94,Veteran,Capped,50.0,160.0,34.85,Low Sample,2312.69,838.55,0.27,Indian Dominated,3.2
+2025,P0481,21,BAT_PP,Indian,mega,0,Rookie,Uncapped,30.0,30.0,22.5,Low Sample,1044.28,667.23,0.39,Balanced,1.0
+2025,P0488,25,BAT_FN,Indian,mega,3,Rookie,Uncapped,30.0,340.0,47.924,Low Sample,1985.47,1415.06,0.42,Balanced,11.333
+2025,P0469,30,BAT_FN,Indian,mega,118,Veteran,Capped,75.0,170.0,34.447,Low Sample,1985.47,1415.06,0.42,Balanced,2.267
+2025,P0480,31,BAT_FN,Overseas,mega,0,Rookie,Capped,150.0,150.0,71.355,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0471,27,BAT_AN,Overseas,mega,59,Core,Capped,200.0,240.0,16.056,Low Sample,313.73,178.29,0.36,Balanced,1.2
+2025,P0479,34,BAT_MO,Indian,mega,72,Core,Uncapped,30.0,120.0,30.812,Low Sample,957.59,258.26,0.21,Indian Dominated,4.0
+2025,P0472,20,BAT_FN,Overseas,mega,23,Early,Capped,200.0,1000.0,13.868,Low Sample,1985.47,1415.06,0.42,Balanced,5.0
+2025,P0597,28,BAT_FN,Indian,mega,57,Core,Capped,200.0,480.0,16.776,Low Sample,1985.47,1415.06,0.42,Balanced,2.4
+2025,P0213,39,BAT_PP,Indian,mega,212,Veteran,Capped,200.0,975.0,9.5,Low Sample,1044.28,667.23,0.39,Balanced,4.875
+2025,P0468,26,BAT_PP,Overseas,mega,10,Early,Capped,150.0,400.0,21.176,High,1044.28,667.23,0.39,Balanced,2.667
+2025,P0485,34,BAT_PP,Overseas,mega,23,Early,Capped,200.0,625.0,28.824,High,1044.28,667.23,0.39,Balanced,3.125
+2025,P0596,34,BAT_PP,Indian,mega,95,Veteran,Capped,75.0,340.0,7.5,Low Sample,1044.28,667.23,0.39,Balanced,4.533
+2025,P0506,26,BAT_FN,Indian,mega,0,Rookie,Uncapped,30.0,50.0,76.388,Low Sample,1985.47,1415.06,0.42,Balanced,1.667
+2025,P0526,33,BAT_FN,Overseas,mega,13,Early,Capped,75.0,75.0,25.78,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0603,32,BOWL_PP,Indian,mega,20,Early,Capped,200.0,800.0,40.0,High,342.86,57.14,0.14,Indian Dominated,4.0
+2025,P0286,41,BAT_PP,Overseas,mega,145,Veteran,Capped,200.0,200.0,19.412,High,1044.28,667.23,0.39,Balanced,1.0
+2025,P0509,37,BAT_FN,Indian,mega,111,Veteran,Uncapped,50.0,220.0,12.023,Low Sample,1985.47,1415.06,0.42,Balanced,4.4
+2025,P0503,22,BAT_MO,Indian,mega,9,Early,Uncapped,30.0,95.0,70.302,Low Sample,957.59,258.26,0.21,Indian Dominated,3.167
+2025,P0604,27,BAT_FN,Indian,mega,11,Early,Uncapped,30.0,380.0,73.026,High,1985.47,1415.06,0.42,Balanced,12.667
+2025,P0375,34,BAT_PP,Indian,mega,76,Veteran,Uncapped,30.0,50.0,75.294,High,1044.28,667.23,0.39,Balanced,1.667
+2025,P0501,23,BAT_PP,Overseas,mega,9,Early,Capped,200.0,900.0,26.5,Low Sample,1044.28,667.23,0.39,Balanced,4.5
+2025,P0602,33,BAT_AN,Indian,mega,132,Veteran,Capped,200.0,1400.0,66.667,High,313.73,178.29,0.36,Balanced,7.0
+2025,P0507,35,BAT_FN,Overseas,mega,41,Core,Capped,200.0,1175.0,20.579,Low Sample,1985.47,1415.06,0.42,Balanced,5.875
+2025,P0549,28,BAT_FN,Indian,mega,10,Early,Uncapped,30.0,130.0,56.424,Low Sample,1985.47,1415.06,0.42,Balanced,4.333
+2025,P0633,27,BAT_MO,Overseas,mega,10,Early,Capped,150.0,260.0,55.0,High,957.59,258.26,0.21,Indian Dominated,1.733
+2025,P0087,37,BOWL_PP,Indian,mega,109,Veteran,Capped,75.0,75.0,28.571,High,342.86,57.14,0.14,Indian Dominated,1.0
+2025,P0571,25,BAT_FN,Overseas,mega,10,Early,Capped,125.0,240.0,71.02,Low Sample,1985.47,1415.06,0.42,Balanced,1.92
+2025,P0561,26,BAT_MO,Indian,mega,61,Core,Capped,200.0,320.0,47.635,Low Sample,957.59,258.26,0.21,Indian Dominated,1.6
+2025,P0599,29,BOWL_PP,Indian,mega,51,Core,Capped,200.0,950.0,77.857,High,342.86,57.14,0.14,Indian Dominated,4.75
+2025,P0552,31,BAT_FN,Indian,mega,93,Veteran,Capped,200.0,1225.0,22.257,Low Sample,1985.47,1415.06,0.42,Balanced,6.125
+2025,P0544,35,BAT_AN,Overseas,mega,107,Veteran,Capped,200.0,1575.0,75.556,High,313.73,178.29,0.36,Balanced,7.875
+2025,P0551,30,BAT_FN,Overseas,mega,80,Veteran,Capped,200.0,1075.0,48.484,Low Sample,1985.47,1415.06,0.42,Balanced,5.375
+2025,P0064,36,BAT_FN,Indian,mega,171,Veteran,Capped,75.0,75.0,57.487,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0406,30,BAT_FN,Overseas,mega,5,Early,Capped,200.0,280.0,17.671,Low Sample,1985.47,1415.06,0.42,Balanced,1.4
+2025,P0154,37,BAT_PP,Indian,mega,185,Veteran,Capped,150.0,150.0,52.353,High,1044.28,667.23,0.39,Balanced,1.0
+2025,P0593,28,BAT_FN,Indian,mega,20,Early,Uncapped,30.0,180.0,8.947,Low Sample,1985.47,1415.06,0.42,Balanced,6.0
+2025,P0423,38,BAT_PP,Overseas,mega,73,Core,Capped,200.0,200.0,2.5,Low Sample,1044.28,667.23,0.39,Balanced,1.0
+2025,P0609,20,BAT_MO,Indian,mega,10,Early,Uncapped,30.0,300.0,45.208,High,957.59,258.26,0.21,Indian Dominated,10.0
+2025,P0402,33,BAT_PP,Overseas,mega,107,Veteran,Capped,200.0,360.0,30.588,High,1044.28,667.23,0.39,Balanced,1.8
+2025,P0422,24,BAT_PP,Overseas,mega,14,Early,Capped,200.0,200.0,40.0,Low Sample,1044.28,667.23,0.39,Balanced,1.0
+2025,P0403,31,BAT_MO,Indian,mega,51,Core,Capped,200.0,2375.0,31.458,High,957.59,258.26,0.21,Indian Dominated,11.875
+2025,P0513,28,BAT_FN,Indian,mega,3,Rookie,Uncapped,30.0,30.0,11.184,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0514,31,BAT_FN,Indian,mega,55,Core,Capped,100.0,240.0,44.345,Low Sample,1985.47,1415.06,0.42,Balanced,2.4
+2025,P0984,23,BOWL_PP,Indian,mega,7,Early,Uncapped,30.0,30.0,67.857,High,342.86,57.14,0.14,Indian Dominated,1.0
+2025,P0512,23,BAT_FN,Indian,mega,0,Rookie,Uncapped,30.0,30.0,17.391,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0533,29,BAT_FN,Indian,mega,8,Early,Capped,100.0,800.0,79.24,Low Sample,1985.47,1415.06,0.42,Balanced,8.0
+2025,P0521,24,BAT_FN,Indian,mega,50,Core,Uncapped,30.0,420.0,71.803,Low Sample,1985.47,1415.06,0.42,Balanced,14.0
+2025,P0532,29,BAT_FN,Indian,mega,63,Core,Capped,200.0,975.0,71.467,Low Sample,1985.47,1415.06,0.42,Balanced,4.875
+2025,P0272,34,BAT_PP,Overseas,mega,42,Core,Capped,200.0,340.0,70.0,High,1044.28,667.23,0.39,Balanced,1.7
+2025,P0612,31,BAT_PP,Overseas,mega,44,Core,Capped,200.0,200.0,47.059,High,1044.28,667.23,0.39,Balanced,1.0
+2025,P0361,36,BAT_FN,Overseas,mega,130,Veteran,Capped,150.0,750.0,60.658,High,1985.47,1415.06,0.42,Balanced,5.0
+2025,P0511,28,BAT_MO,Indian,mega,111,Veteran,Capped,200.0,2700.0,43.75,High,957.59,258.26,0.21,Indian Dominated,13.5
+2025,P0606,27,BAT_PP,Overseas,mega,8,Early,Capped,200.0,525.0,36.471,High,1044.28,667.23,0.39,Balanced,2.625
+2025,P0483,25,BOWL_MO,Indian,mega,0,Rookie,Uncapped,30.0,30.0,52.222,High,353.33,146.67,0.29,Indian Dominated,1.0
+2025,P0607,33,BAT_FN,Overseas,mega,18,Early,Capped,200.0,200.0,54.803,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0482,28,BOWL_MO,Indian,mega,0,Rookie,Uncapped,30.0,30.0,80.0,High,353.33,146.67,0.29,Indian Dominated,1.0
+2025,P0351,33,BAT_FN,Indian,mega,81,Veteran,Capped,200.0,925.0,61.849,Low Sample,1985.47,1415.06,0.42,Balanced,4.625
+2025,P0605,29,BAT_PP,Overseas,mega,0,Rookie,Capped,100.0,100.0,60.0,High,1044.28,667.23,0.39,Balanced,1.0
+2025,P0219,38,BAT_FN,Indian,mega,84,Veteran,Uncapped,50.0,50.0,28.799,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0475,25,BAT_FN,Indian,mega,7,Early,Uncapped,30.0,525.0,89.211,High,1985.47,1415.06,0.42,Balanced,17.5
+2025,P0608,36,BAT_FN,Overseas,mega,104,Veteran,Capped,200.0,1250.0,17.671,Low Sample,1985.47,1415.06,0.42,Balanced,6.25
+2025,P0626,25,BAT_FN,Overseas,mega,7,Early,Capped,150.0,240.0,64.086,Low Sample,1985.47,1415.06,0.42,Balanced,1.6
+2025,P0554,23,BAT_PP,Indian,mega,0,Rookie,Uncapped,30.0,380.0,77.647,High,1044.28,667.23,0.39,Balanced,12.667
+2025,P0557,23,BAT_FN,Indian,mega,0,Rookie,Uncapped,30.0,30.0,20.803,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0578,27,BAT_FN,Overseas,mega,0,Rookie,Capped,75.0,80.0,34.615,Low Sample,1985.47,1415.06,0.42,Balanced,1.067
+2025,P0577,34,BAT_FN,Overseas,mega,45,Core,Capped,200.0,200.0,79.016,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0576,30,BAT_PP,Overseas,mega,0,Rookie,Capped,200.0,260.0,62.941,High,1044.28,667.23,0.39,Balanced,1.3
+2025,P0625,25,BAT_FN,Overseas,mega,21,Early,Capped,125.0,700.0,47.98,Low Sample,1985.47,1415.06,0.42,Balanced,5.6
+2025,P0564,28,BOWL_MO,Indian,mega,11,Early,Uncapped,30.0,180.0,25.556,High,353.33,146.67,0.29,Indian Dominated,6.0
+2025,P0565,30,BAT_FN,Indian,mega,41,Core,Uncapped,30.0,150.0,41.326,Low Sample,1985.47,1415.06,0.42,Balanced,5.0
+2025,P0562,25,BAT_MO,Indian,mega,20,Early,Uncapped,30.0,420.0,60.0,High,957.59,258.26,0.21,Indian Dominated,14.0
+2025,P0308,37,BAT_FN,Overseas,mega,134,Veteran,Capped,200.0,420.0,40.095,Low Sample,1985.47,1415.06,0.42,Balanced,2.1
+2025,P0624,36,BAT_FN,Overseas,mega,96,Veteran,Capped,200.0,1100.0,76.5,Low Sample,1985.47,1415.06,0.42,Balanced,5.5
+2025,P0295,35,BOWL_MO,Indian,mega,160,Veteran,Capped,200.0,1800.0,54.444,High,353.33,146.67,0.29,Indian Dominated,9.0
+2025,P0555,31,BAT_AN,Indian,mega,116,Veteran,Capped,200.0,2675.0,77.778,High,313.73,178.29,0.36,Balanced,13.375
+2025,P0558,26,BAT_FN,Indian,mega,65,Core,Capped,200.0,1800.0,12.918,Low Sample,1985.47,1415.06,0.42,Balanced,9.0
+2025,P0445,26,BAT_FN,Indian,mega,4,Rookie,Uncapped,30.0,80.0,69.566,Low Sample,1985.47,1415.06,0.42,Balanced,2.667
+2025,P0461,28,BOWL_PP,Indian,mega,5,Early,Uncapped,30.0,35.0,36.429,High,342.86,57.14,0.14,Indian Dominated,1.167
+2025,P0595,25,BAT_FN,Overseas,mega,7,Early,Capped,200.0,200.0,29.694,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0463,21,BAT_PP,Indian,mega,0,Rookie,Uncapped,30.0,110.0,94.118,High,1044.28,667.23,0.39,Balanced,3.667
+2025,P0449,30,BAT_FN,Indian,mega,36,Core,Capped,100.0,650.0,26.954,Low Sample,1985.47,1415.06,0.42,Balanced,6.5
+2025,P0446,32,BAT_AN,Indian,mega,107,Veteran,Capped,150.0,420.0,51.111,High,313.73,178.29,0.36,Balanced,2.8
+2025,P0456,28,BAT_FN,Indian,mega,12,Early,Uncapped,30.0,30.0,22.257,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0455,32,BAT_FN,Indian,mega,12,Early,Uncapped,30.0,120.0,16.385,Low Sample,1985.47,1415.06,0.42,Balanced,4.0
+2025,P0590,28,BAT_FN,Overseas,mega,26,Core,Capped,200.0,525.0,21.25,Low Sample,1985.47,1415.06,0.42,Balanced,2.625
+2025,P0592,25,BAT_FN,Overseas,mega,27,Core,Capped,200.0,440.0,15.155,Low Sample,1985.47,1415.06,0.42,Balanced,2.2
+2025,P0591,30,BAT_FN,Overseas,mega,40,Core,Capped,200.0,1250.0,53.461,Low Sample,1985.47,1415.06,0.42,Balanced,6.25
+2025,P0617,29,BAT_FN,Overseas,mega,38,Core,Capped,200.0,300.0,92.368,High,1985.47,1415.06,0.42,Balanced,1.5
+2025,P0620,31,BAT_FN,Overseas,mega,10,Early,Capped,150.0,150.0,81.533,Low Sample,1985.47,1415.06,0.42,Balanced,1.0
+2025,P0336,35,BAT_FN,Indian,mega,176,Veteran,Capped,200.0,1075.0,27.513,Low Sample,1985.47,1415.06,0.42,Balanced,5.375
+2025,P0411,34,BAT_MO,Indian,mega,127,Veteran,Capped,200.0,575.0,11.333,Low Sample,957.59,258.26,0.21,Indian Dominated,2.875
+2025,P0413,22,BOWL_MO,Indian,mega,13,Early,Uncapped,30.0,260.0,47.778,High,353.33,146.67,0.29,Indian Dominated,8.667
+2025,P0618,34,BAT_FN,Overseas,mega,27,Core,Capped,200.0,1250.0,8.947,Low Sample,1985.47,1415.06,0.42,Balanced,6.25
+2025,P0616,32,BAT_MO,Overseas,mega,21,Early,Capped,200.0,1150.0,18.948,Low Sample,957.59,258.26,0.21,Indian Dominated,5.75
+2025,P0410,32,BAT_FN,Indian,mega,40,Core,Capped,100.0,1100.0,88.553,High,1985.47,1415.06,0.42,Balanced,11.0
+2025,P0418,25,BAT_AN,Indian,mega,64,Core,Capped,200.0,200.0,43.333,High,313.73,178.29,0.36,Balanced,1.0
+2025,P0616,32,BAT_MO,Overseas,mega,39,Core,Capped,200.0,875.0,18.948,Low Sample,957.59,258.26,0.21,Indian Dominated,4.375
+2025,P0452,30,BOWL_MO,Indian,mega,0,Rookie,Uncapped,30.0,40.0,42.222,High,353.33,146.67,0.29,Indian Dominated,1.333
+2025,P0269,34,BOWL_PP,Indian,mega,105,Veteran,Capped,100.0,100.0,92.143,High,342.86,57.14,0.14,Indian Dominated,1.0
+2025,P0458,27,BAT_MO,Overseas,mega,0,Rookie,Capped,75.0,75.0,14.521,Low Sample,957.59,258.26,0.21,Indian Dominated,1.0
+2025,P0439,38,BAT_MO,Indian,mega,0,Rookie,Uncapped,30.0,30.0,69.375,High,957.59,258.26,0.21,Indian Dominated,1.0
+2025,P0460,25,BOWL_MO,Overseas,mega,0,Rookie,Uncapped,30.0,120.0,95.556,High,353.33,146.67,0.29,Indian Dominated,4.0
+2025,P0442,27,BAT_FN,Indian,mega,10,Early,Uncapped,30.0,150.0,14.316,Low Sample,1985.47,1415.06,0.42,Balanced,5.0
+2025,P0440,31,BAT_FN,Indian,mega,18,Early,Uncapped,30.0,320.0,42.053,Low Sample,1985.47,1415.06,0.42,Balanced,10.667
+2025,P0436,27,BAT_AN,Indian,mega,104,Veteran,Capped,200.0,1125.0,45.556,High,313.73,178.29,0.36,Balanced,5.625
+2025,P0367,35,BAT_FN,Indian,mega,106,Veteran,Capped,200.0,800.0,27.905,Low Sample,1985.47,1415.06,0.42,Balanced,4.0
+2025,P0443,35,BAT_FN,Indian,mega,110,Veteran,Capped,200.0,1000.0,38.082,Low Sample,1985.47,1415.06,0.42,Balanced,5.0

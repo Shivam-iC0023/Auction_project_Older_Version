@@ -1,0 +1,19 @@
+role,auction_type,median_ipc,volatility_indicator
+AR_B,Mega,212.5,Low
+AR_B,Mini,66.705,Low
+AR_BT,Mega,16.85,Low
+AR_BT,Mini,13.28,High
+BAT_AN,Mega,16.47,High
+BAT_AN,Mini,52.49,Low
+BAT_FN,Mega,13.325,Low
+BAT_FN,Mini,24.655,Low
+BAT_MO,Mega,16.38,Low
+BAT_MO,Mini,14.594999999999999,Low
+BAT_PP,Mega,16.72,Low
+BAT_PP,Mini,45.35,Low
+BOWL_MO,Mega,40.73,Low
+BOWL_MO,Mini,147.68,Low
+BOWL_PP,Mega,63.6,Low
+BOWL_PP,Mini,23.064999999999998,High
+Low Sample,Mega,,Low
+Low Sample,Mini,,Low

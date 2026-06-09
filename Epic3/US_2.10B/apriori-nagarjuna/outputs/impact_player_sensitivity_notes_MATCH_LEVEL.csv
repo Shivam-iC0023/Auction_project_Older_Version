@@ -1,0 +1,8 @@
+Role,Role_Name,Enrichment_Pre,Enrichment_Impact,Enrichment_Change,Enrichment_Change_Pct,Avg_in_Playoff_Teams_Pre,Avg_in_Playoff_Teams_Impact,Avg_Count_Change,Impact_Category,Strategic_Notes
+AR_BT,All-Rounder (Batting),1.77,2.16,0.3900000000000001,22.033898305084755,0.17,0.26,0.09,MAJOR BENEFICIARY,Impact Player rule significantly increased value of All-Rounder (Batting)s. Successful teams now prioritise this role. Invest in top talent.
+BOWL_PP,Powerplay Bowler,1.67,1.36,-0.30999999999999983,-18.562874251496996,0.29,0.65,0.36000000000000004,MAJOR DECLINE,Powerplay Bowlers became less critical. Teams use tactical substitutions instead.
+BOWL_MO,Middle Overs Bowler,1.81,1.69,-0.1200000000000001,-6.629834254143652,0.13,0.56,0.43000000000000005,Decreased Importance,Middle Overs Bowlers show reduced correlation with success.
+BAT_AN,Anchor Batsman,1.27,1.19,-0.08000000000000007,-6.299212598425208,1.04,0.73,-0.31000000000000005,Stable,Anchor Batsmans remain consistently valuable. Core component of winning squads.
+BAT_PP,Powerplay Batsman,0.9,0.86,-0.040000000000000036,-4.444444444444451,2.06,2.18,0.1200000000000001,Stable,"Powerplay Batsmans show stable, minimal impact across both eras."
+BAT_FN,Finisher,0.99,1.0,0.010000000000000009,1.0101010101010166,3.85,3.92,0.06999999999999984,Stable,"Finishers show stable, minimal impact across both eras."
+BAT_MO,Middle Order Batsman,1.01,1.01,0.0,0.0,2.15,2.13,-0.020000000000000018,Stable,Middle Order Batsmans remain consistently valuable. Core component of winning squads.

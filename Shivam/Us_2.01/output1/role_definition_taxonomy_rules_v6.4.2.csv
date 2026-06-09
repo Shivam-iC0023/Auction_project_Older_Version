@@ -1,0 +1,16 @@
+role_family,role_code,phase,role_name,usage_definition,evaluation_order,is_primary_role,is_ar_core_gate,mutually_exclusive_group,min_matches_required,taxonomy_version
+GLOBAL,PRIMARY_VOLUME_RULE,NA,Primary Role Volume Eligibility,"To qualify for any BAT_* or BOWL_* primary role, player must account for >=10% of total team balls in respective discipline for that season. Batting involvement = balls_batted / team_balls_when_batted. Bowling involvement = balls_bowled / team_balls_when_bowled. If involvement <10%, player cannot receive specialist primary role.",0,False,False,GLOBAL_RULE,0,v6.4.2
+BATTER,BAT_TL,NA,Tail-end Batter,Modal Batting position >= 8,1,True,False,BAT_PRIMARY,3,v6.4.2
+BATTER,BAT_FN,DTH,Finisher,Modal Batting position 6-7 AND >=40% balls share in Death Phase (overs 16-20) AND Death share > Middle Overs share,2,True,False,BAT_PRIMARY,3,v6.4.2
+BATTER,BAT_PP,PP,Powerplay Batter,Modal Batting position 1-3 AND PowerPlay share >= Middle Overs share AND >=40% balls in PowerPlay Phase (overs 1-6),3,True,False,BAT_PRIMARY,3,v6.4.2
+BATTER,BAT_AN,MO,Top-order Anchor,Modal Batting position <=3 AND Middle Overs share >= PowerPlay share AND Death share < 30%,4,True,False,BAT_PRIMARY,3,v6.4.2
+BATTER,BAT_MO,MO,Middle-order Batter,Modal Batting position 4-6 AND >=40% balls in Middle Overs AND Middle Overs share > Death share,5,True,False,BAT_PRIMARY,3,v6.4.2
+BATTER,BAT_FLEX,NA,Flexible Phase Batter,Fallback role: Modal batting position 1-7 AND >=3 matches batted AND >=10 balls per match AND no specialist phase condition satisfied,6,True,False,BAT_PRIMARY,3,v6.4.2
+BOWLER,BOWL_PP,PP,Powerplay Bowler,>=40% overs bowled in PowerPlay Phase (overs 1-6) AND PowerPlay share > Death share,1,True,False,BOWL_PRIMARY,3,v6.4.2
+BOWLER,BOWL_DTH,DTH,Death-overs Bowler,>=30% overs bowled in Death Phase (overs 16-20) AND Death share >= PowerPlay share,2,True,False,BOWL_PRIMARY,3,v6.4.2
+BOWLER,BOWL_MO,MO,Middle-overs Bowler,Middle Overs share >=40% AND Middle Overs share is maximum phase share,3,True,False,BOWL_PRIMARY,3,v6.4.2
+BOWLER,BOWL_FLEX,NA,Flexible Phase Bowler,Fallback role: >=3 matches bowled AND >=1.5 overs per match AND no specialist phase condition satisfied,4,True,False,BOWL_PRIMARY,3,v6.4.2
+ALL_ROUNDER,AR_CORE,NA,Qualified All-rounder,>=12 balls faced per batting match AND >=2 overs bowled per bowling match AND >=3 matches in each discipline,0,False,True,AR_PRIMARY,3,v6.4.2
+ALL_ROUNDER,AR_BAL,NA,Balanced All-rounder,Qualified AR_CORE AND |batting_involvement - bowling_involvement| <= 0.10,1,True,True,AR_PRIMARY,3,v6.4.2
+ALL_ROUNDER,AR_BT,NA,Batting-lean All-rounder,Qualified AR_CORE AND (batting_involvement - bowling_involvement) > 0.10,2,True,True,AR_PRIMARY,3,v6.4.2
+ALL_ROUNDER,AR_B,NA,Bowling-lean All-rounder,Qualified AR_CORE AND (bowling_involvement - batting_involvement) > 0.10,3,True,True,AR_PRIMARY,3,v6.4.2

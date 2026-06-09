@@ -1,0 +1,12 @@
+role,ideal_count,critical_flag
+BAT_PP,1,True
+BAT_AN,1,False
+BAT_MO,2,False
+BAT_FN,1,True
+BAT_TL,0,False
+BOWL_PP,1,False
+BOWL_MO,2,True
+BOWL_DTH,2,True
+AR_G,1,True
+AR_BT,0,False
+AR_B,0,False

@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "story": "US-2.06",
+    "description": "Role-specific impact score configuration",
+    "version": "1.0",
+    "notes": "All weights are role-specific and must sum to 1.0"
+  },
+
+  "global_settings": {
+    "low_sample_penalty": 0.85,
+    "normalization_method": "percentile",
+    "ranking_scope": "role_season"
+  },
+
+  "batting_roles": {
+    "BAT_PP": {
+      "role_name": "Powerplay Aggressor",
+      "metrics": {
+        "strike_rate_pct_vs_mean": 0.40,
+        "boundary_percentage_pct_vs_mean": 0.35,
+        "average_pct_vs_mean": 0.15,
+        "weighted_strike_rate": 0.10
+      }
+    },
+
+    "BAT_AN": {
+      "role_name": "Top-order Anchor",
+      "metrics": {
+        "average_pct_vs_mean": 0.40,
+        "strike_rate_pct_vs_mean": 0.25,
+        "weighted_strike_rate": 0.20,
+        "boundary_percentage_pct_vs_mean": 0.15
+      }
+    },
+
+    "BAT_MO": {
+      "role_name": "Middle-order Stabilizer",
+      "metrics": {
+        "average_pct_vs_mean": 0.30,
+        "strike_rate_pct_vs_mean": 0.30,
+        "weighted_strike_rate": 0.20,
+        "boundary_percentage_pct_vs_mean": 0.20
+      }
+    },
+
+    "BAT_FN": {
+      "role_name": "Finisher",
+      "metrics": {
+        "strike_rate_pct_vs_mean": 0.30,
+        "boundary_percentage_pct_vs_mean": 0.35,
+        "weighted_strike_rate": 0.20,
+        "average_pct_vs_mean": 0.15
+      }
+    },
+
+    "BAT_TL": {
+      "role_name": "Tail-end Contributor",
+      "metrics": {
+        "strike_rate_pct_vs_mean": 0.45,
+        "boundary_percentage_pct_vs_mean": 0.30,
+        "weighted_strike_rate": 0.15,
+        "average_pct_vs_mean": 0.10
+      }
+    }
+  },
+
+  "bowling_roles": {
+    "BOWL_PP": {
+      "role_name": "Powerplay Specialist",
+      "metrics": {
+        "wickets_per_over_pct_vs_mean": 0.40,
+        "economy_rate_pct_vs_mean": 0.30,
+        "extras_per_over_pct_vs_mean": 0.20,
+        "weighted_economy": 0.10
+      }
+    },
+
+    "BOWL_MO": {
+      "role_name": "Middle Overs Controller",
+      "metrics": {
+        "economy_rate_pct_vs_mean": 0.45,
+        "weighted_economy": 0.25,
+        "wickets_per_over_pct_vs_mean": 0.20,
+        "extras_per_over_pct_vs_mean": 0.10
+      }
+    },
+
+    "BOWL_DTH": {
+      "role_name": "Death Overs Specialist",
+      "metrics": {
+        "wickets_per_over_pct_vs_mean": 0.40,
+        "economy_rate_pct_vs_mean": 0.35,
+        "extras_per_over_pct_vs_mean": 0.15,
+        "weighted_economy": 0.10
+      }
+    },
+
+    "BOWL_PAC": {
+      "role_name": "Pace Enforcer",
+      "metrics": {
+        "wickets_per_over_pct_vs_mean": 0.45,
+        "economy_rate_pct_vs_mean": 0.25,
+        "weighted_economy": 0.20,
+        "extras_per_over_pct_vs_mean": 0.10
+      }
+    },
+
+    "BOWL_SPN": {
+      "role_name": "Spin Controller",
+      "metrics": {
+        "economy_rate_pct_vs_mean": 0.40,
+        "weighted_economy": 0.30,
+        "wickets_per_over_pct_vs_mean": 0.20,
+        "extras_per_over_pct_vs_mean": 0.10
+      }
+    }
+  },
+
+  "allrounder_roles": {
+    "AR_G": {
+      "role_name": "Genuine All-rounder",
+      "batting_weight": 0.50,
+      "bowling_weight": 0.50,
+      "batting_metrics": {
+        "strike_rate_pct_vs_mean": 0.60,
+        "weighted_strike_rate": 0.40
+      },
+      "bowling_metrics": {
+        "economy_rate_pct_vs_mean": 0.60,
+        "weighted_economy": 0.40
+      }
+    },
+
+    "AR_BT": {
+      "role_name": "Batting All-rounder",
+      "batting_weight": 0.65,
+      "bowling_weight": 0.35,
+      "batting_metrics": {
+        "strike_rate_pct_vs_mean": 0.65,
+        "weighted_strike_rate": 0.35
+      },
+      "bowling_metrics": {
+        "economy_rate_pct_vs_mean": 0.60,
+        "weighted_economy": 0.40
+      }
+    },
+
+    "AR_B": {
+      "role_name": "Bowling All-rounder",
+      "batting_weight": 0.35,
+      "bowling_weight": 0.65,
+      "batting_metrics": {
+        "strike_rate_pct_vs_mean": 0.55,
+        "weighted_strike_rate": 0.45
+      },
+      "bowling_metrics": {
+        "economy_rate_pct_vs_mean": 0.65,
+        "weighted_economy": 0.35
+      }
+    }
+  },
+
+  "validation_rules": {
+    "weights_must_sum_to_one": true,
+    "batting_and_bowling_scored_separately": true,
+    "no_cross_role_normalization": true,
+    "no_cross_season_normalization": true,
+    "low_sample_penalty_applies_softly": true
+  }
+}

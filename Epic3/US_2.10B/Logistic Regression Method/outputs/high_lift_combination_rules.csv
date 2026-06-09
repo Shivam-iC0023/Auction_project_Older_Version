@@ -1,0 +1,63 @@
+﻿Rule,Role_1,Threshold_1,Role_2,Threshold_2,Support_Pct,Confidence_Pct,Lift,N_Squads,Overall_Success,Total_Squads,Playoff_Rate_Pct,Playoff_Rate
+1+ Anchor Batter AND 1+ Finisher,BAT_AN,1,BAT_FN,1,72.1,56.0,1.135,1686,0.8187,2338,49.32,0.4932
+1+ Powerplay Batter AND 1+ Anchor Batter,BAT_PP,1,BAT_AN,1,71.9,56.1,1.138,1681,0.8179,2338,49.32,0.4932
+1+ Anchor Batter AND 2+ Finisher,BAT_AN,1,BAT_FN,2,71.9,56.0,1.136,1682,0.817,2338,49.32,0.4932
+1+ Anchor Batter AND 1+ Middle-Order Batter,BAT_AN,1,BAT_MO,1,71.4,56.3,1.142,1669,0.8153,2338,49.32,0.4932
+1+ Anchor Batter AND 3+ Finisher,BAT_AN,1,BAT_FN,3,70.7,55.6,1.127,1654,0.7971,2338,49.32,0.4932
+2+ Powerplay Batter AND 1+ Anchor Batter,BAT_PP,2,BAT_AN,1,61.7,55.1,1.117,1443,0.6895,2338,49.32,0.4932
+1+ Anchor Batter AND 2+ Middle-Order Batter,BAT_AN,1,BAT_MO,2,57.3,56.4,1.144,1340,0.6557,2338,49.32,0.4932
+1+ Powerplay Batter AND 3+ Middle-Order Batter,BAT_PP,1,BAT_MO,3,29.5,53.3,1.081,690,0.3192,2338,49.32,0.4932
+3+ Middle-Order Batter AND 1+ Finisher,BAT_MO,3,BAT_FN,1,29.6,53.3,1.08,691,0.3192,2338,49.32,0.4932
+3+ Middle-Order Batter AND 2+ Finisher,BAT_MO,3,BAT_FN,2,29.5,53.3,1.08,689,0.3183,2338,49.32,0.4932
+3+ Middle-Order Batter AND 3+ Finisher,BAT_MO,3,BAT_FN,3,28.5,52.7,1.069,666,0.3044,2338,49.32,0.4932
+1+ Middle-Order Batter AND 1+ Powerplay Bowler,BAT_MO,1,BOWL_PP,1,24.6,60.0,1.217,575,0.2992,2338,49.32,0.4932
+1+ Finisher AND 1+ Powerplay Bowler,BAT_FN,1,BOWL_PP,1,24.8,59.5,1.206,580,0.2992,2338,49.32,0.4932
+2+ Finisher AND 1+ Powerplay Bowler,BAT_FN,2,BOWL_PP,1,24.7,59.6,1.209,577,0.2984,2338,49.32,0.4932
+1+ Powerplay Batter AND 1+ Powerplay Bowler,BAT_PP,1,BOWL_PP,1,24.7,59.4,1.205,577,0.2975,2338,49.32,0.4932
+3+ Finisher AND 1+ Powerplay Bowler,BAT_FN,3,BOWL_PP,1,23.7,58.8,1.192,553,0.2819,2338,49.32,0.4932
+2+ Powerplay Batter AND 3+ Middle-Order Batter,BAT_PP,2,BAT_MO,3,25.4,52.1,1.056,595,0.2689,2338,49.32,0.4932
+1+ Anchor Batter AND 1+ Powerplay Bowler,BAT_AN,1,BOWL_PP,1,19.7,65.0,1.318,460,0.2593,2338,49.32,0.4932
+2+ Powerplay Batter AND 1+ Powerplay Bowler,BAT_PP,2,BOWL_PP,1,21.9,57.8,1.172,512,0.2567,2338,49.32,0.4932
+1+ Anchor Batter AND 3+ Middle-Order Batter,BAT_AN,1,BAT_MO,3,18.5,66.3,1.344,433,0.2489,2338,49.32,0.4932
+2+ Middle-Order Batter AND 1+ Powerplay Bowler,BAT_MO,2,BOWL_PP,1,20.8,58.8,1.193,486,0.248,2338,49.32,0.4932
+1+ Finisher AND 1+ Middle-Overs Bowler,BAT_FN,1,BOWL_MO,1,14.5,63.3,1.284,338,0.1856,2338,49.32,0.4932
+1+ Middle-Order Batter AND 1+ Middle-Overs Bowler,BAT_MO,1,BOWL_MO,1,14.4,63.7,1.291,336,0.1856,2338,49.32,0.4932
+1+ Finisher AND 1+ Batting All-Rounder,BAT_FN,1,AR_BT,1,13.7,66.4,1.346,321,0.1847,2338,49.32,0.4932
+1+ Powerplay Batter AND 1+ Middle-Overs Bowler,BAT_PP,1,BOWL_MO,1,14.4,63.2,1.282,337,0.1847,2338,49.32,0.4932
+2+ Finisher AND 1+ Middle-Overs Bowler,BAT_FN,2,BOWL_MO,1,14.3,63.5,1.287,334,0.1839,2338,49.32,0.4932
+2+ Finisher AND 1+ Batting All-Rounder,BAT_FN,2,AR_BT,1,13.7,66.2,1.343,320,0.1839,2338,49.32,0.4932
+1+ Powerplay Batter AND 1+ Batting All-Rounder,BAT_PP,1,AR_BT,1,13.6,66.1,1.341,319,0.183,2338,49.32,0.4932
+1+ Middle-Order Batter AND 1+ Batting All-Rounder,BAT_MO,1,AR_BT,1,13.5,66.3,1.345,315,0.1813,2338,49.32,0.4932
+3+ Finisher AND 1+ Batting All-Rounder,BAT_FN,3,AR_BT,1,13.5,66.0,1.339,315,0.1804,2338,49.32,0.4932
+3+ Finisher AND 1+ Middle-Overs Bowler,BAT_FN,3,BOWL_MO,1,13.6,62.5,1.267,317,0.1717,2338,49.32,0.4932
+2+ Powerplay Batter AND 1+ Middle-Overs Bowler,BAT_PP,2,BOWL_MO,1,12.8,61.7,1.25,300,0.1605,2338,49.32,0.4932
+2+ Anchor Batter AND 1+ Finisher,BAT_AN,2,BAT_FN,1,14.4,54.6,1.107,337,0.1596,2338,49.32,0.4932
+2+ Anchor Batter AND 2+ Finisher,BAT_AN,2,BAT_FN,2,14.4,54.5,1.104,336,0.1587,2338,49.32,0.4932
+2+ Anchor Batter AND 1+ Middle-Order Batter,BAT_AN,2,BAT_MO,1,14.0,55.5,1.125,328,0.1578,2338,49.32,0.4932
+1+ Powerplay Batter AND 2+ Anchor Batter,BAT_PP,1,BAT_AN,2,14.2,55.0,1.115,331,0.1578,2338,49.32,0.4932
+1+ Anchor Batter AND 1+ Middle-Overs Bowler,BAT_AN,1,BOWL_MO,1,11.8,63.5,1.288,277,0.1526,2338,49.32,0.4932
+2+ Middle-Order Batter AND 1+ Middle-Overs Bowler,BAT_MO,2,BOWL_MO,1,12.1,61.3,1.244,282,0.15,2338,49.32,0.4932
+2+ Anchor Batter AND 3+ Finisher,BAT_AN,2,BAT_FN,3,13.9,53.2,1.079,325,0.15,2338,49.32,0.4932
+2+ Powerplay Batter AND 1+ Batting All-Rounder,BAT_PP,2,AR_BT,1,10.0,61.4,1.245,233,0.124,2338,49.32,0.4932
+1+ Anchor Batter AND 1+ Batting All-Rounder,BAT_AN,1,AR_BT,1,8.0,74.7,1.515,186,0.1206,2338,49.32,0.4932
+2+ Middle-Order Batter AND 1+ Batting All-Rounder,BAT_MO,2,AR_BT,1,8.6,66.5,1.348,200,0.1154,2338,49.32,0.4932
+3+ Middle-Order Batter AND 1+ Powerplay Bowler,BAT_MO,3,BOWL_PP,1,7.6,69.5,1.409,177,0.1067,2338,49.32,0.4932
+3+ Middle-Order Batter AND 1+ Middle-Overs Bowler,BAT_MO,3,BOWL_MO,1,4.9,82.6,1.675,115,0.0824,2338,49.32,0.4932
+1+ Powerplay Bowler AND 1+ Middle-Overs Bowler,BOWL_PP,1,BOWL_MO,1,4.1,70.5,1.43,95,0.0581,2338,49.32,0.4932
+2+ Anchor Batter AND 1+ Powerplay Bowler,BAT_AN,2,BOWL_PP,1,3.4,76.2,1.546,80,0.0529,2338,49.32,0.4932
+1+ Finisher AND 2+ Powerplay Bowler,BAT_FN,1,BOWL_PP,2,3.8,61.8,1.253,89,0.0477,2338,49.32,0.4932
+1+ Middle-Order Batter AND 2+ Powerplay Bowler,BAT_MO,1,BOWL_PP,2,3.8,61.8,1.253,89,0.0477,2338,49.32,0.4932
+1+ Powerplay Batter AND 2+ Powerplay Bowler,BAT_PP,1,BOWL_PP,2,3.8,61.4,1.244,88,0.0468,2338,49.32,0.4932
+2+ Finisher AND 2+ Powerplay Bowler,BAT_FN,2,BOWL_PP,2,3.8,61.4,1.244,88,0.0468,2338,49.32,0.4932
+2+ Middle-Order Batter AND 2+ Powerplay Bowler,BAT_MO,2,BOWL_PP,2,3.6,61.9,1.255,84,0.0451,2338,49.32,0.4932
+1+ Anchor Batter AND 2+ Powerplay Bowler,BAT_AN,1,BOWL_PP,2,2.9,77.6,1.574,67,0.0451,2338,49.32,0.4932
+1+ Batting All-Rounder AND 1+ Powerplay Bowler,AR_BT,1,BOWL_PP,1,2.8,78.5,1.591,65,0.0442,2338,49.32,0.4932
+3+ Powerplay Batter AND 1+ Batting All-Rounder,BAT_PP,3,AR_BT,1,4.0,53.8,1.09,93,0.0434,2338,49.32,0.4932
+3+ Powerplay Batter AND 1+ Middle-Overs Bowler,BAT_PP,3,BOWL_MO,1,3.6,59.5,1.207,84,0.0434,2338,49.32,0.4932
+3+ Finisher AND 2+ Powerplay Bowler,BAT_FN,3,BOWL_PP,2,3.4,61.3,1.242,80,0.0425,2338,49.32,0.4932
+2+ Powerplay Batter AND 2+ Powerplay Bowler,BAT_PP,2,BOWL_PP,2,3.2,56.0,1.136,75,0.0364,2338,49.32,0.4932
+1+ Batting All-Rounder AND 1+ Middle-Overs Bowler,AR_BT,1,BOWL_MO,1,2.4,61.8,1.254,55,0.0295,2338,49.32,0.4932
+2+ Anchor Batter AND 1+ Batting All-Rounder,BAT_AN,2,AR_BT,1,1.3,96.8,1.962,31,0.026,2338,49.32,0.4932
+2+ Anchor Batter AND 3+ Middle-Order Batter,BAT_AN,2,BAT_MO,3,1.4,81.2,1.648,32,0.0225,2338,49.32,0.4932
+3+ Middle-Order Batter AND 1+ Batting All-Rounder,BAT_MO,3,AR_BT,1,1.6,62.2,1.26,37,0.0199,2338,49.32,0.4932
+3+ Middle-Order Batter AND 2+ Powerplay Bowler,BAT_MO,3,BOWL_PP,2,1.3,58.1,1.177,31,0.0156,2338,49.32,0.4932

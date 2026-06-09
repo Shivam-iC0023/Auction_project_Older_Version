@@ -1,0 +1,140 @@
+season,team_id,team_name,missing_roles_count,thin_roles_count,overloaded_roles_count,spof_roles_count,role_coverage_score,overseas_constraint_violation
+2008,T0001,Chennai Super Kings,0,2,2,0,70,False
+2008,T0002,Mumbai Indians,0,1,2,0,80,False
+2008,T0003,Kolkata Knight Riders,0,0,2,1,80,False
+2008,T0004,Royal Challengers Bengaluru,0,0,1,1,85,False
+2008,T0005,Rajasthan Royals,0,0,0,1,90,False
+2008,T0006,Delhi Capitals,0,1,3,0,75,False
+2008,T0007,Punjab Kings,0,1,3,0,75,False
+2008,T0011,Deccan Chargers,0,1,3,1,65,False
+2009,T0001,Chennai Super Kings,0,2,2,2,50,False
+2009,T0002,Mumbai Indians,2,3,1,1,5,False
+2009,T0003,Kolkata Knight Riders,1,3,1,0,40,False
+2009,T0004,Royal Challengers Bengaluru,2,0,4,1,20,False
+2009,T0005,Rajasthan Royals,3,2,0,0,5,False
+2009,T0006,Delhi Capitals,0,0,0,2,80,False
+2009,T0007,Punjab Kings,2,2,2,0,20,False
+2009,T0011,Deccan Chargers,2,1,3,0,25,False
+2010,T0001,Chennai Super Kings,0,1,2,3,50,False
+2010,T0002,Mumbai Indians,0,0,0,4,60,False
+2010,T0003,Kolkata Knight Riders,3,1,1,1,0,False
+2010,T0004,Royal Challengers Bengaluru,3,1,0,1,5,False
+2010,T0005,Rajasthan Royals,3,1,3,0,0,False
+2010,T0006,Delhi Capitals,3,1,2,0,5,False
+2010,T0007,Punjab Kings,2,1,0,2,20,False
+2010,T0011,Deccan Chargers,4,1,0,0,0,False
+2011,T0001,Chennai Super Kings,0,0,0,2,80,False
+2011,T0002,Mumbai Indians,2,2,2,0,20,False
+2011,T0003,Kolkata Knight Riders,1,2,1,1,40,False
+2011,T0004,Royal Challengers Bengaluru,2,2,2,0,20,False
+2011,T0005,Rajasthan Royals,1,2,1,1,40,False
+2011,T0006,Delhi Capitals,3,1,2,0,5,False
+2011,T0007,Punjab Kings,2,2,1,0,25,False
+2011,T0011,Deccan Chargers,2,1,2,0,30,False
+2011,T0014,Pune Warriors India,2,1,1,0,35,False
+2012,T0001,Chennai Super Kings,2,2,2,0,20,False
+2012,T0002,Mumbai Indians,1,2,0,1,45,False
+2012,T0003,Kolkata Knight Riders,0,0,0,2,80,False
+2012,T0004,Royal Challengers Bengaluru,1,1,1,1,50,False
+2012,T0005,Rajasthan Royals,2,1,2,1,20,False
+2012,T0006,Delhi Capitals,2,2,2,0,20,False
+2012,T0007,Punjab Kings,3,0,3,0,10,False
+2012,T0014,Pune Warriors India,2,1,2,1,20,False
+2013,T0001,Chennai Super Kings,2,1,1,0,35,False
+2013,T0002,Mumbai Indians,0,0,0,1,90,False
+2013,T0003,Kolkata Knight Riders,1,1,1,0,60,False
+2013,T0004,Royal Challengers Bengaluru,1,2,2,1,35,False
+2013,T0005,Rajasthan Royals,0,1,2,1,70,False
+2013,T0006,Delhi Capitals,3,1,0,0,15,False
+2013,T0007,Punjab Kings,1,2,1,0,50,False
+2013,T0008,Sunrisers Hyderabad,1,1,0,1,55,False
+2014,T0001,Chennai Super Kings,0,2,3,0,65,False
+2014,T0002,Mumbai Indians,0,3,3,0,55,False
+2014,T0003,Kolkata Knight Riders,0,2,2,0,70,False
+2014,T0004,Royal Challengers Bengaluru,0,2,1,0,75,False
+2014,T0005,Rajasthan Royals,1,1,3,0,50,False
+2014,T0006,Delhi Capitals,1,1,2,0,55,False
+2014,T0007,Punjab Kings,0,0,0,1,90,False
+2014,T0008,Sunrisers Hyderabad,0,3,1,1,55,False
+2015,T0002,Mumbai Indians,0,0,0,2,80,False
+2015,T0003,Kolkata Knight Riders,2,1,2,0,30,False
+2015,T0004,Royal Challengers Bengaluru,2,2,1,0,25,False
+2015,T0006,Delhi Capitals,1,2,2,1,35,False
+2015,T0007,Punjab Kings,1,2,2,0,45,False
+2015,T0008,Sunrisers Hyderabad,1,2,2,0,45,False
+2016,T0002,Mumbai Indians,2,0,3,0,35,False
+2016,T0003,Kolkata Knight Riders,0,2,3,1,55,False
+2016,T0004,Royal Challengers Bengaluru,1,1,4,0,45,False
+2016,T0006,Delhi Capitals,1,1,1,0,60,False
+2016,T0007,Punjab Kings,0,2,2,1,60,False
+2016,T0008,Sunrisers Hyderabad,0,0,0,1,90,False
+2016,T0012,Gujarat Lions,0,2,2,1,60,False
+2016,T0015,Rising Pune Supergiant,0,3,1,0,65,False
+2017,T0002,Mumbai Indians,0,0,0,2,80,False
+2017,T0003,Kolkata Knight Riders,2,1,2,0,30,False
+2017,T0004,Royal Challengers Bengaluru,2,1,2,0,30,False
+2017,T0006,Delhi Capitals,1,0,1,0,70,False
+2017,T0007,Punjab Kings,1,1,1,0,60,False
+2017,T0008,Sunrisers Hyderabad,1,0,3,1,50,False
+2018,T0001,Chennai Super Kings,0,0,0,1,90,False
+2018,T0002,Mumbai Indians,1,3,1,0,40,False
+2018,T0003,Kolkata Knight Riders,2,1,0,0,40,False
+2018,T0004,Royal Challengers Bengaluru,1,2,1,1,40,False
+2018,T0005,Rajasthan Royals,1,2,2,0,45,False
+2018,T0006,Delhi Capitals,1,4,2,0,25,False
+2018,T0007,Punjab Kings,1,4,0,0,35,False
+2018,T0008,Sunrisers Hyderabad,1,3,3,0,30,False
+2019,T0001,Chennai Super Kings,2,0,3,0,35,False
+2019,T0002,Mumbai Indians,0,0,0,2,80,False
+2019,T0003,Kolkata Knight Riders,0,1,2,1,70,False
+2019,T0004,Royal Challengers Bengaluru,0,2,1,2,55,False
+2019,T0005,Rajasthan Royals,2,0,2,0,40,False
+2019,T0006,Delhi Capitals,1,1,1,1,50,False
+2019,T0007,Punjab Kings,0,0,1,2,75,False
+2019,T0008,Sunrisers Hyderabad,1,1,3,1,40,False
+2020,T0001,Chennai Super Kings,0,3,2,1,50,False
+2020,T0002,Mumbai Indians,0,0,0,2,80,False
+2020,T0003,Kolkata Knight Riders,1,0,1,1,60,False
+2020,T0004,Royal Challengers Bengaluru,1,3,0,1,35,False
+2020,T0005,Rajasthan Royals,1,2,0,1,45,False
+2020,T0006,Delhi Capitals,1,1,3,1,40,False
+2020,T0007,Punjab Kings,1,1,3,0,50,False
+2020,T0008,Sunrisers Hyderabad,0,0,3,1,75,False
+2021,T0001,Chennai Super Kings,0,0,0,2,80,False
+2021,T0002,Mumbai Indians,0,1,1,1,75,False
+2021,T0003,Kolkata Knight Riders,1,0,2,2,45,False
+2021,T0004,Royal Challengers Bengaluru,0,1,1,2,65,False
+2021,T0005,Rajasthan Royals,1,1,0,1,55,False
+2021,T0006,Delhi Capitals,1,2,2,0,45,False
+2021,T0007,Punjab Kings,2,0,1,0,45,False
+2021,T0008,Sunrisers Hyderabad,1,0,3,1,50,False
+2022,T0001,Chennai Super Kings,0,1,0,3,60,False
+2022,T0002,Mumbai Indians,3,1,0,0,15,False
+2022,T0003,Kolkata Knight Riders,3,2,1,0,0,False
+2022,T0004,Royal Challengers Bengaluru,3,0,2,0,15,False
+2022,T0005,Rajasthan Royals,2,1,1,1,25,False
+2022,T0006,Delhi Capitals,2,2,2,1,10,False
+2022,T0007,Punjab Kings,2,2,1,1,15,False
+2022,T0008,Sunrisers Hyderabad,1,2,1,2,30,False
+2022,T0009,Gujarat Titans,0,0,0,3,70,False
+2022,T0010,Lucknow Super Giants,3,1,3,0,0,False
+2023,T0001,Chennai Super Kings,0,2,1,2,55,False
+2023,T0002,Mumbai Indians,2,1,2,0,30,False
+2023,T0003,Kolkata Knight Riders,1,1,1,1,50,False
+2023,T0004,Royal Challengers Bengaluru,1,0,2,1,55,False
+2023,T0005,Rajasthan Royals,1,2,1,1,40,False
+2023,T0006,Delhi Capitals,2,0,2,1,30,False
+2023,T0007,Punjab Kings,2,0,3,0,35,False
+2023,T0008,Sunrisers Hyderabad,0,0,2,1,80,False
+2023,T0009,Gujarat Titans,0,0,0,2,80,False
+2023,T0010,Lucknow Super Giants,1,1,3,1,40,False
+2024,T0001,Chennai Super Kings,1,2,1,2,30,False
+2024,T0002,Mumbai Indians,2,2,1,1,15,False
+2024,T0003,Kolkata Knight Riders,0,0,0,3,70,False
+2024,T0004,Royal Challengers Bengaluru,3,1,1,1,0,False
+2024,T0005,Rajasthan Royals,1,2,1,2,30,False
+2024,T0006,Delhi Capitals,3,2,1,0,0,False
+2024,T0007,Punjab Kings,3,2,0,0,5,False
+2024,T0008,Sunrisers Hyderabad,3,2,2,0,0,False
+2024,T0009,Gujarat Titans,2,2,1,1,15,False
+2024,T0010,Lucknow Super Giants,2,1,1,2,15,False

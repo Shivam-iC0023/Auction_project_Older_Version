@@ -1,0 +1,12 @@
+Category,Code,Name,Condition
+Batting,BAT_PP,Powerplay Aggressor,≥40% balls faced in overs 1–6.
+Batting,BAT_AN,Top-order Anchor,Batting pos 1–3.
+Batting,BAT_MO,Middle-order Stabilizer,Batting pos 3–5 in over 7-15.
+Batting,BAT_FN,Finisher,≥50% balls faced after over 14.
+Batting,BAT_TL,Tail-end Contributor,Batting pos ≥8.
+Batting,BOWL_PP,Powerplay Specialist,≥40% overs bowled in overs 1–6.
+Batting,BOWL_MO,Middle Overs Controller,≥40% overs bowled in overs 7–15.
+Batting,BOWL_DTH,Death Overs Specialist,≥30% overs bowled after over 16.
+Hybrid,AR_G,Genuine All-Rounder,≥2 overs + ≥15 balls batted per match.
+Hybrid,AR_B,Bowling All-Rounder,Bowling-dominant contribution (match as bowler > match as batter).
+Hybrid,AR_BT,Batting All-Rounder,Batting-dominant contribution (match as batter > match as bowler).

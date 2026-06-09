@@ -1,0 +1,15 @@
+role,issue_type,description
+AR_B,small_sample,Low sample size (5 observations). Results may not be robust.
+BOWL_MO,small_sample,Low sample size (15 observations). Results may not be robust.
+AR_BT,small_sample,Low sample size (7 observations). Results may not be robust.
+BAT_FN,distortion,"Extreme values detected in 9 records: 2014, 2015, 2016, 2018, 2024, 2025. Types: "
+BAT_MO,distortion,Extreme values detected in 1 records: 2016. Types: 
+BAT_PP,distortion,"Extreme values detected in 3 records: 2017, 2024, 2025. Types: "
+BOWL_PP,distortion,Extreme values detected in 1 records: 2024. Types: 
+BOWL_MO,high_volatility,Volatility (std=94.70) exceeds median IPC (58.82). Pricing is erratic.
+BOWL_PP,high_volatility,Volatility (std=81.70) exceeds median IPC (35.00). Pricing is erratic.
+BAT_PP,high_volatility,Volatility (std=97.93) exceeds median IPC (18.90). Pricing is erratic.
+BAT_FN,high_volatility,Volatility (std=115.97) exceeds median IPC (17.88). Pricing is erratic.
+BAT_MO,high_volatility,Volatility (std=79.79) exceeds median IPC (15.07). Pricing is erratic.
+BAT_AN,high_volatility,Volatility (std=65.29) exceeds median IPC (13.18). Pricing is erratic.
+AR_BT,high_volatility,Volatility (std=75.93) exceeds median IPC (12.31). Pricing is erratic.

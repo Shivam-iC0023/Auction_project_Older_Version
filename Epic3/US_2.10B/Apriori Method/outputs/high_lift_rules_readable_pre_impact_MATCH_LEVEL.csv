@@ -1,0 +1,21 @@
+﻿Rule_Description,Support_%,Confidence_%,Lift_Score,Interpretation
+4+ Finishers AND 1+ Powerplay Batsman → 5+ Finishers,62.8%,71.1%,1.13,Weak positive signal
+1+ Middle Order Batsman AND 4+ Finishers → 5+ Finishers,62.4%,70.9%,1.13,Weak positive signal
+1+ Powerplay Bowler → 1+ Anchor Batsman,23.7%,93.9%,1.11,Weak positive signal
+1+ Powerplay Bowler AND 1+ Powerplay Batsman → 2+ Middle Order Batsmans,21.7%,86.4%,1.06,Weak positive signal
+1+ Powerplay Bowler → 2+ Middle Order Batsmans,21.7%,85.7%,1.05,Weak positive signal
+3+ Finishers AND 1+ Powerplay Batsman → 4+ Finishers,88.3%,90.9%,1.03,Weak positive signal
+1+ Finisher AND 3+ Finishers → 1+ Middle Order Batsman AND 4+ Finishers,88.0%,90.3%,1.03,Weak positive signal
+2+ Finishers AND 3+ Finishers → 1+ Middle Order Batsman AND 4+ Finishers,88.0%,90.3%,1.03,Weak positive signal
+1+ Middle Order Batsman AND 3+ Finishers → 4+ Finishers,88.0%,90.8%,1.03,Weak positive signal
+1+ Anchor Batsman AND 3+ Finishers → 4+ Finishers,73.6%,89.9%,1.02,Weak positive signal
+1+ Middle Order Batsman AND 1+ Powerplay Batsman → 2+ Middle Order Batsmans,81.5%,82.1%,1.01,Weak positive signal
+3+ Finishers AND 2+ Middle Order Batsmans → 4+ Finishers,70.4%,89.1%,1.01,Weak positive signal
+1+ Middle Order Batsman AND 3+ Finishers AND 1+ Powerplay Batsman → 2+ Powerplay Batsmans,81.8%,84.7%,1.01,Weak positive signal
+2+ Finishers AND 1+ Powerplay Bowler AND 1+ Powerplay Batsman → 2+ Powerplay Batsmans,21.1%,84.6%,1.01,Weak positive signal
+3+ Finishers AND 1+ Powerplay Batsman → 2+ Powerplay Batsmans,82.2%,84.6%,1.01,Weak positive signal
+1+ Anchor Batsman AND 2+ Middle Order Batsmans → 1+ Middle Order Batsman,68.6%,100.0%,1.01,Weak positive signal
+2+ Finishers AND 2+ Middle Order Batsmans AND 1+ Powerplay Batsman → 1+ Middle Order Batsman,81.1%,100.0%,1.01,Weak positive signal
+2+ Powerplay Batsmans AND 2+ Middle Order Batsmans → 1+ Middle Order Batsman,68.5%,100.0%,1.01,Weak positive signal
+1+ Powerplay Bowler → 1+ Middle Order Batsman,25.3%,100.0%,1.01,Weak positive signal
+5+ Finishers AND 2+ Middle Order Batsmans → 1+ Middle Order Batsman,45.9%,100.0%,1.01,Weak positive signal

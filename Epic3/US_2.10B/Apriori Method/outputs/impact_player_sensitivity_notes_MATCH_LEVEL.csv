@@ -1,0 +1,11 @@
+﻿Role,Role_Name,Lift_Pre,Lift_Impact,Lift_Change,Lift_Change_Pct,Avg_Playoff_Teams_Pre,Avg_Playoff_Teams_Impact,Avg_Count_Change,Impact_Category,Strategic_Notes
+AR_BT,All-Rounder (Batting),1.77,2.16,0.3900000000000001,22.03,0.2,0.3,0.09999999999999998,MAJOR BENEFICIARY,Impact Player rule significantly increased value of All-Rounder (Batting)s. Playoff teams averaged 0.3 All-Rounder (Batting)s (vs 0.2 in Pre-Impact era). Consider investing in top talent.
+BOWL_PP,Powerplay Bowler,1.67,1.36,-0.30999999999999983,-18.56,0.3,0.7,0.39999999999999997,MAJOR DECLINE,Powerplay Bowlers became less critical (avg: 0.7 vs 0.3 previously). Teams can rely on tactical substitutions instead of squad depth in this role.
+BOWL_MO,Middle Overs Bowler,1.81,1.69,-0.1200000000000001,-6.63,0.1,0.6,0.5,Decreased Importance,Middle Overs Bowlers show reduced correlation with success. Impact Player substitution reduces need for this specialization.
+AR_G,All-Rounder (Genuine),0.1,0.0,-0.1,-100.0,0.0,0.0,0.0,Negligible (Rare Role),All-Rounder (Genuine)s remain rare across both eras (avg: 0.0). Not a key differentiator for playoff success.
+BAT_AN,Anchor Batsman,1.27,1.19,-0.08000000000000007,-6.3,1.0,0.7,-0.30000000000000004,Stable,Anchor Batsmans remain consistently valuable across both eras (avg: 0.7). Core component of winning squads.
+BAT_PP,Powerplay Batsman,0.9,0.85,-0.050000000000000044,-5.56,2.1,2.2,0.10000000000000009,Stable,"Powerplay Batsmans show stable presence in squads (avg: 2.2), minimal impact on playoff qualification across both eras."
+AR_B,All-Rounder (Bowling),0.05,0.0,-0.05,-100.0,0.0,0.0,0.0,Negligible (Rare Role),All-Rounder (Bowling)s remain rare across both eras (avg: 0.0). Not a key differentiator for playoff success.
+BAT_FN,Finisher,0.98,0.95,-0.030000000000000027,-3.06,4.8,5.1,0.2999999999999998,Stable,"Finishers show stable presence in squads (avg: 5.1), minimal impact on playoff qualification across both eras."
+BAT_MO,Middle Order Batsman,1.0,1.01,0.010000000000000009,1.0,2.2,2.1,-0.10000000000000009,Stable,"Middle Order Batsmans show stable presence in squads (avg: 2.1), minimal impact on playoff qualification across both eras."
+BOWL_DTH,Death Bowler,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Negligible (Rare Role),Death Bowlers remain rare across both eras (avg: 0.0). Not a key differentiator for playoff success.

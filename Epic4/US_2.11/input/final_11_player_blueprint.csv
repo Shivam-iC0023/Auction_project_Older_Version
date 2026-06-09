@@ -1,0 +1,11 @@
+Role,Role_Label,Min_Count,Preferred_Count,Max_Count,Avg_IND,Avg_OVS,Depth_Sensitivity
+BAT_FN,Finisher,0,5,7,3.26,1.58,High
+BAT_PP,Powerplay Batter,0,2,5,1.26,0.82,Medium
+BAT_MO,Middle-Order Batter,0,2,4,1.41,0.73,Medium
+BAT_AN,Anchor Batter,0,1,3,0.74,0.25,Low
+AR_BT,Batting All-Rounder,0,0,1,0.09,0.09,Low
+AR_B,Bowling All-Rounder,0,0,1,0.0,0.0,Low
+AR_G,Generic All-Rounder,0,0,1,0.0,0.0,Low
+BOWL_PP,Powerplay Bowler,0,0,3,0.23,0.12,Low
+BOWL_MO,Middle-Overs Bowler,0,1,2,0.17,0.02,Low
+BOWL_DTH,Death Bowler,0,0,0,0.0,0.0,Low

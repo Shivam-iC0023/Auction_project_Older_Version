@@ -1,0 +1,13 @@
+Model,Evaluation_Type,RMSE_log_PIR,R2,Directional_Accuracy
+SVR,Holdout_2023_2025,1.029,-0.043,0.56
+DecisionTree,Holdout_2023_2025,1.083,-0.156,0.516
+Naive_Mean,Holdout_2023_2025,1.008,-0.001,0.5
+XGBoost,Holdout_2023_2025,1.08,-0.149,0.5
+LightGBM,Holdout_2023_2025,1.045,-0.075,0.484
+KNN,Holdout_2023_2025,1.032,-0.048,0.478
+AdaBoost,Holdout_2023_2025,1.017,-0.018,0.473
+Linear,Holdout_2023_2025,1.036,-0.057,0.473
+Ridge,Holdout_2023_2025,1.037,-0.058,0.473
+Lasso,Holdout_2023_2025,1.035,-0.054,0.467
+ElasticNet,Holdout_2023_2025,1.036,-0.057,0.462
+RandomForest,Holdout_2023_2025,1.032,-0.048,0.451

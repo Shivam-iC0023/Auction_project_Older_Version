@@ -1,0 +1,10 @@
+role,mega_median_ipc,mini_median_ipc,mega_season_count,mini_season_count,mega_ipc_variance,mini_ipc_variance,ipc_diff_pct,auction_sensitivity,sensitivity_reasoning
+AR_B,212.5,66.70454545454545,1,4,,3369.5348943985314,218.56899488926751,Mega-Sensitive,"Mega: 212.50 vs Mini: 66.70; 1 mega seasons, 4 mini seasons"
+AR_BT,16.848090124977997,13.28,2,3,60.948107101617296,13645.246666886163,26.86814853146083,Stable,"Mega: 16.85 vs Mini: 13.28; 2 mega seasons, 3 mini seasons"
+BAT_AN,16.47,52.48863636363637,4,3,638.5206183862651,1064.493776839476,-68.62177960597532,Mini-Sensitive,"Mega: 16.47 vs Mini: 52.49; 4 mega seasons, 3 mini seasons"
+BAT_FN,13.326793981481481,24.655625,4,8,41.64793091594639,588.3829572151661,-45.94826137450792,Mini-Sensitive,"Mega: 13.33 vs Mini: 24.66; 4 mega seasons, 8 mini seasons"
+BAT_MO,16.37886877828054,14.592559523809523,4,8,2.023203682113949,103.69502397636208,12.241233291229262,Stable,"Mega: 16.38 vs Mini: 14.59; 4 mega seasons, 8 mini seasons"
+BAT_PP,16.72142857142857,45.35144927536233,4,7,12.804689770289615,1256.1181349722067,-63.12922996153802,Mini-Sensitive,"Mega: 16.72 vs Mini: 45.35; 4 mega seasons, 7 mini seasons"
+BOWL_MO,40.72755417956657,147.67777777777778,3,3,543.7129351094809,10693.890164609053,-72.4213386790987,Mini-Sensitive,"Mega: 40.73 vs Mini: 147.68; 3 mega seasons, 3 mini seasons"
+BOWL_PP,63.598333333333336,23.06596153846154,4,8,5123.1738118055555,986.3374854239302,175.7237465573925,Mega-Sensitive,"Mega: 63.60 vs Mini: 23.07; 4 mega seasons, 8 mini seasons"
+Low Sample,,,0,0,,,,Context-Dependent,"Mega: nan vs Mini: nan; 0 mega seasons, 0 mini seasons"

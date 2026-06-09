@@ -1,0 +1,15 @@
+player_id,player_name,season,primary_role,final_price_cr,role_impact_score,IPC
+P0698,Shivam Sharma,2014,BAT_FN,0.1,76.71,767.1
+P0495,Hardik Pandya,2015,BAT_FN,0.1,73.47,734.7
+P0713,Jagadeesha Suchith,2015,BAT_FN,0.1,60.65,606.5
+P0722,Pardeep Sahu,2016,BAT_FN,0.1,60.27,602.7
+P0451,Sachin Baby,2016,BAT_MO,0.1,57.02,570.2
+P0123,Iqbal Abdulla,2016,BAT_FN,0.1,64.17,641.7
+P0596,Rahul Tripathi,2017,BAT_PP,0.1,76.3,763.0
+P0295,Yuzvendra Chahal,2018,BAT_FN,6.0,6.38,1.06
+P0573,Kumar Kushagra,2024,BAT_PP,7.2,2.5,0.35
+P0507,Mitchell Starc,2024,BAT_FN,24.75,25.38,1.03
+P0831,Alzarri Joseph,2024,BOWL_PP,11.5,9.67,0.84
+P0213,Ravichandran Ashwin,2025,BAT_PP,9.75,9.5,0.97
+P0558,Arshdeep Singh ,2025,BAT_FN,18.0,12.92,0.72
+P0618,Josh Hazlewood,2025,BAT_FN,12.5,8.95,0.72

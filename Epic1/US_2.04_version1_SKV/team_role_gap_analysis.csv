@@ -1,0 +1,1530 @@
+season,team_id,team_name,role,ideal_count,actual_count,coverage_status,spof_flag,indian_count,overseas_count,overseas_only_flag,overseas_heavy_flag,indian_risk_flag
+2008,T0001,Chennai Super Kings,BAT_FN,6,5,Thin,False,3,2,False,False,False
+2008,T0001,Chennai Super Kings,AR_BT,0,1,Overloaded,False,1,0,False,False,False
+2008,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2008,T0001,Chennai Super Kings,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2008,T0001,Chennai Super Kings,BAT_MO,1,3,Overloaded,False,2,1,False,False,False
+2008,T0001,Chennai Super Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2008,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2008,T0001,Chennai Super Kings,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2008,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2008,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2008,T0001,Chennai Super Kings,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2008,T0002,Mumbai Indians,BAT_FN,6,4,Thin,False,4,0,False,False,False
+2008,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2008,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2008,T0002,Mumbai Indians,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2008,T0002,Mumbai Indians,BAT_MO,1,3,Overloaded,False,2,1,False,False,False
+2008,T0002,Mumbai Indians,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2008,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2008,T0002,Mumbai Indians,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2008,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2008,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2008,T0002,Mumbai Indians,BAT_PP,3,5,Overloaded,False,3,2,False,False,False
+2008,T0003,Kolkata Knight Riders,BAT_FN,6,6,Covered,False,6,0,False,False,False
+2008,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2008,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2008,T0003,Kolkata Knight Riders,BAT_AN,0,1,Overloaded,False,1,0,False,False,False
+2008,T0003,Kolkata Knight Riders,BAT_MO,1,1,Covered,True,0,1,True,True,False
+2008,T0003,Kolkata Knight Riders,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2008,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2008,T0003,Kolkata Knight Riders,BOWL_PP,0,1,Overloaded,False,0,1,True,True,False
+2008,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2008,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2008,T0003,Kolkata Knight Riders,BAT_PP,3,3,Covered,False,1,2,False,True,False
+2008,T0004,Royal Challengers Bengaluru,BAT_FN,6,6,Covered,False,4,2,False,False,False
+2008,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2008,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2008,T0004,Royal Challengers Bengaluru,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2008,T0004,Royal Challengers Bengaluru,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2008,T0004,Royal Challengers Bengaluru,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2008,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2008,T0004,Royal Challengers Bengaluru,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2008,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2008,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2008,T0004,Royal Challengers Bengaluru,BAT_PP,3,5,Overloaded,False,3,2,False,False,False
+2008,T0005,Rajasthan Royals,BAT_FN,6,6,Covered,False,4,2,False,False,False
+2008,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2008,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2008,T0005,Rajasthan Royals,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2008,T0005,Rajasthan Royals,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2008,T0005,Rajasthan Royals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2008,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2008,T0005,Rajasthan Royals,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2008,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2008,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2008,T0005,Rajasthan Royals,BAT_PP,3,3,Covered,False,2,1,False,False,False
+2008,T0006,Delhi Capitals,BAT_FN,6,6,Covered,False,5,1,False,False,False
+2008,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2008,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2008,T0006,Delhi Capitals,BAT_AN,0,1,Overloaded,False,0,1,True,True,False
+2008,T0006,Delhi Capitals,BAT_MO,1,2,Overloaded,False,1,1,False,False,False
+2008,T0006,Delhi Capitals,BOWL_MO,0,1,Overloaded,False,0,1,True,True,False
+2008,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2008,T0006,Delhi Capitals,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2008,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2008,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2008,T0006,Delhi Capitals,BAT_PP,3,2,Thin,False,2,0,False,False,False
+2008,T0007,Punjab Kings,BAT_FN,6,9,Overloaded,False,8,1,False,False,False
+2008,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2008,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2008,T0007,Punjab Kings,BAT_AN,0,3,Overloaded,False,0,3,True,True,False
+2008,T0007,Punjab Kings,BAT_MO,1,2,Overloaded,False,1,1,False,False,False
+2008,T0007,Punjab Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2008,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2008,T0007,Punjab Kings,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2008,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2008,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2008,T0007,Punjab Kings,BAT_PP,3,1,Thin,False,1,0,False,False,False
+2008,T0011,Deccan Chargers,BAT_FN,6,4,Thin,False,3,1,False,False,False
+2008,T0011,Deccan Chargers,AR_BT,0,1,Overloaded,False,1,0,False,False,False
+2008,T0011,Deccan Chargers,AR_G,0,1,Overloaded,False,0,1,True,True,False
+2008,T0011,Deccan Chargers,BAT_AN,0,1,Overloaded,False,0,1,True,True,False
+2008,T0011,Deccan Chargers,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2008,T0011,Deccan Chargers,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2008,T0011,Deccan Chargers,Other,0,0,Covered,False,0,0,False,False,False
+2008,T0011,Deccan Chargers,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2008,T0011,Deccan Chargers,AR_B,0,0,Covered,False,0,0,False,False,False
+2008,T0011,Deccan Chargers,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2008,T0011,Deccan Chargers,BAT_PP,3,3,Covered,False,1,2,False,True,False
+2009,T0001,Chennai Super Kings,BAT_FN,8,6,Thin,False,4,2,False,False,False
+2009,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2009,T0001,Chennai Super Kings,AR_G,1,1,Covered,True,1,0,False,False,False
+2009,T0001,Chennai Super Kings,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2009,T0001,Chennai Super Kings,BAT_MO,2,3,Overloaded,False,2,1,False,False,False
+2009,T0001,Chennai Super Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2009,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2009,T0001,Chennai Super Kings,BOWL_PP,2,1,Thin,False,1,0,False,False,False
+2009,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2009,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2009,T0001,Chennai Super Kings,BAT_PP,3,4,Overloaded,False,2,2,False,False,False
+2009,T0002,Mumbai Indians,BAT_FN,8,6,Thin,False,4,2,False,False,False
+2009,T0002,Mumbai Indians,AR_BT,0,1,Overloaded,False,0,1,True,True,False
+2009,T0002,Mumbai Indians,AR_G,1,0,Missing,False,0,0,False,False,True
+2009,T0002,Mumbai Indians,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2009,T0002,Mumbai Indians,BAT_MO,2,1,Thin,False,0,1,True,True,True
+2009,T0002,Mumbai Indians,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2009,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2009,T0002,Mumbai Indians,BOWL_PP,2,0,Missing,False,0,0,False,False,True
+2009,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2009,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2009,T0002,Mumbai Indians,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2009,T0003,Kolkata Knight Riders,BAT_FN,8,7,Thin,False,6,1,False,False,False
+2009,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2009,T0003,Kolkata Knight Riders,AR_G,1,0,Missing,False,0,0,False,False,True
+2009,T0003,Kolkata Knight Riders,BAT_AN,1,2,Overloaded,False,1,1,False,False,False
+2009,T0003,Kolkata Knight Riders,BAT_MO,2,2,Covered,False,0,2,True,True,False
+2009,T0003,Kolkata Knight Riders,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2009,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2009,T0003,Kolkata Knight Riders,BOWL_PP,2,1,Thin,False,0,1,True,True,True
+2009,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2009,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2009,T0003,Kolkata Knight Riders,BAT_PP,3,2,Thin,False,0,2,True,True,True
+2009,T0004,Royal Challengers Bengaluru,BAT_FN,8,9,Overloaded,False,6,3,False,False,False
+2009,T0004,Royal Challengers Bengaluru,AR_BT,0,1,Overloaded,False,1,0,False,False,False
+2009,T0004,Royal Challengers Bengaluru,AR_G,1,0,Missing,False,0,0,False,False,True
+2009,T0004,Royal Challengers Bengaluru,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2009,T0004,Royal Challengers Bengaluru,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2009,T0004,Royal Challengers Bengaluru,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2009,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2009,T0004,Royal Challengers Bengaluru,BOWL_PP,2,0,Missing,False,0,0,False,False,True
+2009,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2009,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2009,T0004,Royal Challengers Bengaluru,BAT_PP,3,4,Overloaded,False,2,2,False,False,False
+2009,T0005,Rajasthan Royals,BAT_FN,8,7,Thin,False,4,3,False,False,False
+2009,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2009,T0005,Rajasthan Royals,AR_G,1,0,Missing,False,0,0,False,False,True
+2009,T0005,Rajasthan Royals,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2009,T0005,Rajasthan Royals,BAT_MO,2,1,Thin,False,1,0,False,False,False
+2009,T0005,Rajasthan Royals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2009,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2009,T0005,Rajasthan Royals,BOWL_PP,2,0,Missing,False,0,0,False,False,True
+2009,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2009,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2009,T0005,Rajasthan Royals,BAT_PP,3,3,Covered,False,2,1,False,False,False
+2009,T0006,Delhi Capitals,BAT_FN,8,8,Covered,False,5,3,False,False,False
+2009,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2009,T0006,Delhi Capitals,AR_G,1,1,Covered,True,1,0,False,False,False
+2009,T0006,Delhi Capitals,BAT_AN,1,1,Covered,True,0,1,True,True,False
+2009,T0006,Delhi Capitals,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2009,T0006,Delhi Capitals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2009,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2009,T0006,Delhi Capitals,BOWL_PP,2,2,Covered,False,1,1,False,False,False
+2009,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2009,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2009,T0006,Delhi Capitals,BAT_PP,3,3,Covered,False,2,1,False,False,False
+2009,T0007,Punjab Kings,BAT_FN,8,5,Thin,False,4,1,False,False,False
+2009,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2009,T0007,Punjab Kings,AR_G,1,0,Missing,False,0,0,False,False,True
+2009,T0007,Punjab Kings,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2009,T0007,Punjab Kings,BAT_MO,2,3,Overloaded,False,1,2,False,True,False
+2009,T0007,Punjab Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2009,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2009,T0007,Punjab Kings,BOWL_PP,2,3,Overloaded,False,2,1,False,False,False
+2009,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2009,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2009,T0007,Punjab Kings,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2009,T0011,Deccan Chargers,BAT_FN,8,5,Thin,False,3,2,False,False,False
+2009,T0011,Deccan Chargers,AR_BT,0,0,Covered,False,0,0,False,False,False
+2009,T0011,Deccan Chargers,AR_G,1,0,Missing,False,0,0,False,False,True
+2009,T0011,Deccan Chargers,BAT_AN,1,2,Overloaded,False,2,0,False,False,False
+2009,T0011,Deccan Chargers,BAT_MO,2,3,Overloaded,False,1,2,False,True,False
+2009,T0011,Deccan Chargers,BOWL_MO,0,2,Overloaded,False,2,0,False,False,False
+2009,T0011,Deccan Chargers,Other,0,0,Covered,False,0,0,False,False,False
+2009,T0011,Deccan Chargers,BOWL_PP,2,0,Missing,False,0,0,False,False,True
+2009,T0011,Deccan Chargers,AR_B,0,0,Covered,False,0,0,False,False,False
+2009,T0011,Deccan Chargers,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2009,T0011,Deccan Chargers,BAT_PP,3,3,Covered,False,1,2,False,True,False
+2010,T0001,Chennai Super Kings,BAT_FN,5,4,Thin,False,2,2,False,False,False
+2010,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2010,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2010,T0001,Chennai Super Kings,BAT_AN,0,1,Overloaded,False,1,0,False,False,False
+2010,T0001,Chennai Super Kings,BAT_MO,1,3,Overloaded,False,2,1,False,False,False
+2010,T0001,Chennai Super Kings,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2010,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2010,T0001,Chennai Super Kings,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2010,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2010,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2010,T0001,Chennai Super Kings,BAT_PP,1,1,Covered,True,1,0,False,False,False
+2010,T0002,Mumbai Indians,BAT_FN,5,5,Covered,False,3,2,False,False,False
+2010,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2010,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2010,T0002,Mumbai Indians,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2010,T0002,Mumbai Indians,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2010,T0002,Mumbai Indians,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2010,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2010,T0002,Mumbai Indians,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2010,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2010,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2010,T0002,Mumbai Indians,BAT_PP,1,1,Covered,True,1,0,False,False,False
+2010,T0003,Kolkata Knight Riders,BAT_FN,5,2,Thin,False,2,0,False,False,False
+2010,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2010,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2010,T0003,Kolkata Knight Riders,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2010,T0003,Kolkata Knight Riders,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2010,T0003,Kolkata Knight Riders,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0003,Kolkata Knight Riders,Other,0,1,Overloaded,False,1,0,False,False,False
+2010,T0003,Kolkata Knight Riders,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2010,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2010,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2010,T0003,Kolkata Knight Riders,BAT_PP,1,0,Missing,False,0,0,False,False,True
+2010,T0004,Royal Challengers Bengaluru,BAT_FN,5,1,Thin,False,1,0,False,False,False
+2010,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2010,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2010,T0004,Royal Challengers Bengaluru,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2010,T0004,Royal Challengers Bengaluru,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2010,T0004,Royal Challengers Bengaluru,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2010,T0004,Royal Challengers Bengaluru,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2010,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2010,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2010,T0004,Royal Challengers Bengaluru,BAT_PP,1,0,Missing,False,0,0,False,False,True
+2010,T0005,Rajasthan Royals,BAT_FN,5,4,Thin,False,2,2,False,False,False
+2010,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2010,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2010,T0005,Rajasthan Royals,BAT_AN,0,1,Overloaded,False,1,0,False,False,False
+2010,T0005,Rajasthan Royals,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0005,Rajasthan Royals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2010,T0005,Rajasthan Royals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2010,T0005,Rajasthan Royals,AR_B,0,1,Overloaded,False,0,1,True,True,False
+2010,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2010,T0005,Rajasthan Royals,BAT_PP,1,2,Overloaded,False,2,0,False,False,False
+2010,T0006,Delhi Capitals,BAT_FN,5,2,Thin,False,2,0,False,False,False
+2010,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2010,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2010,T0006,Delhi Capitals,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2010,T0006,Delhi Capitals,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0006,Delhi Capitals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2010,T0006,Delhi Capitals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2010,T0006,Delhi Capitals,AR_B,0,1,Overloaded,False,0,1,True,True,False
+2010,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2010,T0006,Delhi Capitals,BAT_PP,1,2,Overloaded,False,1,1,False,False,False
+2010,T0007,Punjab Kings,BAT_FN,5,4,Thin,False,4,0,False,False,False
+2010,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2010,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2010,T0007,Punjab Kings,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2010,T0007,Punjab Kings,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0007,Punjab Kings,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2010,T0007,Punjab Kings,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2010,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2010,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2010,T0007,Punjab Kings,BAT_PP,1,1,Covered,True,0,1,True,True,False
+2010,T0011,Deccan Chargers,BAT_FN,5,2,Thin,False,2,0,False,False,False
+2010,T0011,Deccan Chargers,AR_BT,0,0,Covered,False,0,0,False,False,False
+2010,T0011,Deccan Chargers,AR_G,0,0,Covered,False,0,0,False,False,False
+2010,T0011,Deccan Chargers,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2010,T0011,Deccan Chargers,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0011,Deccan Chargers,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2010,T0011,Deccan Chargers,Other,0,0,Covered,False,0,0,False,False,False
+2010,T0011,Deccan Chargers,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2010,T0011,Deccan Chargers,AR_B,0,0,Covered,False,0,0,False,False,False
+2010,T0011,Deccan Chargers,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2010,T0011,Deccan Chargers,BAT_PP,1,0,Missing,False,0,0,False,False,True
+2011,T0001,Chennai Super Kings,BAT_FN,3,3,Covered,False,1,2,False,True,False
+2011,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2011,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2011,T0001,Chennai Super Kings,BAT_AN,2,2,Covered,False,2,0,False,False,False
+2011,T0001,Chennai Super Kings,BAT_MO,4,4,Covered,False,3,1,False,False,False
+2011,T0001,Chennai Super Kings,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2011,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2011,T0001,Chennai Super Kings,BOWL_PP,1,1,Covered,True,0,1,True,True,False
+2011,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2011,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2011,T0001,Chennai Super Kings,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2011,T0002,Mumbai Indians,BAT_FN,3,5,Overloaded,False,3,2,False,False,False
+2011,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2011,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2011,T0002,Mumbai Indians,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2011,T0002,Mumbai Indians,BAT_MO,4,3,Thin,False,2,1,False,False,False
+2011,T0002,Mumbai Indians,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2011,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2011,T0002,Mumbai Indians,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2011,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2011,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2011,T0002,Mumbai Indians,BAT_PP,2,4,Overloaded,False,2,2,False,False,False
+2011,T0003,Kolkata Knight Riders,BAT_FN,3,7,Overloaded,False,4,3,False,False,False
+2011,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2011,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2011,T0003,Kolkata Knight Riders,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2011,T0003,Kolkata Knight Riders,BAT_MO,4,2,Thin,False,2,0,False,False,False
+2011,T0003,Kolkata Knight Riders,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2011,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2011,T0003,Kolkata Knight Riders,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2011,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2011,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2011,T0003,Kolkata Knight Riders,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2011,T0004,Royal Challengers Bengaluru,BAT_FN,3,7,Overloaded,False,5,2,False,False,False
+2011,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2011,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2011,T0004,Royal Challengers Bengaluru,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2011,T0004,Royal Challengers Bengaluru,BAT_MO,4,3,Thin,False,2,1,False,False,False
+2011,T0004,Royal Challengers Bengaluru,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2011,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2011,T0004,Royal Challengers Bengaluru,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2011,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2011,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2011,T0004,Royal Challengers Bengaluru,BAT_PP,2,3,Overloaded,False,1,2,False,True,False
+2011,T0005,Rajasthan Royals,BAT_FN,3,5,Overloaded,False,4,1,False,False,False
+2011,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2011,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2011,T0005,Rajasthan Royals,BAT_AN,2,1,Thin,False,0,1,True,True,True
+2011,T0005,Rajasthan Royals,BAT_MO,4,3,Thin,False,3,0,False,False,False
+2011,T0005,Rajasthan Royals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2011,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2011,T0005,Rajasthan Royals,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2011,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2011,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2011,T0005,Rajasthan Royals,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2011,T0006,Delhi Capitals,BAT_FN,3,6,Overloaded,False,4,2,False,False,False
+2011,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2011,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2011,T0006,Delhi Capitals,BAT_AN,2,0,Missing,False,0,0,False,False,True
+2011,T0006,Delhi Capitals,BAT_MO,4,3,Thin,False,3,0,False,False,False
+2011,T0006,Delhi Capitals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2011,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2011,T0006,Delhi Capitals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2011,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2011,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2011,T0006,Delhi Capitals,BAT_PP,2,5,Overloaded,False,3,2,False,False,False
+2011,T0007,Punjab Kings,BAT_FN,3,7,Overloaded,False,6,1,False,False,False
+2011,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2011,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2011,T0007,Punjab Kings,BAT_AN,2,1,Thin,False,0,1,True,True,True
+2011,T0007,Punjab Kings,BAT_MO,4,2,Thin,False,1,1,False,False,False
+2011,T0007,Punjab Kings,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2011,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2011,T0007,Punjab Kings,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2011,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2011,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2011,T0007,Punjab Kings,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2011,T0011,Deccan Chargers,BAT_FN,3,4,Overloaded,False,2,2,False,False,False
+2011,T0011,Deccan Chargers,AR_BT,0,0,Covered,False,0,0,False,False,False
+2011,T0011,Deccan Chargers,AR_G,0,0,Covered,False,0,0,False,False,False
+2011,T0011,Deccan Chargers,BAT_AN,2,2,Covered,False,1,1,False,False,False
+2011,T0011,Deccan Chargers,BAT_MO,4,3,Thin,False,1,2,False,True,False
+2011,T0011,Deccan Chargers,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2011,T0011,Deccan Chargers,Other,0,0,Covered,False,0,0,False,False,False
+2011,T0011,Deccan Chargers,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2011,T0011,Deccan Chargers,AR_B,0,0,Covered,False,0,0,False,False,False
+2011,T0011,Deccan Chargers,BOWL_DTH,0,1,Overloaded,False,1,0,False,False,False
+2011,T0011,Deccan Chargers,BAT_PP,2,2,Covered,False,2,0,False,False,False
+2011,T0014,Pune Warriors India,BAT_FN,3,6,Overloaded,False,4,2,False,False,False
+2011,T0014,Pune Warriors India,AR_BT,0,0,Covered,False,0,0,False,False,False
+2011,T0014,Pune Warriors India,AR_G,0,0,Covered,False,0,0,False,False,False
+2011,T0014,Pune Warriors India,BAT_AN,2,2,Covered,False,2,0,False,False,False
+2011,T0014,Pune Warriors India,BAT_MO,4,3,Thin,False,2,1,False,False,False
+2011,T0014,Pune Warriors India,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2011,T0014,Pune Warriors India,Other,0,0,Covered,False,0,0,False,False,False
+2011,T0014,Pune Warriors India,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2011,T0014,Pune Warriors India,AR_B,0,0,Covered,False,0,0,False,False,False
+2011,T0014,Pune Warriors India,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2011,T0014,Pune Warriors India,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2012,T0001,Chennai Super Kings,BAT_FN,7,3,Thin,False,2,1,False,False,False
+2012,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2012,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2012,T0001,Chennai Super Kings,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2012,T0001,Chennai Super Kings,BAT_MO,2,4,Overloaded,False,3,1,False,False,False
+2012,T0001,Chennai Super Kings,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2012,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2012,T0001,Chennai Super Kings,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2012,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2012,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2012,T0001,Chennai Super Kings,BAT_PP,2,3,Overloaded,False,2,1,False,False,False
+2012,T0002,Mumbai Indians,BAT_FN,7,6,Thin,False,4,2,False,False,False
+2012,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2012,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2012,T0002,Mumbai Indians,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2012,T0002,Mumbai Indians,BAT_MO,2,2,Covered,False,2,0,False,False,False
+2012,T0002,Mumbai Indians,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2012,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2012,T0002,Mumbai Indians,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2012,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2012,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2012,T0002,Mumbai Indians,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2012,T0003,Kolkata Knight Riders,BAT_FN,7,7,Covered,False,4,3,False,False,False
+2012,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2012,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2012,T0003,Kolkata Knight Riders,BAT_AN,2,2,Covered,False,1,1,False,False,False
+2012,T0003,Kolkata Knight Riders,BAT_MO,2,2,Covered,False,2,0,False,False,False
+2012,T0003,Kolkata Knight Riders,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2012,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2012,T0003,Kolkata Knight Riders,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2012,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2012,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2012,T0003,Kolkata Knight Riders,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2012,T0004,Royal Challengers Bengaluru,BAT_FN,7,4,Thin,False,2,2,False,False,False
+2012,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2012,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2012,T0004,Royal Challengers Bengaluru,BAT_AN,2,2,Covered,False,1,1,False,False,False
+2012,T0004,Royal Challengers Bengaluru,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2012,T0004,Royal Challengers Bengaluru,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2012,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2012,T0004,Royal Challengers Bengaluru,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2012,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2012,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2012,T0004,Royal Challengers Bengaluru,BAT_PP,2,4,Overloaded,False,2,2,False,False,False
+2012,T0005,Rajasthan Royals,BAT_FN,7,6,Thin,False,4,2,False,False,False
+2012,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2012,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2012,T0005,Rajasthan Royals,BAT_AN,2,0,Missing,False,0,0,False,False,True
+2012,T0005,Rajasthan Royals,BAT_MO,2,4,Overloaded,False,2,2,False,False,False
+2012,T0005,Rajasthan Royals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2012,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2012,T0005,Rajasthan Royals,BOWL_PP,1,1,Covered,True,0,1,True,True,False
+2012,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2012,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2012,T0005,Rajasthan Royals,BAT_PP,2,3,Overloaded,False,2,1,False,False,False
+2012,T0006,Delhi Capitals,BAT_FN,7,6,Thin,False,4,2,False,False,False
+2012,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2012,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2012,T0006,Delhi Capitals,BAT_AN,2,0,Missing,False,0,0,False,False,True
+2012,T0006,Delhi Capitals,BAT_MO,2,1,Thin,False,0,1,True,True,True
+2012,T0006,Delhi Capitals,BOWL_MO,1,2,Overloaded,False,1,1,False,False,False
+2012,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2012,T0006,Delhi Capitals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2012,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2012,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2012,T0006,Delhi Capitals,BAT_PP,2,4,Overloaded,False,3,1,False,False,False
+2012,T0007,Punjab Kings,BAT_FN,7,9,Overloaded,False,7,2,False,False,False
+2012,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2012,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2012,T0007,Punjab Kings,BAT_AN,2,0,Missing,False,0,0,False,False,True
+2012,T0007,Punjab Kings,BAT_MO,2,3,Overloaded,False,0,3,True,True,False
+2012,T0007,Punjab Kings,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2012,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2012,T0007,Punjab Kings,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2012,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2012,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2012,T0007,Punjab Kings,BAT_PP,2,4,Overloaded,False,2,2,False,False,False
+2012,T0014,Pune Warriors India,BAT_FN,7,8,Overloaded,False,6,2,False,False,False
+2012,T0014,Pune Warriors India,AR_BT,0,0,Covered,False,0,0,False,False,False
+2012,T0014,Pune Warriors India,AR_G,0,1,Overloaded,False,0,1,True,True,False
+2012,T0014,Pune Warriors India,BAT_AN,2,0,Missing,False,0,0,False,False,True
+2012,T0014,Pune Warriors India,BAT_MO,2,1,Thin,False,1,0,False,False,False
+2012,T0014,Pune Warriors India,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2012,T0014,Pune Warriors India,Other,0,0,Covered,False,0,0,False,False,False
+2012,T0014,Pune Warriors India,BOWL_PP,1,1,Covered,True,0,1,True,True,False
+2012,T0014,Pune Warriors India,AR_B,0,0,Covered,False,0,0,False,False,False
+2012,T0014,Pune Warriors India,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2012,T0014,Pune Warriors India,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2013,T0001,Chennai Super Kings,BAT_FN,4,3,Thin,False,3,0,False,False,False
+2013,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2013,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2013,T0001,Chennai Super Kings,BAT_AN,0,1,Overloaded,False,1,0,False,False,False
+2013,T0001,Chennai Super Kings,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2013,T0001,Chennai Super Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2013,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2013,T0001,Chennai Super Kings,BOWL_PP,2,0,Missing,False,0,0,False,False,True
+2013,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2013,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2013,T0001,Chennai Super Kings,BAT_PP,1,0,Missing,False,0,0,False,False,True
+2013,T0002,Mumbai Indians,BAT_FN,4,4,Covered,False,3,1,False,False,False
+2013,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2013,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2013,T0002,Mumbai Indians,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2013,T0002,Mumbai Indians,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2013,T0002,Mumbai Indians,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2013,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2013,T0002,Mumbai Indians,BOWL_PP,2,2,Covered,False,2,0,False,False,False
+2013,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2013,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2013,T0002,Mumbai Indians,BAT_PP,1,1,Covered,True,1,0,False,False,False
+2013,T0003,Kolkata Knight Riders,BAT_FN,4,1,Thin,False,0,1,True,True,True
+2013,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2013,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2013,T0003,Kolkata Knight Riders,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2013,T0003,Kolkata Knight Riders,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2013,T0003,Kolkata Knight Riders,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2013,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2013,T0003,Kolkata Knight Riders,BOWL_PP,2,0,Missing,False,0,0,False,False,True
+2013,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2013,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2013,T0003,Kolkata Knight Riders,BAT_PP,1,3,Overloaded,False,2,1,False,False,False
+2013,T0004,Royal Challengers Bengaluru,BAT_FN,4,1,Thin,False,0,1,True,True,True
+2013,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2013,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2013,T0004,Royal Challengers Bengaluru,BAT_AN,0,1,Overloaded,False,1,0,False,False,False
+2013,T0004,Royal Challengers Bengaluru,BAT_MO,2,1,Thin,False,0,1,True,True,True
+2013,T0004,Royal Challengers Bengaluru,BOWL_MO,0,1,Overloaded,False,0,1,True,True,False
+2013,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2013,T0004,Royal Challengers Bengaluru,BOWL_PP,2,0,Missing,False,0,0,False,False,True
+2013,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2013,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2013,T0004,Royal Challengers Bengaluru,BAT_PP,1,1,Covered,True,0,1,True,True,False
+2013,T0005,Rajasthan Royals,BAT_FN,4,4,Covered,False,2,2,False,False,False
+2013,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2013,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2013,T0005,Rajasthan Royals,BAT_AN,0,1,Overloaded,False,0,1,True,True,False
+2013,T0005,Rajasthan Royals,BAT_MO,2,3,Overloaded,False,2,1,False,False,False
+2013,T0005,Rajasthan Royals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2013,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2013,T0005,Rajasthan Royals,BOWL_PP,2,1,Thin,False,1,0,False,False,False
+2013,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2013,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2013,T0005,Rajasthan Royals,BAT_PP,1,1,Covered,True,1,0,False,False,False
+2013,T0006,Delhi Capitals,BAT_FN,4,3,Thin,False,3,0,False,False,False
+2013,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2013,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2013,T0006,Delhi Capitals,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2013,T0006,Delhi Capitals,BAT_MO,2,0,Missing,False,0,0,False,False,True
+2013,T0006,Delhi Capitals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2013,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2013,T0006,Delhi Capitals,BOWL_PP,2,0,Missing,False,0,0,False,False,True
+2013,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2013,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2013,T0006,Delhi Capitals,BAT_PP,1,0,Missing,False,0,0,False,False,True
+2013,T0007,Punjab Kings,BAT_FN,4,2,Thin,False,2,0,False,False,False
+2013,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2013,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2013,T0007,Punjab Kings,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2013,T0007,Punjab Kings,BAT_MO,2,1,Thin,False,0,1,True,True,True
+2013,T0007,Punjab Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2013,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2013,T0007,Punjab Kings,BOWL_PP,2,0,Missing,False,0,0,False,False,True
+2013,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2013,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2013,T0007,Punjab Kings,BAT_PP,1,3,Overloaded,False,2,1,False,False,False
+2013,T0008,Sunrisers Hyderabad,BAT_FN,4,4,Covered,False,2,2,False,False,False
+2013,T0008,Sunrisers Hyderabad,AR_BT,0,0,Covered,False,0,0,False,False,False
+2013,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2013,T0008,Sunrisers Hyderabad,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2013,T0008,Sunrisers Hyderabad,BAT_MO,2,0,Missing,False,0,0,False,False,True
+2013,T0008,Sunrisers Hyderabad,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2013,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2013,T0008,Sunrisers Hyderabad,BOWL_PP,2,1,Thin,False,1,0,False,False,False
+2013,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2013,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2013,T0008,Sunrisers Hyderabad,BAT_PP,1,1,Covered,True,1,0,False,False,False
+2014,T0001,Chennai Super Kings,BAT_FN,8,3,Thin,False,3,0,False,False,False
+2014,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2014,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2014,T0001,Chennai Super Kings,BAT_AN,3,1,Thin,False,1,0,False,False,False
+2014,T0001,Chennai Super Kings,BAT_MO,1,3,Overloaded,False,1,2,False,True,False
+2014,T0001,Chennai Super Kings,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2014,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2014,T0001,Chennai Super Kings,BOWL_PP,0,2,Overloaded,False,2,0,False,False,False
+2014,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2014,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2014,T0001,Chennai Super Kings,BAT_PP,2,2,Covered,False,0,2,True,True,False
+2014,T0002,Mumbai Indians,BAT_FN,8,6,Thin,False,4,2,False,False,False
+2014,T0002,Mumbai Indians,AR_BT,0,1,Overloaded,False,0,1,True,True,False
+2014,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2014,T0002,Mumbai Indians,BAT_AN,3,2,Thin,False,1,1,False,False,False
+2014,T0002,Mumbai Indians,BAT_MO,1,2,Overloaded,False,1,1,False,False,False
+2014,T0002,Mumbai Indians,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2014,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2014,T0002,Mumbai Indians,BOWL_PP,0,1,Overloaded,False,1,0,False,False,False
+2014,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2014,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2014,T0002,Mumbai Indians,BAT_PP,2,1,Thin,False,1,0,False,False,False
+2014,T0003,Kolkata Knight Riders,BAT_FN,8,7,Thin,False,3,4,False,True,False
+2014,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2014,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2014,T0003,Kolkata Knight Riders,BAT_AN,3,1,Thin,False,1,0,False,False,False
+2014,T0003,Kolkata Knight Riders,BAT_MO,1,2,Overloaded,False,1,1,False,False,False
+2014,T0003,Kolkata Knight Riders,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2014,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2014,T0003,Kolkata Knight Riders,BOWL_PP,0,1,Overloaded,False,0,1,True,True,False
+2014,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2014,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2014,T0003,Kolkata Knight Riders,BAT_PP,2,2,Covered,False,2,0,False,False,False
+2014,T0004,Royal Challengers Bengaluru,BAT_FN,8,6,Thin,False,5,1,False,False,False
+2014,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2014,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2014,T0004,Royal Challengers Bengaluru,BAT_AN,3,1,Thin,False,1,0,False,False,False
+2014,T0004,Royal Challengers Bengaluru,BAT_MO,1,2,Overloaded,False,0,2,True,True,False
+2014,T0004,Royal Challengers Bengaluru,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2014,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2014,T0004,Royal Challengers Bengaluru,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2014,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2014,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2014,T0004,Royal Challengers Bengaluru,BAT_PP,2,2,Covered,False,0,2,True,True,False
+2014,T0005,Rajasthan Royals,BAT_FN,8,7,Thin,False,4,3,False,False,False
+2014,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2014,T0005,Rajasthan Royals,AR_G,0,1,Overloaded,False,1,0,False,False,False
+2014,T0005,Rajasthan Royals,BAT_AN,3,0,Missing,False,0,0,False,False,True
+2014,T0005,Rajasthan Royals,BAT_MO,1,2,Overloaded,False,1,1,False,False,False
+2014,T0005,Rajasthan Royals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2014,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2014,T0005,Rajasthan Royals,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2014,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2014,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2014,T0005,Rajasthan Royals,BAT_PP,2,3,Overloaded,False,3,0,False,False,False
+2014,T0006,Delhi Capitals,BAT_FN,8,4,Thin,False,3,1,False,False,False
+2014,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2014,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2014,T0006,Delhi Capitals,BAT_AN,3,0,Missing,False,0,0,False,False,True
+2014,T0006,Delhi Capitals,BAT_MO,1,2,Overloaded,False,1,1,False,False,False
+2014,T0006,Delhi Capitals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2014,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2014,T0006,Delhi Capitals,BOWL_PP,0,1,Overloaded,False,0,1,True,True,False
+2014,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2014,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2014,T0006,Delhi Capitals,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2014,T0007,Punjab Kings,BAT_FN,8,8,Covered,False,5,3,False,False,False
+2014,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2014,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2014,T0007,Punjab Kings,BAT_AN,3,3,Covered,False,1,2,False,True,False
+2014,T0007,Punjab Kings,BAT_MO,1,1,Covered,True,0,1,True,True,False
+2014,T0007,Punjab Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2014,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2014,T0007,Punjab Kings,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2014,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2014,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2014,T0007,Punjab Kings,BAT_PP,2,2,Covered,False,2,0,False,False,False
+2014,T0008,Sunrisers Hyderabad,BAT_FN,8,4,Thin,False,2,2,False,False,False
+2014,T0008,Sunrisers Hyderabad,AR_BT,0,0,Covered,False,0,0,False,False,False
+2014,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2014,T0008,Sunrisers Hyderabad,BAT_AN,3,2,Thin,False,1,1,False,False,False
+2014,T0008,Sunrisers Hyderabad,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2014,T0008,Sunrisers Hyderabad,BOWL_MO,0,2,Overloaded,False,2,0,False,False,False
+2014,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2014,T0008,Sunrisers Hyderabad,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2014,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2014,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2014,T0008,Sunrisers Hyderabad,BAT_PP,2,1,Thin,False,1,0,False,False,False
+2015,T0002,Mumbai Indians,BAT_FN,7,7,Covered,False,6,1,False,False,False
+2015,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2015,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2015,T0002,Mumbai Indians,BAT_AN,2,2,Covered,False,2,0,False,False,False
+2015,T0002,Mumbai Indians,BAT_MO,1,1,Covered,True,0,1,True,True,False
+2015,T0002,Mumbai Indians,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2015,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2015,T0002,Mumbai Indians,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2015,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2015,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2015,T0002,Mumbai Indians,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2015,T0003,Kolkata Knight Riders,BAT_FN,7,6,Thin,False,2,4,False,True,False
+2015,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2015,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2015,T0003,Kolkata Knight Riders,BAT_AN,2,0,Missing,False,0,0,False,False,True
+2015,T0003,Kolkata Knight Riders,BAT_MO,1,3,Overloaded,False,2,1,False,False,False
+2015,T0003,Kolkata Knight Riders,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2015,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2015,T0003,Kolkata Knight Riders,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2015,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2015,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2015,T0003,Kolkata Knight Riders,BAT_PP,2,3,Overloaded,False,3,0,False,False,False
+2015,T0004,Royal Challengers Bengaluru,BAT_FN,7,7,Covered,False,6,1,False,False,False
+2015,T0004,Royal Challengers Bengaluru,AR_BT,0,1,Overloaded,False,0,1,True,True,False
+2015,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2015,T0004,Royal Challengers Bengaluru,BAT_AN,2,1,Thin,False,0,1,True,True,True
+2015,T0004,Royal Challengers Bengaluru,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2015,T0004,Royal Challengers Bengaluru,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2015,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2015,T0004,Royal Challengers Bengaluru,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2015,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2015,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2015,T0004,Royal Challengers Bengaluru,BAT_PP,2,1,Thin,False,1,0,False,False,False
+2015,T0006,Delhi Capitals,BAT_FN,7,4,Thin,False,2,2,False,False,False
+2015,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2015,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2015,T0006,Delhi Capitals,BAT_AN,2,1,Thin,False,0,1,True,True,True
+2015,T0006,Delhi Capitals,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2015,T0006,Delhi Capitals,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2015,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2015,T0006,Delhi Capitals,BOWL_PP,0,1,Overloaded,False,0,1,True,True,False
+2015,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2015,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2015,T0006,Delhi Capitals,BAT_PP,2,3,Overloaded,False,2,1,False,False,False
+2015,T0007,Punjab Kings,BAT_FN,7,6,Thin,False,5,1,False,False,False
+2015,T0007,Punjab Kings,AR_BT,0,1,Overloaded,False,1,0,False,False,False
+2015,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2015,T0007,Punjab Kings,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2015,T0007,Punjab Kings,BAT_MO,1,2,Overloaded,False,0,2,True,True,False
+2015,T0007,Punjab Kings,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2015,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2015,T0007,Punjab Kings,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2015,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2015,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2015,T0007,Punjab Kings,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2015,T0008,Sunrisers Hyderabad,BAT_FN,7,5,Thin,False,4,1,False,False,False
+2015,T0008,Sunrisers Hyderabad,AR_BT,0,0,Covered,False,0,0,False,False,False
+2015,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2015,T0008,Sunrisers Hyderabad,BAT_AN,2,1,Thin,False,0,1,True,True,True
+2015,T0008,Sunrisers Hyderabad,BAT_MO,1,2,Overloaded,False,1,1,False,False,False
+2015,T0008,Sunrisers Hyderabad,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2015,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2015,T0008,Sunrisers Hyderabad,BOWL_PP,0,1,Overloaded,False,0,1,True,True,False
+2015,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2015,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2015,T0008,Sunrisers Hyderabad,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2016,T0002,Mumbai Indians,BAT_FN,6,7,Overloaded,False,4,3,False,False,False
+2016,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2016,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2016,T0002,Mumbai Indians,BAT_AN,2,0,Missing,False,0,0,False,False,True
+2016,T0002,Mumbai Indians,BAT_MO,2,3,Overloaded,False,2,1,False,False,False
+2016,T0002,Mumbai Indians,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2016,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2016,T0002,Mumbai Indians,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2016,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2016,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2016,T0002,Mumbai Indians,BAT_PP,2,4,Overloaded,False,3,1,False,False,False
+2016,T0003,Kolkata Knight Riders,BAT_FN,6,2,Thin,False,1,1,False,False,False
+2016,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2016,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2016,T0003,Kolkata Knight Riders,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2016,T0003,Kolkata Knight Riders,BAT_MO,2,3,Overloaded,False,2,1,False,False,False
+2016,T0003,Kolkata Knight Riders,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2016,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2016,T0003,Kolkata Knight Riders,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2016,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2016,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2016,T0003,Kolkata Knight Riders,BAT_PP,2,4,Overloaded,False,3,1,False,False,False
+2016,T0004,Royal Challengers Bengaluru,BAT_FN,6,3,Thin,False,3,0,False,False,False
+2016,T0004,Royal Challengers Bengaluru,AR_BT,0,1,Overloaded,False,0,1,True,True,False
+2016,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2016,T0004,Royal Challengers Bengaluru,BAT_AN,2,2,Covered,False,1,1,False,False,False
+2016,T0004,Royal Challengers Bengaluru,BAT_MO,2,3,Overloaded,False,1,2,False,True,False
+2016,T0004,Royal Challengers Bengaluru,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2016,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2016,T0004,Royal Challengers Bengaluru,BOWL_PP,1,3,Overloaded,False,2,1,False,False,False
+2016,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2016,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2016,T0004,Royal Challengers Bengaluru,BAT_PP,2,0,Missing,False,0,0,False,False,True
+2016,T0006,Delhi Capitals,BAT_FN,6,7,Overloaded,False,4,3,False,False,False
+2016,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2016,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2016,T0006,Delhi Capitals,BAT_AN,2,2,Covered,False,2,0,False,False,False
+2016,T0006,Delhi Capitals,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2016,T0006,Delhi Capitals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2016,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2016,T0006,Delhi Capitals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2016,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2016,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2016,T0006,Delhi Capitals,BAT_PP,2,1,Thin,False,1,0,False,False,False
+2016,T0007,Punjab Kings,BAT_FN,6,5,Thin,False,5,0,False,False,False
+2016,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2016,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2016,T0007,Punjab Kings,BAT_AN,2,1,Thin,False,0,1,True,True,True
+2016,T0007,Punjab Kings,BAT_MO,2,3,Overloaded,False,1,2,False,True,False
+2016,T0007,Punjab Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2016,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2016,T0007,Punjab Kings,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2016,T0007,Punjab Kings,AR_B,0,1,Overloaded,False,0,1,True,True,False
+2016,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2016,T0007,Punjab Kings,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2016,T0008,Sunrisers Hyderabad,BAT_FN,6,6,Covered,False,5,1,False,False,False
+2016,T0008,Sunrisers Hyderabad,AR_BT,0,0,Covered,False,0,0,False,False,False
+2016,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2016,T0008,Sunrisers Hyderabad,BAT_AN,2,2,Covered,False,0,2,True,True,False
+2016,T0008,Sunrisers Hyderabad,BAT_MO,2,2,Covered,False,2,0,False,False,False
+2016,T0008,Sunrisers Hyderabad,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2016,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2016,T0008,Sunrisers Hyderabad,BOWL_PP,1,1,Covered,True,0,1,True,True,False
+2016,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2016,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2016,T0008,Sunrisers Hyderabad,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2016,T0012,Gujarat Lions,BAT_FN,6,8,Overloaded,False,7,1,False,False,False
+2016,T0012,Gujarat Lions,AR_BT,0,0,Covered,False,0,0,False,False,False
+2016,T0012,Gujarat Lions,AR_G,0,0,Covered,False,0,0,False,False,False
+2016,T0012,Gujarat Lions,BAT_AN,2,1,Thin,False,0,1,True,True,True
+2016,T0012,Gujarat Lions,BAT_MO,2,1,Thin,False,1,0,False,False,False
+2016,T0012,Gujarat Lions,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2016,T0012,Gujarat Lions,Other,0,0,Covered,False,0,0,False,False,False
+2016,T0012,Gujarat Lions,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2016,T0012,Gujarat Lions,AR_B,0,0,Covered,False,0,0,False,False,False
+2016,T0012,Gujarat Lions,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2016,T0012,Gujarat Lions,BAT_PP,2,3,Overloaded,False,1,2,False,True,False
+2016,T0015,Rising Pune Supergiant,BAT_FN,6,3,Thin,False,2,1,False,False,False
+2016,T0015,Rising Pune Supergiant,AR_BT,0,0,Covered,False,0,0,False,False,False
+2016,T0015,Rising Pune Supergiant,AR_G,0,0,Covered,False,0,0,False,False,False
+2016,T0015,Rising Pune Supergiant,BAT_AN,2,1,Thin,False,0,1,True,True,True
+2016,T0015,Rising Pune Supergiant,BAT_MO,2,1,Thin,False,1,0,False,False,False
+2016,T0015,Rising Pune Supergiant,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2016,T0015,Rising Pune Supergiant,Other,0,0,Covered,False,0,0,False,False,False
+2016,T0015,Rising Pune Supergiant,BOWL_PP,1,2,Overloaded,False,2,0,False,False,False
+2016,T0015,Rising Pune Supergiant,AR_B,0,0,Covered,False,0,0,False,False,False
+2016,T0015,Rising Pune Supergiant,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2016,T0015,Rising Pune Supergiant,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2017,T0002,Mumbai Indians,BAT_FN,4,4,Covered,False,3,1,False,False,False
+2017,T0002,Mumbai Indians,AR_BT,1,1,Covered,True,0,1,True,True,False
+2017,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2017,T0002,Mumbai Indians,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2017,T0002,Mumbai Indians,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2017,T0002,Mumbai Indians,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2017,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2017,T0002,Mumbai Indians,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2017,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2017,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2017,T0002,Mumbai Indians,BAT_PP,0,0,Covered,False,0,0,False,False,False
+2017,T0003,Kolkata Knight Riders,BAT_FN,4,2,Thin,False,2,0,False,False,False
+2017,T0003,Kolkata Knight Riders,AR_BT,1,0,Missing,False,0,0,False,False,True
+2017,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2017,T0003,Kolkata Knight Riders,BAT_AN,0,1,Overloaded,False,1,0,False,False,False
+2017,T0003,Kolkata Knight Riders,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2017,T0003,Kolkata Knight Riders,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2017,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2017,T0003,Kolkata Knight Riders,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2017,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2017,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2017,T0003,Kolkata Knight Riders,BAT_PP,0,2,Overloaded,False,0,2,True,True,False
+2017,T0004,Royal Challengers Bengaluru,BAT_FN,4,2,Thin,False,2,0,False,False,False
+2017,T0004,Royal Challengers Bengaluru,AR_BT,1,0,Missing,False,0,0,False,False,True
+2017,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2017,T0004,Royal Challengers Bengaluru,BAT_AN,0,1,Overloaded,False,0,1,True,True,False
+2017,T0004,Royal Challengers Bengaluru,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2017,T0004,Royal Challengers Bengaluru,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2017,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2017,T0004,Royal Challengers Bengaluru,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2017,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2017,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2017,T0004,Royal Challengers Bengaluru,BAT_PP,0,2,Overloaded,False,2,0,False,False,False
+2017,T0006,Delhi Capitals,BAT_FN,4,4,Covered,False,3,1,False,False,False
+2017,T0006,Delhi Capitals,AR_BT,1,0,Missing,False,0,0,False,False,True
+2017,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2017,T0006,Delhi Capitals,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2017,T0006,Delhi Capitals,BAT_MO,1,2,Overloaded,False,2,0,False,False,False
+2017,T0006,Delhi Capitals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2017,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2017,T0006,Delhi Capitals,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2017,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2017,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2017,T0006,Delhi Capitals,BAT_PP,0,0,Covered,False,0,0,False,False,False
+2017,T0007,Punjab Kings,BAT_FN,4,2,Thin,False,2,0,False,False,False
+2017,T0007,Punjab Kings,AR_BT,1,0,Missing,False,0,0,False,False,True
+2017,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2017,T0007,Punjab Kings,BAT_AN,0,0,Covered,False,0,0,False,False,False
+2017,T0007,Punjab Kings,BAT_MO,1,2,Overloaded,False,0,2,True,True,False
+2017,T0007,Punjab Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2017,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2017,T0007,Punjab Kings,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2017,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2017,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2017,T0007,Punjab Kings,BAT_PP,0,0,Covered,False,0,0,False,False,False
+2017,T0008,Sunrisers Hyderabad,BAT_FN,4,5,Overloaded,False,2,3,False,True,False
+2017,T0008,Sunrisers Hyderabad,AR_BT,1,0,Missing,False,0,0,False,False,True
+2017,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2017,T0008,Sunrisers Hyderabad,BAT_AN,0,1,Overloaded,False,0,1,True,True,False
+2017,T0008,Sunrisers Hyderabad,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2017,T0008,Sunrisers Hyderabad,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2017,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2017,T0008,Sunrisers Hyderabad,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2017,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2017,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2017,T0008,Sunrisers Hyderabad,BAT_PP,0,1,Overloaded,False,1,0,False,False,False
+2018,T0001,Chennai Super Kings,BAT_FN,5,5,Covered,False,3,2,False,False,False
+2018,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2018,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2018,T0001,Chennai Super Kings,BAT_AN,2,2,Covered,False,2,0,False,False,False
+2018,T0001,Chennai Super Kings,BAT_MO,5,5,Covered,False,4,1,False,False,False
+2018,T0001,Chennai Super Kings,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2018,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2018,T0001,Chennai Super Kings,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2018,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2018,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2018,T0001,Chennai Super Kings,BAT_PP,3,3,Covered,False,1,2,False,True,False
+2018,T0002,Mumbai Indians,BAT_FN,5,7,Overloaded,False,4,3,False,False,False
+2018,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2018,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2018,T0002,Mumbai Indians,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2018,T0002,Mumbai Indians,BAT_MO,5,1,Thin,False,1,0,False,False,False
+2018,T0002,Mumbai Indians,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2018,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2018,T0002,Mumbai Indians,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2018,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2018,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2018,T0002,Mumbai Indians,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2018,T0003,Kolkata Knight Riders,BAT_FN,5,5,Covered,False,4,1,False,False,False
+2018,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2018,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2018,T0003,Kolkata Knight Riders,BAT_AN,2,0,Missing,False,0,0,False,False,True
+2018,T0003,Kolkata Knight Riders,BAT_MO,5,3,Thin,False,3,0,False,False,False
+2018,T0003,Kolkata Knight Riders,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2018,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2018,T0003,Kolkata Knight Riders,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2018,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2018,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2018,T0003,Kolkata Knight Riders,BAT_PP,3,3,Covered,False,1,2,False,True,False
+2018,T0004,Royal Challengers Bengaluru,BAT_FN,5,7,Overloaded,False,5,2,False,False,False
+2018,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2018,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2018,T0004,Royal Challengers Bengaluru,BAT_AN,2,0,Missing,False,0,0,False,False,True
+2018,T0004,Royal Challengers Bengaluru,BAT_MO,5,2,Thin,False,0,2,True,True,True
+2018,T0004,Royal Challengers Bengaluru,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2018,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2018,T0004,Royal Challengers Bengaluru,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2018,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2018,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2018,T0004,Royal Challengers Bengaluru,BAT_PP,3,2,Thin,False,2,0,False,False,False
+2018,T0005,Rajasthan Royals,BAT_FN,5,8,Overloaded,False,6,2,False,False,False
+2018,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2018,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2018,T0005,Rajasthan Royals,BAT_AN,2,3,Overloaded,False,2,1,False,False,False
+2018,T0005,Rajasthan Royals,BAT_MO,5,1,Thin,False,0,1,True,True,True
+2018,T0005,Rajasthan Royals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2018,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2018,T0005,Rajasthan Royals,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2018,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2018,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2018,T0005,Rajasthan Royals,BAT_PP,3,1,Thin,False,1,0,False,False,False
+2018,T0006,Delhi Capitals,BAT_FN,5,4,Thin,False,2,2,False,False,False
+2018,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2018,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2018,T0006,Delhi Capitals,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2018,T0006,Delhi Capitals,BAT_MO,5,1,Thin,False,1,0,False,False,False
+2018,T0006,Delhi Capitals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2018,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2018,T0006,Delhi Capitals,BOWL_PP,0,2,Overloaded,False,1,1,False,False,False
+2018,T0006,Delhi Capitals,AR_B,0,1,Overloaded,False,1,0,False,False,False
+2018,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2018,T0006,Delhi Capitals,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2018,T0007,Punjab Kings,BAT_FN,5,4,Thin,False,2,2,False,False,False
+2018,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2018,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2018,T0007,Punjab Kings,BAT_AN,2,1,Thin,False,1,0,False,False,False
+2018,T0007,Punjab Kings,BAT_MO,5,2,Thin,False,1,1,False,False,False
+2018,T0007,Punjab Kings,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2018,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2018,T0007,Punjab Kings,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2018,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2018,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2018,T0007,Punjab Kings,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2018,T0008,Sunrisers Hyderabad,BAT_FN,5,7,Overloaded,False,5,2,False,False,False
+2018,T0008,Sunrisers Hyderabad,AR_BT,0,1,Overloaded,False,1,0,False,False,False
+2018,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2018,T0008,Sunrisers Hyderabad,BAT_AN,2,1,Thin,False,0,1,True,True,True
+2018,T0008,Sunrisers Hyderabad,BAT_MO,5,2,Thin,False,1,1,False,False,False
+2018,T0008,Sunrisers Hyderabad,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2018,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2018,T0008,Sunrisers Hyderabad,BOWL_PP,0,1,Overloaded,False,1,0,False,False,False
+2018,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2018,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2018,T0008,Sunrisers Hyderabad,BAT_PP,3,2,Thin,False,2,0,False,False,False
+2019,T0001,Chennai Super Kings,BAT_FN,3,5,Overloaded,False,3,2,False,False,False
+2019,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2019,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2019,T0001,Chennai Super Kings,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2019,T0001,Chennai Super Kings,BAT_MO,3,3,Covered,False,3,0,False,False,False
+2019,T0001,Chennai Super Kings,BOWL_MO,0,2,Overloaded,False,1,1,False,False,False
+2019,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2019,T0001,Chennai Super Kings,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2019,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2019,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2019,T0001,Chennai Super Kings,BAT_PP,2,3,Overloaded,False,1,2,False,True,False
+2019,T0002,Mumbai Indians,BAT_FN,3,3,Covered,False,3,0,False,False,False
+2019,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2019,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2019,T0002,Mumbai Indians,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2019,T0002,Mumbai Indians,BAT_MO,3,3,Covered,False,2,1,False,False,False
+2019,T0002,Mumbai Indians,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2019,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2019,T0002,Mumbai Indians,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2019,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2019,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2019,T0002,Mumbai Indians,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2019,T0003,Kolkata Knight Riders,BAT_FN,3,4,Overloaded,False,3,1,False,False,False
+2019,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2019,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2019,T0003,Kolkata Knight Riders,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2019,T0003,Kolkata Knight Riders,BAT_MO,3,2,Thin,False,2,0,False,False,False
+2019,T0003,Kolkata Knight Riders,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2019,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2019,T0003,Kolkata Knight Riders,BOWL_PP,1,2,Overloaded,False,1,1,False,False,False
+2019,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2019,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2019,T0003,Kolkata Knight Riders,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2019,T0004,Royal Challengers Bengaluru,BAT_FN,3,6,Overloaded,False,6,0,False,False,False
+2019,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2019,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2019,T0004,Royal Challengers Bengaluru,BAT_AN,1,1,Covered,True,0,1,True,True,False
+2019,T0004,Royal Challengers Bengaluru,BAT_MO,3,2,Thin,False,1,1,False,False,False
+2019,T0004,Royal Challengers Bengaluru,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2019,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2019,T0004,Royal Challengers Bengaluru,BOWL_PP,1,1,Covered,True,0,1,True,True,False
+2019,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2019,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2019,T0004,Royal Challengers Bengaluru,BAT_PP,2,1,Thin,False,1,0,False,False,False
+2019,T0005,Rajasthan Royals,BAT_FN,3,6,Overloaded,False,4,2,False,False,False
+2019,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2019,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2019,T0005,Rajasthan Royals,BAT_AN,1,2,Overloaded,False,1,1,False,False,False
+2019,T0005,Rajasthan Royals,BAT_MO,3,0,Missing,False,0,0,False,False,True
+2019,T0005,Rajasthan Royals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2019,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2019,T0005,Rajasthan Royals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2019,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2019,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2019,T0005,Rajasthan Royals,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2019,T0006,Delhi Capitals,BAT_FN,3,6,Overloaded,False,5,1,False,False,False
+2019,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2019,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2019,T0006,Delhi Capitals,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2019,T0006,Delhi Capitals,BAT_MO,3,1,Thin,False,1,0,False,False,False
+2019,T0006,Delhi Capitals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2019,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2019,T0006,Delhi Capitals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2019,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2019,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2019,T0006,Delhi Capitals,BAT_PP,2,2,Covered,False,2,0,False,False,False
+2019,T0007,Punjab Kings,BAT_FN,3,6,Overloaded,False,5,1,False,False,False
+2019,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2019,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2019,T0007,Punjab Kings,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2019,T0007,Punjab Kings,BAT_MO,3,3,Covered,False,2,1,False,False,False
+2019,T0007,Punjab Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2019,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2019,T0007,Punjab Kings,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2019,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2019,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2019,T0007,Punjab Kings,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2019,T0008,Sunrisers Hyderabad,BAT_FN,3,8,Overloaded,False,6,2,False,False,False
+2019,T0008,Sunrisers Hyderabad,AR_BT,0,0,Covered,False,0,0,False,False,False
+2019,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2019,T0008,Sunrisers Hyderabad,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2019,T0008,Sunrisers Hyderabad,BAT_MO,3,2,Thin,False,1,1,False,False,False
+2019,T0008,Sunrisers Hyderabad,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2019,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2019,T0008,Sunrisers Hyderabad,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2019,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2019,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2019,T0008,Sunrisers Hyderabad,BAT_PP,2,3,Overloaded,False,1,2,False,True,False
+2020,T0001,Chennai Super Kings,BAT_FN,7,5,Thin,False,3,2,False,False,False
+2020,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2020,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2020,T0001,Chennai Super Kings,BAT_AN,1,2,Overloaded,False,2,0,False,False,False
+2020,T0001,Chennai Super Kings,BAT_MO,3,2,Thin,False,1,1,False,False,False
+2020,T0001,Chennai Super Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2020,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2020,T0001,Chennai Super Kings,BOWL_PP,1,1,Covered,True,0,1,True,True,False
+2020,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2020,T0001,Chennai Super Kings,BOWL_DTH,0,1,Overloaded,False,0,1,True,True,False
+2020,T0001,Chennai Super Kings,BAT_PP,2,1,Thin,False,0,1,True,True,True
+2020,T0002,Mumbai Indians,BAT_FN,7,7,Covered,False,4,3,False,False,False
+2020,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2020,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2020,T0002,Mumbai Indians,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2020,T0002,Mumbai Indians,BAT_MO,3,3,Covered,False,3,0,False,False,False
+2020,T0002,Mumbai Indians,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2020,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2020,T0002,Mumbai Indians,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2020,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2020,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2020,T0002,Mumbai Indians,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2020,T0003,Kolkata Knight Riders,BAT_FN,7,7,Covered,False,4,3,False,False,False
+2020,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2020,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2020,T0003,Kolkata Knight Riders,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2020,T0003,Kolkata Knight Riders,BAT_MO,3,3,Covered,False,1,2,False,True,False
+2020,T0003,Kolkata Knight Riders,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2020,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2020,T0003,Kolkata Knight Riders,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2020,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2020,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2020,T0003,Kolkata Knight Riders,BAT_PP,2,3,Overloaded,False,3,0,False,False,False
+2020,T0004,Royal Challengers Bengaluru,BAT_FN,7,5,Thin,False,5,0,False,False,False
+2020,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2020,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2020,T0004,Royal Challengers Bengaluru,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2020,T0004,Royal Challengers Bengaluru,BAT_MO,3,1,Thin,False,0,1,True,True,True
+2020,T0004,Royal Challengers Bengaluru,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2020,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2020,T0004,Royal Challengers Bengaluru,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2020,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2020,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2020,T0004,Royal Challengers Bengaluru,BAT_PP,2,1,Thin,False,1,0,False,False,False
+2020,T0005,Rajasthan Royals,BAT_FN,7,5,Thin,False,5,0,False,False,False
+2020,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2020,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2020,T0005,Rajasthan Royals,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2020,T0005,Rajasthan Royals,BAT_MO,3,2,Thin,False,1,1,False,False,False
+2020,T0005,Rajasthan Royals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2020,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2020,T0005,Rajasthan Royals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2020,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2020,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2020,T0005,Rajasthan Royals,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2020,T0006,Delhi Capitals,BAT_FN,7,4,Thin,False,2,2,False,False,False
+2020,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2020,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2020,T0006,Delhi Capitals,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2020,T0006,Delhi Capitals,BAT_MO,3,4,Overloaded,False,2,2,False,False,False
+2020,T0006,Delhi Capitals,BOWL_MO,0,2,Overloaded,False,2,0,False,False,False
+2020,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2020,T0006,Delhi Capitals,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2020,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2020,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2020,T0006,Delhi Capitals,BAT_PP,2,3,Overloaded,False,3,0,False,False,False
+2020,T0007,Punjab Kings,BAT_FN,7,7,Covered,False,6,1,False,False,False
+2020,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2020,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2020,T0007,Punjab Kings,BAT_AN,1,2,Overloaded,False,1,1,False,False,False
+2020,T0007,Punjab Kings,BAT_MO,3,1,Thin,False,0,1,True,True,True
+2020,T0007,Punjab Kings,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2020,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2020,T0007,Punjab Kings,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2020,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2020,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2020,T0007,Punjab Kings,BAT_PP,2,3,Overloaded,False,3,0,False,False,False
+2020,T0008,Sunrisers Hyderabad,BAT_FN,7,9,Overloaded,False,7,2,False,False,False
+2020,T0008,Sunrisers Hyderabad,AR_BT,0,1,Overloaded,False,0,1,True,True,False
+2020,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2020,T0008,Sunrisers Hyderabad,BAT_AN,1,2,Overloaded,False,2,0,False,False,False
+2020,T0008,Sunrisers Hyderabad,BAT_MO,3,3,Covered,False,2,1,False,False,False
+2020,T0008,Sunrisers Hyderabad,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2020,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2020,T0008,Sunrisers Hyderabad,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2020,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2020,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2020,T0008,Sunrisers Hyderabad,BAT_PP,2,2,Covered,False,0,2,True,True,False
+2021,T0001,Chennai Super Kings,BAT_FN,3,3,Covered,False,2,1,False,False,False
+2021,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2021,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2021,T0001,Chennai Super Kings,BAT_AN,1,1,Covered,True,0,1,True,True,False
+2021,T0001,Chennai Super Kings,BAT_MO,1,1,Covered,True,1,0,False,False,False
+2021,T0001,Chennai Super Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2021,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2021,T0001,Chennai Super Kings,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2021,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2021,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2021,T0001,Chennai Super Kings,BAT_PP,2,2,Covered,False,2,0,False,False,False
+2021,T0002,Mumbai Indians,BAT_FN,3,1,Thin,False,1,0,False,False,False
+2021,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2021,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2021,T0002,Mumbai Indians,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2021,T0002,Mumbai Indians,BAT_MO,1,2,Overloaded,False,1,1,False,False,False
+2021,T0002,Mumbai Indians,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2021,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2021,T0002,Mumbai Indians,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2021,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2021,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2021,T0002,Mumbai Indians,BAT_PP,2,2,Covered,False,2,0,False,False,False
+2021,T0003,Kolkata Knight Riders,BAT_FN,3,5,Overloaded,False,2,3,False,True,False
+2021,T0003,Kolkata Knight Riders,AR_BT,0,1,Overloaded,False,1,0,False,False,False
+2021,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2021,T0003,Kolkata Knight Riders,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2021,T0003,Kolkata Knight Riders,BAT_MO,1,1,Covered,True,0,1,True,True,False
+2021,T0003,Kolkata Knight Riders,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2021,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2021,T0003,Kolkata Knight Riders,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2021,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2021,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2021,T0003,Kolkata Knight Riders,BAT_PP,2,0,Missing,False,0,0,False,False,True
+2021,T0004,Royal Challengers Bengaluru,BAT_FN,3,4,Overloaded,False,3,1,False,False,False
+2021,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2021,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2021,T0004,Royal Challengers Bengaluru,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2021,T0004,Royal Challengers Bengaluru,BAT_MO,1,1,Covered,True,0,1,True,True,False
+2021,T0004,Royal Challengers Bengaluru,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2021,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2021,T0004,Royal Challengers Bengaluru,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2021,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2021,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2021,T0004,Royal Challengers Bengaluru,BAT_PP,2,1,Thin,False,1,0,False,False,False
+2021,T0005,Rajasthan Royals,BAT_FN,3,1,Thin,False,1,0,False,False,False
+2021,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2021,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2021,T0005,Rajasthan Royals,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2021,T0005,Rajasthan Royals,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2021,T0005,Rajasthan Royals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2021,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2021,T0005,Rajasthan Royals,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2021,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2021,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2021,T0005,Rajasthan Royals,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2021,T0006,Delhi Capitals,BAT_FN,3,2,Thin,False,2,0,False,False,False
+2021,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2021,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2021,T0006,Delhi Capitals,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2021,T0006,Delhi Capitals,BAT_MO,1,2,Overloaded,False,2,0,False,False,False
+2021,T0006,Delhi Capitals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2021,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2021,T0006,Delhi Capitals,BOWL_PP,0,1,Overloaded,False,0,1,True,True,False
+2021,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2021,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2021,T0006,Delhi Capitals,BAT_PP,2,1,Thin,False,1,0,False,False,False
+2021,T0007,Punjab Kings,BAT_FN,3,4,Overloaded,False,3,1,False,False,False
+2021,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2021,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2021,T0007,Punjab Kings,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2021,T0007,Punjab Kings,BAT_MO,1,0,Missing,False,0,0,False,False,True
+2021,T0007,Punjab Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2021,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2021,T0007,Punjab Kings,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2021,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2021,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2021,T0007,Punjab Kings,BAT_PP,2,2,Covered,False,2,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,BAT_FN,3,3,Covered,False,3,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,AR_BT,0,0,Covered,False,0,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,BAT_AN,1,1,Covered,True,0,1,True,True,False
+2021,T0008,Sunrisers Hyderabad,BAT_MO,1,2,Overloaded,False,2,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,BOWL_PP,0,0,Covered,False,0,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,BOWL_DTH,0,1,Overloaded,False,1,0,False,False,False
+2021,T0008,Sunrisers Hyderabad,BAT_PP,2,0,Missing,False,0,0,False,False,True
+2022,T0001,Chennai Super Kings,BAT_FN,4,4,Covered,False,2,2,False,False,False
+2022,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2022,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0001,Chennai Super Kings,BAT_AN,1,1,Covered,True,0,1,True,True,False
+2022,T0001,Chennai Super Kings,BAT_MO,3,2,Thin,False,2,0,False,False,False
+2022,T0001,Chennai Super Kings,BOWL_MO,1,1,Covered,True,0,1,True,True,False
+2022,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0001,Chennai Super Kings,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2022,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0001,Chennai Super Kings,BAT_PP,3,3,Covered,False,1,2,False,True,False
+2022,T0002,Mumbai Indians,BAT_FN,4,4,Covered,False,2,2,False,False,False
+2022,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2022,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0002,Mumbai Indians,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2022,T0002,Mumbai Indians,BAT_MO,3,2,Thin,False,2,0,False,False,False
+2022,T0002,Mumbai Indians,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2022,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0002,Mumbai Indians,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2022,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0002,Mumbai Indians,BAT_PP,3,3,Covered,False,2,1,False,False,False
+2022,T0003,Kolkata Knight Riders,BAT_FN,4,7,Overloaded,False,4,3,False,False,False
+2022,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2022,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0003,Kolkata Knight Riders,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2022,T0003,Kolkata Knight Riders,BAT_MO,3,2,Thin,False,2,0,False,False,False
+2022,T0003,Kolkata Knight Riders,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2022,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0003,Kolkata Knight Riders,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2022,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0003,Kolkata Knight Riders,BAT_PP,3,1,Thin,False,1,0,False,False,False
+2022,T0004,Royal Challengers Bengaluru,BAT_FN,4,7,Overloaded,False,5,2,False,False,False
+2022,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2022,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0004,Royal Challengers Bengaluru,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2022,T0004,Royal Challengers Bengaluru,BAT_MO,3,4,Overloaded,False,2,2,False,False,False
+2022,T0004,Royal Challengers Bengaluru,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2022,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0004,Royal Challengers Bengaluru,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2022,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0004,Royal Challengers Bengaluru,BAT_PP,3,3,Covered,False,2,1,False,False,False
+2022,T0005,Rajasthan Royals,BAT_FN,4,6,Overloaded,False,4,2,False,False,False
+2022,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2022,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0005,Rajasthan Royals,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2022,T0005,Rajasthan Royals,BAT_MO,3,3,Covered,False,2,1,False,False,False
+2022,T0005,Rajasthan Royals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2022,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0005,Rajasthan Royals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2022,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0005,Rajasthan Royals,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2022,T0006,Delhi Capitals,BAT_FN,4,7,Overloaded,False,4,3,False,False,False
+2022,T0006,Delhi Capitals,AR_BT,0,1,Overloaded,False,0,1,True,True,False
+2022,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0006,Delhi Capitals,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2022,T0006,Delhi Capitals,BAT_MO,3,2,Thin,False,2,0,False,False,False
+2022,T0006,Delhi Capitals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2022,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0006,Delhi Capitals,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2022,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0006,Delhi Capitals,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2022,T0007,Punjab Kings,BAT_FN,4,7,Overloaded,False,5,2,False,False,False
+2022,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2022,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0007,Punjab Kings,BAT_AN,1,1,Covered,True,0,1,True,True,False
+2022,T0007,Punjab Kings,BAT_MO,3,2,Thin,False,1,1,False,False,False
+2022,T0007,Punjab Kings,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2022,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0007,Punjab Kings,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2022,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0007,Punjab Kings,BAT_PP,3,2,Thin,False,2,0,False,False,False
+2022,T0008,Sunrisers Hyderabad,BAT_FN,4,7,Overloaded,False,5,2,False,False,False
+2022,T0008,Sunrisers Hyderabad,AR_BT,0,0,Covered,False,0,0,False,False,False
+2022,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0008,Sunrisers Hyderabad,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2022,T0008,Sunrisers Hyderabad,BAT_MO,3,1,Thin,False,0,1,True,True,True
+2022,T0008,Sunrisers Hyderabad,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2022,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0008,Sunrisers Hyderabad,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2022,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0008,Sunrisers Hyderabad,BAT_PP,3,1,Thin,False,1,0,False,False,False
+2022,T0009,Gujarat Titans,BAT_FN,4,4,Covered,False,2,2,False,False,False
+2022,T0009,Gujarat Titans,AR_BT,0,0,Covered,False,0,0,False,False,False
+2022,T0009,Gujarat Titans,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0009,Gujarat Titans,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2022,T0009,Gujarat Titans,BAT_MO,3,3,Covered,False,2,1,False,False,False
+2022,T0009,Gujarat Titans,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2022,T0009,Gujarat Titans,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0009,Gujarat Titans,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2022,T0009,Gujarat Titans,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0009,Gujarat Titans,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0009,Gujarat Titans,BAT_PP,3,3,Covered,False,3,0,False,False,False
+2022,T0010,Lucknow Super Giants,BAT_FN,4,5,Overloaded,False,4,1,False,False,False
+2022,T0010,Lucknow Super Giants,AR_BT,0,1,Overloaded,False,1,0,False,False,False
+2022,T0010,Lucknow Super Giants,AR_G,0,0,Covered,False,0,0,False,False,False
+2022,T0010,Lucknow Super Giants,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2022,T0010,Lucknow Super Giants,BAT_MO,3,1,Thin,False,1,0,False,False,False
+2022,T0010,Lucknow Super Giants,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2022,T0010,Lucknow Super Giants,Other,0,0,Covered,False,0,0,False,False,False
+2022,T0010,Lucknow Super Giants,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2022,T0010,Lucknow Super Giants,AR_B,0,0,Covered,False,0,0,False,False,False
+2022,T0010,Lucknow Super Giants,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2022,T0010,Lucknow Super Giants,BAT_PP,3,5,Overloaded,False,4,1,False,False,False
+2023,T0001,Chennai Super Kings,BAT_FN,6,5,Thin,False,4,1,False,False,False
+2023,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2023,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0001,Chennai Super Kings,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2023,T0001,Chennai Super Kings,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2023,T0001,Chennai Super Kings,BOWL_MO,0,1,Overloaded,False,0,1,True,True,False
+2023,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0001,Chennai Super Kings,BOWL_PP,1,1,Covered,True,0,1,True,True,False
+2023,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0001,Chennai Super Kings,BAT_PP,2,1,Thin,False,1,0,False,False,False
+2023,T0002,Mumbai Indians,BAT_FN,6,3,Thin,False,2,1,False,False,False
+2023,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2023,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0002,Mumbai Indians,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2023,T0002,Mumbai Indians,BAT_MO,2,3,Overloaded,False,3,0,False,False,False
+2023,T0002,Mumbai Indians,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2023,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0002,Mumbai Indians,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2023,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0002,Mumbai Indians,BAT_PP,2,2,Covered,False,2,0,False,False,False
+2023,T0003,Kolkata Knight Riders,BAT_FN,6,6,Covered,False,4,2,False,False,False
+2023,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2023,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0003,Kolkata Knight Riders,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2023,T0003,Kolkata Knight Riders,BAT_MO,2,2,Covered,False,2,0,False,False,False
+2023,T0003,Kolkata Knight Riders,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2023,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0003,Kolkata Knight Riders,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2023,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0003,Kolkata Knight Riders,BAT_PP,2,1,Thin,False,0,1,True,True,True
+2023,T0004,Royal Challengers Bengaluru,BAT_FN,6,7,Overloaded,False,7,0,False,False,False
+2023,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2023,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0004,Royal Challengers Bengaluru,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2023,T0004,Royal Challengers Bengaluru,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2023,T0004,Royal Challengers Bengaluru,BOWL_MO,0,1,Overloaded,False,1,0,False,False,False
+2023,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0004,Royal Challengers Bengaluru,BOWL_PP,1,1,Covered,True,0,1,True,True,False
+2023,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0004,Royal Challengers Bengaluru,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2023,T0005,Rajasthan Royals,BAT_FN,6,5,Thin,False,3,2,False,False,False
+2023,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2023,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0005,Rajasthan Royals,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2023,T0005,Rajasthan Royals,BAT_MO,2,1,Thin,False,1,0,False,False,False
+2023,T0005,Rajasthan Royals,BOWL_MO,0,2,Overloaded,False,2,0,False,False,False
+2023,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0005,Rajasthan Royals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2023,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0005,Rajasthan Royals,BAT_PP,2,2,Covered,False,1,1,False,False,False
+2023,T0006,Delhi Capitals,BAT_FN,6,7,Overloaded,False,6,1,False,False,False
+2023,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2023,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0006,Delhi Capitals,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2023,T0006,Delhi Capitals,BAT_MO,2,0,Missing,False,0,0,False,False,True
+2023,T0006,Delhi Capitals,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2023,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0006,Delhi Capitals,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2023,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0006,Delhi Capitals,BAT_PP,2,3,Overloaded,False,1,2,False,True,False
+2023,T0007,Punjab Kings,BAT_FN,6,7,Overloaded,False,4,3,False,False,False
+2023,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2023,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0007,Punjab Kings,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2023,T0007,Punjab Kings,BAT_MO,2,4,Overloaded,False,2,2,False,False,False
+2023,T0007,Punjab Kings,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2023,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0007,Punjab Kings,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2023,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0007,Punjab Kings,BAT_PP,2,3,Overloaded,False,3,0,False,False,False
+2023,T0008,Sunrisers Hyderabad,BAT_FN,6,6,Covered,False,5,1,False,False,False
+2023,T0008,Sunrisers Hyderabad,AR_BT,0,0,Covered,False,0,0,False,False,False
+2023,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0008,Sunrisers Hyderabad,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2023,T0008,Sunrisers Hyderabad,BAT_MO,2,2,Covered,False,0,2,True,True,False
+2023,T0008,Sunrisers Hyderabad,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2023,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0008,Sunrisers Hyderabad,BOWL_PP,1,2,Overloaded,False,2,0,False,False,False
+2023,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0008,Sunrisers Hyderabad,BAT_PP,2,4,Overloaded,False,4,0,False,False,False
+2023,T0009,Gujarat Titans,BAT_FN,6,6,Covered,False,4,2,False,False,False
+2023,T0009,Gujarat Titans,AR_BT,0,0,Covered,False,0,0,False,False,False
+2023,T0009,Gujarat Titans,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0009,Gujarat Titans,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2023,T0009,Gujarat Titans,BAT_MO,2,2,Covered,False,1,1,False,False,False
+2023,T0009,Gujarat Titans,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2023,T0009,Gujarat Titans,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0009,Gujarat Titans,BOWL_PP,1,1,Covered,True,0,1,True,True,False
+2023,T0009,Gujarat Titans,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0009,Gujarat Titans,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0009,Gujarat Titans,BAT_PP,2,2,Covered,False,2,0,False,False,False
+2023,T0010,Lucknow Super Giants,BAT_FN,6,8,Overloaded,False,6,2,False,False,False
+2023,T0010,Lucknow Super Giants,AR_BT,0,1,Overloaded,False,0,1,True,True,False
+2023,T0010,Lucknow Super Giants,AR_G,0,0,Covered,False,0,0,False,False,False
+2023,T0010,Lucknow Super Giants,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2023,T0010,Lucknow Super Giants,BAT_MO,2,1,Thin,False,1,0,False,False,False
+2023,T0010,Lucknow Super Giants,BOWL_MO,0,0,Covered,False,0,0,False,False,False
+2023,T0010,Lucknow Super Giants,Other,0,0,Covered,False,0,0,False,False,False
+2023,T0010,Lucknow Super Giants,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2023,T0010,Lucknow Super Giants,AR_B,0,0,Covered,False,0,0,False,False,False
+2023,T0010,Lucknow Super Giants,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2023,T0010,Lucknow Super Giants,BAT_PP,2,3,Overloaded,False,2,1,False,False,False
+2024,T0001,Chennai Super Kings,BAT_FN,6,2,Thin,False,2,0,False,False,False
+2024,T0001,Chennai Super Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2024,T0001,Chennai Super Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0001,Chennai Super Kings,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2024,T0001,Chennai Super Kings,BAT_MO,0,1,Overloaded,False,1,0,False,False,False
+2024,T0001,Chennai Super Kings,BOWL_MO,1,1,Covered,True,0,1,True,True,False
+2024,T0001,Chennai Super Kings,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0001,Chennai Super Kings,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2024,T0001,Chennai Super Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0001,Chennai Super Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0001,Chennai Super Kings,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2024,T0002,Mumbai Indians,BAT_FN,6,1,Thin,False,1,0,False,False,False
+2024,T0002,Mumbai Indians,AR_BT,0,0,Covered,False,0,0,False,False,False
+2024,T0002,Mumbai Indians,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0002,Mumbai Indians,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2024,T0002,Mumbai Indians,BAT_MO,0,2,Overloaded,False,2,0,False,False,False
+2024,T0002,Mumbai Indians,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2024,T0002,Mumbai Indians,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0002,Mumbai Indians,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2024,T0002,Mumbai Indians,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0002,Mumbai Indians,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0002,Mumbai Indians,BAT_PP,3,2,Thin,False,2,0,False,False,False
+2024,T0003,Kolkata Knight Riders,BAT_FN,6,6,Covered,False,5,1,False,False,False
+2024,T0003,Kolkata Knight Riders,AR_BT,0,0,Covered,False,0,0,False,False,False
+2024,T0003,Kolkata Knight Riders,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0003,Kolkata Knight Riders,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2024,T0003,Kolkata Knight Riders,BAT_MO,0,0,Covered,False,0,0,False,False,False
+2024,T0003,Kolkata Knight Riders,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2024,T0003,Kolkata Knight Riders,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0003,Kolkata Knight Riders,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2024,T0003,Kolkata Knight Riders,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0003,Kolkata Knight Riders,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0003,Kolkata Knight Riders,BAT_PP,3,3,Covered,False,1,2,False,True,False
+2024,T0004,Royal Challengers Bengaluru,BAT_FN,6,0,Missing,False,0,0,False,False,True
+2024,T0004,Royal Challengers Bengaluru,AR_BT,0,0,Covered,False,0,0,False,False,False
+2024,T0004,Royal Challengers Bengaluru,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0004,Royal Challengers Bengaluru,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2024,T0004,Royal Challengers Bengaluru,BAT_MO,0,1,Overloaded,False,1,0,False,False,False
+2024,T0004,Royal Challengers Bengaluru,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2024,T0004,Royal Challengers Bengaluru,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0004,Royal Challengers Bengaluru,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2024,T0004,Royal Challengers Bengaluru,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0004,Royal Challengers Bengaluru,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0004,Royal Challengers Bengaluru,BAT_PP,3,1,Thin,False,1,0,False,False,False
+2024,T0005,Rajasthan Royals,BAT_FN,6,1,Thin,False,0,1,True,True,True
+2024,T0005,Rajasthan Royals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2024,T0005,Rajasthan Royals,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0005,Rajasthan Royals,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2024,T0005,Rajasthan Royals,BAT_MO,0,3,Overloaded,False,3,0,False,False,False
+2024,T0005,Rajasthan Royals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2024,T0005,Rajasthan Royals,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0005,Rajasthan Royals,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2024,T0005,Rajasthan Royals,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0005,Rajasthan Royals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0005,Rajasthan Royals,BAT_PP,3,1,Thin,False,1,0,False,False,False
+2024,T0006,Delhi Capitals,BAT_FN,6,3,Thin,False,3,0,False,False,False
+2024,T0006,Delhi Capitals,AR_BT,0,0,Covered,False,0,0,False,False,False
+2024,T0006,Delhi Capitals,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0006,Delhi Capitals,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2024,T0006,Delhi Capitals,BAT_MO,0,1,Overloaded,False,0,1,True,True,False
+2024,T0006,Delhi Capitals,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2024,T0006,Delhi Capitals,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0006,Delhi Capitals,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2024,T0006,Delhi Capitals,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0006,Delhi Capitals,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0006,Delhi Capitals,BAT_PP,3,2,Thin,False,1,1,False,False,False
+2024,T0007,Punjab Kings,BAT_FN,6,3,Thin,False,3,0,False,False,False
+2024,T0007,Punjab Kings,AR_BT,0,0,Covered,False,0,0,False,False,False
+2024,T0007,Punjab Kings,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0007,Punjab Kings,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2024,T0007,Punjab Kings,BAT_MO,0,0,Covered,False,0,0,False,False,False
+2024,T0007,Punjab Kings,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2024,T0007,Punjab Kings,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0007,Punjab Kings,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2024,T0007,Punjab Kings,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0007,Punjab Kings,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0007,Punjab Kings,BAT_PP,3,1,Thin,False,1,0,False,False,False
+2024,T0008,Sunrisers Hyderabad,BAT_FN,6,2,Thin,False,1,1,False,False,False
+2024,T0008,Sunrisers Hyderabad,AR_BT,0,1,Overloaded,False,0,1,True,True,False
+2024,T0008,Sunrisers Hyderabad,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0008,Sunrisers Hyderabad,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2024,T0008,Sunrisers Hyderabad,BAT_MO,0,2,Overloaded,False,1,1,False,False,False
+2024,T0008,Sunrisers Hyderabad,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2024,T0008,Sunrisers Hyderabad,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0008,Sunrisers Hyderabad,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2024,T0008,Sunrisers Hyderabad,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0008,Sunrisers Hyderabad,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0008,Sunrisers Hyderabad,BAT_PP,3,1,Thin,False,1,0,False,False,False
+2024,T0009,Gujarat Titans,BAT_FN,6,3,Thin,False,2,1,False,False,False
+2024,T0009,Gujarat Titans,AR_BT,0,0,Covered,False,0,0,False,False,False
+2024,T0009,Gujarat Titans,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0009,Gujarat Titans,BAT_AN,1,1,Covered,True,1,0,False,False,False
+2024,T0009,Gujarat Titans,BAT_MO,0,1,Overloaded,False,1,0,False,False,False
+2024,T0009,Gujarat Titans,BOWL_MO,1,0,Missing,False,0,0,False,False,True
+2024,T0009,Gujarat Titans,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0009,Gujarat Titans,BOWL_PP,1,0,Missing,False,0,0,False,False,True
+2024,T0009,Gujarat Titans,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0009,Gujarat Titans,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0009,Gujarat Titans,BAT_PP,3,1,Thin,False,1,0,False,False,False
+2024,T0010,Lucknow Super Giants,BAT_FN,6,2,Thin,False,2,0,False,False,False
+2024,T0010,Lucknow Super Giants,AR_BT,0,0,Covered,False,0,0,False,False,False
+2024,T0010,Lucknow Super Giants,AR_G,0,0,Covered,False,0,0,False,False,False
+2024,T0010,Lucknow Super Giants,BAT_AN,1,0,Missing,False,0,0,False,False,True
+2024,T0010,Lucknow Super Giants,BAT_MO,0,1,Overloaded,False,0,1,True,True,False
+2024,T0010,Lucknow Super Giants,BOWL_MO,1,1,Covered,True,1,0,False,False,False
+2024,T0010,Lucknow Super Giants,Other,0,0,Covered,False,0,0,False,False,False
+2024,T0010,Lucknow Super Giants,BOWL_PP,1,1,Covered,True,1,0,False,False,False
+2024,T0010,Lucknow Super Giants,AR_B,0,0,Covered,False,0,0,False,False,False
+2024,T0010,Lucknow Super Giants,BOWL_DTH,0,0,Covered,False,0,0,False,False,False
+2024,T0010,Lucknow Super Giants,BAT_PP,3,0,Missing,False,0,0,False,False,True

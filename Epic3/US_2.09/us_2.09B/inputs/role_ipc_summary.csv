@@ -1,0 +1,10 @@
+primary_role,median_ipc,iqr_ipc,variance_ipc,extreme_ipc_rate,count,role_interpretation
+AR_B,90.9090909090909,99.16666666666669,6537.606450872361,0.4,5,High value but volatile; depends on auction context.
+AR_BT,12.307692307692308,7.49441512989635,5765.602681988104,0.14285714285714285,7,Consistently low value; tends to be overpaid.
+BAT_AN,13.181818181818182,25.647835497835498,4262.215629289869,0.13513513513513514,37,Consistently low value; tends to be overpaid.
+BAT_FN,17.880833333333335,59.78955494505493,13449.101102883898,0.13559322033898305,354,Inconsistent value; high risk with rare bargains.
+BAT_MO,15.07,28.71482456140351,6366.283064091798,0.07894736842105263,114,Consistently low value; tends to be overpaid.
+BAT_PP,18.895,32.32079831932773,9589.655342967062,0.08035714285714286,112,Consistently high value; stable return per crore.
+BOWL_MO,58.82352941176471,122.1198717948718,8967.18106317922,0.26666666666666666,15,High value but volatile; depends on auction context.
+BOWL_PP,35.00083333333333,89.88978383458647,6674.719721759778,0.21428571428571427,42,High value but volatile; depends on auction context.
+Low Sample,,,,0.0,0,Inconsistent value; high risk with rare bargains.

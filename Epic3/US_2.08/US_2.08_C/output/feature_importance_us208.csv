@@ -1,0 +1,18 @@
+feature,importance
+num__base_price,0.08648652
+num__role_impact_score,0.081317045
+cat__nationality_type_Overseas,0.07418409
+cat__primary_role_BAT_FN,0.07032978
+cat__primary_role_BOWL_PP,0.068630785
+cat__auction_type_mini,0.066162735
+cat__role_dependency_class_Balanced,0.060803905
+cat__role_dependency_class_Indian Dominated,0.05919806
+cat__primary_role_BAT_MO,0.058625203
+cat__nationality_type_Indian,0.057640098
+cat__primary_role_BAT_PP,0.057101328
+cat__role_dependency_class_Overseas Dominated,0.05594654
+cat__auction_type_mega,0.055555757
+cat__primary_role_BAT_AN,0.044567887
+cat__primary_role_AR_BT,0.043219436
+cat__primary_role_BOWL_MO,0.034172915
+cat__primary_role_AR_B,0.026058042

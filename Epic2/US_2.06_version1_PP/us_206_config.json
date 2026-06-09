@@ -1,0 +1,140 @@
+{
+    "settings": {
+        "confidence_penalty_factor": 0.85
+    },
+    "files": {
+        "input_batting": "player_role_adjusted_batting_metrics.csv",
+        "input_bowling": "player_role_adjusted_bowling_metrics.csv",
+        "output_scores": "player_impact_scores.csv",
+        "output_breakdown": "impact_score_breakdown.csv"
+    },
+    "roles": {
+        "BAT_PP": {
+            "metrics": {
+                "strike_rate_adjusted": 0.40,
+                "boundary_percentage_adjusted": 0.40,
+                "average_adjusted": 0.20
+            }
+        },
+        "BAT_ANC": {
+            "metrics": {
+                "average_adjusted": 0.40,
+                "strike_rate_adjusted": 0.30,
+                "boundary_percentage_adjusted": 0.30
+            }
+        },
+        "BAT_MO": {
+            "metrics": {
+                "strike_rate_adjusted": 0.35,
+                "average_adjusted": 0.35,
+                "boundary_percentage_adjusted": 0.30
+            }
+        },
+        "BAT_FN": {
+            "metrics": {
+                "strike_rate_adjusted": 0.50,
+                "boundary_percentage_adjusted": 0.40,
+                "average_adjusted": 0.10
+            }
+        },
+        "BAT_TL": {
+            "metrics": {
+                "strike_rate_adjusted": 0.50,
+                "boundary_percentage_adjusted": 0.30,
+                "average_adjusted": 0.20
+            }
+        },
+        "BAT_GEN": {
+            "metrics": {
+                "strike_rate_adjusted": 0.33,
+                "boundary_percentage_adjusted": 0.33,
+                "average_adjusted": 0.34
+            }
+        },
+        "BOWL_PP": {
+            "metrics": {
+                "wickets_per_over_adjusted": 0.45,
+                "economy_rate_adjusted": 0.45,
+                "extras_per_over_adjusted": 0.10
+            }
+        },
+        "BOWL_PP_SPL": {
+            "metrics": {
+                "wickets_per_over_adjusted": 0.50,
+                "economy_rate_adjusted": 0.40,
+                "extras_per_over_adjusted": 0.10
+            }
+        },
+        "BOWL_MO": {
+            "metrics": {
+                "wickets_per_over_adjusted": 0.50,
+                "economy_rate_adjusted": 0.40,
+                "extras_per_over_adjusted": 0.10
+            }
+        },
+        "BOWL_MO_SPL": {
+            "metrics": {
+                "wickets_per_over_adjusted": 0.50,
+                "economy_rate_adjusted": 0.40,
+                "extras_per_over_adjusted": 0.10
+            }
+        },
+        "BOWL_DO": {
+            "metrics": {
+                "economy_rate_adjusted": 0.50,
+                "wickets_per_over_adjusted": 0.40,
+                "extras_per_over_adjusted": 0.10
+            }
+        },
+        "BOWL_DO_SPL": {
+            "metrics": {
+                "economy_rate_adjusted": 0.50,
+                "wickets_per_over_adjusted": 0.40,
+                "extras_per_over_adjusted": 0.10
+            }
+        },
+        "BOWL_GEN": {
+            "metrics": {
+                "economy_rate_adjusted": 0.40,
+                "wickets_per_over_adjusted": 0.40,
+                "extras_per_over_adjusted": 0.20
+            }
+        },
+        "ALL_G": {
+            "metrics": {
+                "strike_rate_adjusted": 0.25,
+                "average_adjusted": 0.15,
+                "economy_rate_adjusted": 0.25,
+                "wickets_per_over_adjusted": 0.25,
+                "extras_per_over_adjusted": 0.10
+            }
+        },
+        "ALL_GEN": {
+            "metrics": {
+                "strike_rate_adjusted": 0.25,
+                "average_adjusted": 0.15,
+                "economy_rate_adjusted": 0.25,
+                "wickets_per_over_adjusted": 0.25,
+                "extras_per_over_adjusted": 0.10
+            }
+        },
+        "ALL_B": {
+            "metrics": {
+                "economy_rate_adjusted": 0.30,
+                "wickets_per_over_adjusted": 0.25,
+                "strike_rate_adjusted": 0.25,
+                "average_adjusted": 0.10,
+                "extras_per_over_adjusted": 0.10
+            }
+        },
+        "ALL_BT": {
+            "metrics": {
+                "strike_rate_adjusted": 0.30,
+                "average_adjusted": 0.25,
+                "economy_rate_adjusted": 0.20,
+                "wickets_per_over_adjusted": 0.15,
+                "extras_per_over_adjusted": 0.10
+            }
+        }
+    }
+}

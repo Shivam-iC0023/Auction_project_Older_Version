@@ -1,0 +1,1267 @@
+﻿Season,Season_id,auction_type,Player_Name,player_id,player_tag,Nationality,IPL Matches,Capped / Uncapped,Last_team,Last_team_id,Purchased_team,team_tag,Purchased_team_id,Base_Price,Auctioned_Price,IPL Team(s)
+2014,SN0007,mega,Faf du Plessis,P0286,,South Africa,13,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,15000000,47500000,Chennai Super Kings
+2014,SN0007,mega,Brendon McCullum,P0127,,New Zealand,48,Capped,Kolkata Knight Riders,T0003,Chennai Super Kings,,T0001,20000000,32500000,Kochi Tuskers Kerala / Kolkata Knight Riders
+2014,SN0007,mega,Dwayne Smith,P0071,,Barbados,35,Capped,Mumbai Indians,T0002,Chennai Super Kings,,T0001,15000000,45000000,Deccan Chargers / Mumbai Indians
+2014,SN0007,mega,Ashish Nehra,P0062,,India,54,Capped,Delhi Capitals,T0006,Chennai Super Kings,,T0001,20000000,20000000,Delhi Daredevils / Mumbai Indians / Pune Warriors India
+2014,SN0007,mega,Mohit Sharma,P0509,,India,15,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,10000000,20000000,Chennai Super Kings
+2014,SN0007,mega,Samuel Badree,P0656,,Trinidad and Tobago,1,Capped,Rajasthan Royals,T0005,Chennai Super Kings,,T0001,3000000,3000000,Rajasthan Royals
+2014,SN0007,mega,Ben Hilfenhaus,P0289,,Australia,9,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,10000000,10000000,Chennai Super Kings
+2014,SN0007,mega,Matt Henry,P0694,LAT,New Zealand,0,Capped, ,,Chennai Super Kings,,T0001,3000000,3000000,
+2014,SN0007,mega,Baba Aparajith,P0661,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,1000000,1000000,
+2014,SN0007,mega,Mithun Manhas,P0113,,India,43,Uncapped,Pune Warriors India,T0014,Chennai Super Kings,,T0001,3000000,3000000,Delhi Daredevils / Pune Warriors India
+2014,SN0007,mega,Ishwar Pandey,P0651,,India,2,Uncapped,Pune Warriors India,T0014,Chennai Super Kings,,T0001,1000000,15000000,Pune Warriors India
+2014,SN0007,mega,Pawan Negi,P0329,,India,9,Uncapped,Delhi Capitals,T0006,Chennai Super Kings,,T0001,1000000,1000000,Delhi Daredevils
+2014,SN0007,mega,Vijay Shankar,P0479,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,1000000,1000000,
+2014,SN0007,mega,Ronit More,P0665,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,1000000,1000000,
+2014,SN0007,mega,John Hastings,P0695,,Australia,0,Capped,Kochi Tuskers Kerala,T0013,Chennai Super Kings,REC,T0001,5000000,5000000,Kochi Tuskers Kerala
+2014,SN0007,mega,Quinton de Kock,P0402,,South Africa,3,Capped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,10000000,35000000,Sunrisers Hyderabad
+2014,SN0007,mega,Mohammed Shami,P0443,,India,3,Capped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,10000000,42500000,Kolkata Knight Riders
+2014,SN0007,mega,Kevin Pietersen,P0208,,England,21,Capped,Delhi Capitals,T0006,Delhi Capitals,,T0006,20000000,90000000,Deccan Chargers / Delhi Daredevils / Royal Challengers Bangalore
+2014,SN0007,mega,Murali Vijay,P0178,,India,64,Capped,Chennai Super Kings,T0001,Delhi Capitals,,T0006,20000000,50000000,Chennai Super Kings
+2014,SN0007,mega,Dinesh Karthik,P0006,,India,92,Capped,Mumbai Indians,T0002,Delhi Capitals,,T0006,20000000,125000000,Delhi Daredevils / Kings XI Punjab / Mumbai Indians
+2014,SN0007,mega,Jean Paul Duminy,P0172,,South Africa,39,Capped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,10000000,22000000,Deccan Chargers / Mumbai Indians / Sunrisers Hyderabad
+2014,SN0007,mega,Ross Taylor,P0153,,New Zealand,51,Capped,Pune Warriors India,T0014,Delhi Capitals,,T0006,20000000,20000000,Royal Challengers Bangalore / Rajasthan Royals / Delhi Daredevils / Pune Warriors India
+2014,SN0007,mega,Manoj Kr Tiwary,P0008,,India,65,Capped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,20000000,28000000,Delhi Daredevils / Kolkata Knight Riders
+2014,SN0007,mega,Rahul Sharma,P0253,,India,42,Capped,Pune Warriors India,T0014,Delhi Capitals,,T0006,5000000,19000000,Deccan Chargers / Pune Warriors India
+2014,SN0007,mega,Saurabh Tiwary,P0148,,India,63,Capped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,5000000,7000000,Mumbai Indians / Royal Challengers Bangalore
+2014,SN0007,mega,Laxmi Ratan Shukla,P0091,,India,42,Capped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,5000000,15000000,Kolkata Knight Riders
+2014,SN0007,mega,Nathan Coulter Nile,P0647,,Australia,1,Capped,Mumbai Indians,T0002,Delhi Capitals,,T0006,10000000,42500000,Mumbai Indians
+2014,SN0007,mega,Jaydev Unadkat,P0269,,India,24,Capped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,10000000,28000000,Kolkata Knight Riders / Royal Challengers Bangalore
+2014,SN0007,mega,James Neesham,P0690,,New Zealand,0,Capped, ,,Delhi Capitals,,T0006,3000000,10000000,
+2014,SN0007,mega,Mayank Agarwal,P0366,,India,29,Uncapped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,1000000,16000000,Royal Challengers Bangalore
+2014,SN0007,mega,Siddarth Kaul,P0129,,India,6,Uncapped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,2000000,4500000,Delhi Daredevils / Kolkata Knight Riders
+2014,SN0007,mega,Rahul Shukla,P0305,,India,4,Uncapped,Rajasthan Royals,T0005,Delhi Capitals,,T0006,2000000,4000000,Mumbai Indians / Rajasthan Royals
+2014,SN0007,mega,Wayne Parnell,P0337,,South Africa,18,Capped,Pune Warriors India,T0014,Delhi Capitals,REC,T0006,10000000,10000000,Delhi Daredevils / Pune Warriors India
+2014,SN0007,mega,Jayant Yadav,P0567,,India,0,Uncapped, ,,Delhi Capitals,REC,T0006,1000000,1000000,
+2014,SN0007,mega,HS Sharath,P0693,LAT,India,0,Uncapped, ,,Delhi Capitals,REC,T0006,1000000,1000000,
+2014,SN0007,mega,Milind Kumar,P0692,,India,0,Uncapped, ,,Delhi Capitals,REC,T0006,1000000,1000000,
+2014,SN0007,mega,Kedar Jadhav,P0259,,India,23,Uncapped,Delhi Capitals,T0006,Delhi Capitals,RTM,T0006,3000000,20000000,Delhi Daredevils / Kochi Tuskers Kerala
+2014,SN0007,mega,Shahbaz Nadeem,P0309,,India,29,Uncapped,Delhi Capitals,T0006,Delhi Capitals,RTM,T0006,3000000,8500000,Delhi Daredevils
+2014,SN0007,mega,Mitchell Johnson,P0297,,Australia,17,Capped,Mumbai Indians,T0002,Punjab Kings,,T0007,20000000,65000000,Mumbai Indians
+2014,SN0007,mega,Virender Sehwag,P0010,,India,79,Capped,Delhi Capitals,T0006,Punjab Kings,,T0007,20000000,32000000,Delhi Daredevils
+2014,SN0007,mega,George Bailey,P0197,,Australia,4,Capped,Chennai Super Kings,T0001,Punjab Kings,,T0007,20000000,32500000,Chennai Super Kings
+2014,SN0007,mega,Shaun Marsh,P0044,,Australia,50,Capped,Punjab Kings,T0007,Punjab Kings,,T0007,20000000,22000000,Kings XI Punjab
+2014,SN0007,mega,Cheteshwar Pujara,P0246,,India,24,Capped,Royal Challengers Bengaluru,T0004,Punjab Kings,,T0007,15000000,19000000,Kolkata Knight Riders / Royal Challengers Bangalore
+2014,SN0007,mega,Wriddhiman Saha,P0090,,India,47,Capped,Chennai Super Kings,T0001,Punjab Kings,,T0007,10000000,22000000,Kolkata Knight Riders / Chennai Super Kings
+2014,SN0007,mega,Thisara Perera,P0260,,Sri Lanka,23,Capped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,5000000,16000000,Chennai Super Kings / Kochi Tuskers Kerala / Mumbai Indians / Sunrisers Hyderabad
+2014,SN0007,mega,Glenn Maxwell,P0308,,Australia,5,Capped,Mumbai Indians,T0002,Punjab Kings,,T0007,10000000,60000000,Delhi Daredevils / Mumbai Indians
+2014,SN0007,mega,Lakshmipathy Balaji,P0023,,India,64,Capped,Kolkata Knight Riders,T0003,Punjab Kings,,T0007,5000000,18000000,Chennai Super Kings / Kolkata Knight Riders
+2014,SN0007,mega,Gurkeerat Singh,P0399,,India,16,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,2000000,13000000,Kings XI Punjab
+2014,SN0007,mega,Rishi Dhawan,P0645,,India,6,Uncapped,Mumbai Indians,T0002,Punjab Kings,,T0007,2000000,30000000,Kings XI Punjab / Mumbai Indians
+2014,SN0007,mega,Mandeep Singh,P0257,,India,41,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,3000000,8000000,Kolkata Knight Riders / Kings XI Punjab
+2014,SN0007,mega,Sandeep Sharma,P0450,,India,4,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,3000000,8500000,Kings XI Punjab
+2014,SN0007,mega,Anureet Singh,P0210,,India,3,Uncapped,Kolkata Knight Riders,T0003,Punjab Kings,,T0007,2000000,2000000,Kolkata Knight Riders
+2014,SN0007,mega,Akshar Patel,P0504,,India,0,Uncapped,Mumbai Indians,T0002,Punjab Kings,,T0007,2000000,7500000,Mumbai Indians
+2014,SN0007,mega,Beuran Hendricks,P0696,,South Africa,0,Uncapped, ,,Punjab Kings,,T0007,3000000,18000000,
+2014,SN0007,mega,Parvinder Awana,P0365,,India,26,Capped,Punjab Kings,T0007,Punjab Kings,RTM,T0007,5000000,6500000,Delhi Daredevils / Kings XI Punjab
+2014,SN0007,mega,Murali Kartik,P0122,,India,54,Capped,Royal Challengers Bengaluru,T0004,Punjab Kings,REC,T0007,10000000,10000000,Kolkata Knight Riders / Pune Warriors India / Royal Challengers Bangalore
+2014,SN0007,mega,Shivam Sharma,P0698,LAT,India,0,Uncapped, ,,Punjab Kings,REC,T0007,1000000,1000000,
+2014,SN0007,mega,Shardul Thakur,P0515,,India,0,Uncapped, ,,Punjab Kings,REC,T0007,1000000,2000000,
+2014,SN0007,mega,Karanveer Singh,P0697,,India,0,Uncapped, ,,Punjab Kings,REC,T0007,1000000,1000000,
+2014,SN0007,mega,Jacques Kallis,P0104,,South Africa,90,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,20000000,55000000,Royal Challengers Bangalore / Kolkata Knight Riders
+2014,SN0007,mega,Robin Uthappa,P0067,,India,91,Capped,Pune Warriors India,T0014,Kolkata Knight Riders,,T0003,20000000,50000000,Mumbai Indians / Pune Warriors India / Royal Challengers Bangalore
+2014,SN0007,mega,Shakib Al Hasan,P0317,,Bangladesh,15,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,10000000,28000000,Kolkata Knight Riders
+2014,SN0007,mega,Yusuf Pathan,P0015,,India,91,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,20000000,32500000,Kolkata Knight Riders / Rajasthan Royals
+2014,SN0007,mega,Morne Morkel,P0188,,South Africa,41,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,15000000,28000000,Rajasthan Royals / Delhi Daredevils
+2014,SN0007,mega,Ranganath Vinay Kumar,P0051,,India,77,Capped,Royal Challengers Bengaluru,T0004,Kolkata Knight Riders,,T0003,15000000,28000000,Kochi Tuskers Kerala / Royal Challengers Bangalore
+2014,SN0007,mega,Umesh Yadav,P0233,,India,47,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,10000000,26000000,Delhi Daredevils
+2014,SN0007,mega,Piyush Chawla,P0034,,India,87,Capped,Punjab Kings,T0007,Kolkata Knight Riders,,T0003,5000000,42500000,Kings XI Punjab
+2014,SN0007,mega,Manish Pandey,P0064,,India,48,Uncapped,Pune Warriors India,T0014,Kolkata Knight Riders,,T0003,2000000,17000000,Mumbai Indians / Royal Challengers Bangalore / Pune Warriors India
+2014,SN0007,mega,Suryakumar Yadav,P0302,,India,1,Uncapped,Mumbai Indians,T0002,Kolkata Knight Riders,,T0003,2000000,7000000,Mumbai Indians
+2014,SN0007,mega,Manvinder Bisla,P0239,,India,36,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,3000000,6000000,Deccan Chargers / Kings XI Punjab / Kolkata Knight Riders
+2014,SN0007,mega,Ryan Ten Doeschate,P0313,,Netherlands,13,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,10000000,10000000,Kolkata Knight Riders
+2014,SN0007,mega,Kuldeep Yadav,P0508,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,1000000,4000000,Mumbai Indians
+2014,SN0007,mega,Veer Pratap Singh,P0391,,India,9,Uncapped,Sunrisers Hyderabad,T0008,Kolkata Knight Riders,,T0003,2000000,4000000,Deccan Chargers / Sunrisers Hyderabad
+2014,SN0007,mega,Andre Russell,P0332,,Jamaica,7,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,REC,T0003,5000000,6000000,Delhi Daredevils
+2014,SN0007,mega,Chris Lynn,P0388,,Australia,1,Capped,Sunrisers Hyderabad,T0008,Kolkata Knight Riders,REC,T0003,5000000,13000000,Deccan Chargers / Sunrisers Hyderabad
+2014,SN0007,mega,Patrick Cummins,P0441,,Australia,0,Capped, ,,Kolkata Knight Riders,REC,T0003,10000000,10000000,
+2014,SN0007,mega,Debabrata Das,P0092,,India,31,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,REC,T0003,2000000,2000000,Kolkata Knight Riders
+2014,SN0007,mega,Sayan Sekhar Mondal,P0689,,India,0,Uncapped, ,,Kolkata Knight Riders,REC,T0003,1000000,1000000,
+2014,SN0007,mega,Michael Hussey,P0159,,Australia,46,Capped,Chennai Super Kings,T0001,Mumbai Indians,,T0002,20000000,50000000,Chennai Super Kings
+2014,SN0007,mega,Zaheer Khan,P0136,,India,64,Capped,Royal Challengers Bengaluru,T0004,Mumbai Indians,,T0002,10000000,26000000,Mumbai Indians / Royal Challengers Bangalore
+2014,SN0007,mega,Corey Anderson,P0686,,New Zealand,0,Capped, ,,Mumbai Indians,,T0002,10000000,45000000,
+2014,SN0007,mega,Josh Hazlewood,P0618,,Australia,0,Capped, ,,Mumbai Indians,,T0002,5000000,5000000,
+2014,SN0007,mega,CM Gautam,P0369,,India,3,Uncapped,Delhi Capitals,T0006,Mumbai Indians,,T0002,2000000,2000000,Delhi Daredevils / Royal Challengers Bangalore
+2014,SN0007,mega,Sushant Marathe,P0299,,India,0,Uncapped, ,,Mumbai Indians,,T0002,1000000,1000000,
+2014,SN0007,mega,Aditya Tare,P0251,,India,12,Uncapped,Mumbai Indians,T0002,Mumbai Indians,,T0002,2000000,16000000,Mumbai Indians
+2014,SN0007,mega,Jasprit Bumrah,P0494,,India,2,Uncapped,Mumbai Indians,T0002,Mumbai Indians,,T0002,2000000,12000000,Mumbai Indians
+2014,SN0007,mega,Shreyas Gopal,P0489,,India,0,Uncapped, ,,Mumbai Indians,,T0002,1000000,1000000,
+2014,SN0007,mega,Jalaj Saxena,P0644,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,9000000,
+2014,SN0007,mega,Pawan Suyal,P0301,,India,1,Uncapped,Mumbai Indians,T0002,Mumbai Indians,,T0002,1000000,1000000,Mumbai Indians
+2014,SN0007,mega,Pragyan Ojha,P0077,,India,79,Capped,Mumbai Indians,T0002,Mumbai Indians,RTM,T0002,20000000,32500000,Deccan Chargers / Mumbai Indians
+2014,SN0007,mega,Marchant de Lange,P0307,,South Africa,3,Capped,Kolkata Knight Riders,T0003,Mumbai Indians,REC,T0002,3000000,3000000,Kolkata Knight Riders
+2014,SN0007,mega,Krishmar Santokie,P0687,,Jamaica,0,Capped, ,,Mumbai Indians,REC,T0002,3000000,3000000,
+2014,SN0007,mega,Ben Dunk,P0688,,Australia,0,Uncapped, ,,Mumbai Indians,REC,T0002,2000000,2000000,
+2014,SN0007,mega,Apoorv Vijay Wankhade,P0306,,India,0,Uncapped, ,,Mumbai Indians,REC,T0002,1000000,1000000,
+2014,SN0007,mega,Brad Hodge,P0124,,Australia,62,Capped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,20000000,24000000,Kochi Tuskers Kerala / Kolkata Knight Riders / Rajasthan Royals
+2014,SN0007,mega,Steve Smith,P0335,,Australia,22,Capped,Pune Warriors India,T0014,Rajasthan Royals,,T0005,20000000,40000000,Kochi Tuskers Kerala / Royal Challengers Bangalore / Pune Warriors India
+2014,SN0007,mega,Abhishek Nayar,P0066,,India,55,Capped,Pune Warriors India,T0014,Rajasthan Royals,,T0005,3000000,10000000,Mumbai Indians / Kings XI Punjab / Pune Warriors India
+2014,SN0007,mega,Ben Cutting,P0702,,Australia,0,Capped,Punjab Kings,T0007,Rajasthan Royals,,T0005,5000000,8000000,Kings XI Punjab
+2014,SN0007,mega,Kane Richardson,P0653,,Australia,3,Capped,Pune Warriors India,T0014,Rajasthan Royals,,T0005,10000000,10000000,Pune Warriors India
+2014,SN0007,mega,Tim Southee,P0703,,New Zealand,5,Capped,Chennai Super Kings,T0001,Rajasthan Royals,,T0005,5000000,12000000,Chennai Super Kings
+2014,SN0007,mega,Unmukt Chand,P0322,,India,13,Uncapped,Delhi Capitals,T0006,Rajasthan Royals,,T0005,3000000,6500000,Delhi Daredevils
+2014,SN0007,mega,Ankush Bains,P0704,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,1000000,1000000,
+2014,SN0007,mega,Iqbal Abdullah,P0123,,India,33,Uncapped,Kolkata Knight Riders,T0003,Rajasthan Royals,,T0005,3000000,6500000,Kolkata Knight Riders
+2014,SN0007,mega,Rajat Bhatia,P0118,,India,68,Uncapped,Kolkata Knight Riders,T0003,Rajasthan Royals,,T0005,3000000,17000000,Delhi Daredevils / Kolkata Knight Riders
+2014,SN0007,mega,Kevon Cooper,P0349,,Trinidad and Tobago,20,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,3000000,3000000,Rajasthan Royals
+2014,SN0007,mega,Dhawal Kulkarni,P0063,,India,33,Uncapped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,3000000,11000000,Mumbai Indians
+2014,SN0007,mega,Karun Nair,P0375,,India,2,Uncapped,Royal Challengers Bengaluru,T0004,Rajasthan Royals,,T0005,1000000,7500000,Royal Challengers Bangalore
+2014,SN0007,mega,Dishant Yagnik,P0355,,India,24,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,3000000,3000000,Rajasthan Royals
+2014,SN0007,mega,Vikramjeet Malik,P0201,,India,12,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,2000000,2000000,Kings XI Punjab / Rajasthan Royals
+2014,SN0007,mega,Ankit Nagendra Sharma,P0380,,India,10,Uncapped,Sunrisers Hyderabad,T0008,Rajasthan Royals,REC,T0005,1000000,1000000,Deccan Chargers / Sunrisers Hyderabad
+2014,SN0007,mega,Rahul Tewatia,P0547,,India,0,Uncapped, ,,Rajasthan Royals,REC,T0005,1000000,1000000,
+2014,SN0007,mega,Amit Mishra,P0002,,India,0,Uncapped, ,,Rajasthan Royals,REC,T0005,1000000,1000000,
+2014,SN0007,mega,Deepak Hooda,P0469,LAT,India,0,Uncapped, ,,Rajasthan Royals,REC,T0005,1000000,4000000,
+2014,SN0007,mega,Pravin Tambe,P0542,,India,3,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,RTM,T0005,1000000,1000000,Rajasthan Royals
+2014,SN0007,mega,Yuvraj Singh,P0041,,India,70,Capped,Pune Warriors India,T0014,Royal Challengers Bengaluru,,T0004,20000000,140000000,Kings XI Punjab / Pune Warriors India
+2014,SN0007,mega,Parthiv Patel,P0033,,India,67,Capped,Sunrisers Hyderabad,T0008,Royal Challengers Bengaluru,,T0004,10000000,27500000,Chennai Super Kings / Deccan Chargers / Kochi Tuskers Kerala / Sunrisers Hyderabad
+2014,SN0007,mega,Albie Morkel,P0024,,South Africa,78,Capped,Chennai Super Kings,T0001,Royal Challengers Bengaluru,,T0004,15000000,24000000,Chennai Super Kings
+2014,SN0007,mega,Ashok Dinda,P0094,,India,55,Capped,Pune Warriors India,T0014,Royal Challengers Bengaluru,,T0004,10000000,15000000,Delhi Daredevils / Kolkata Knight Riders / Pune Warriors India
+2014,SN0007,mega,Ravi Rampaul,P0642,,Trinidad and Tobago,10,Capped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,5000000,9000000,Royal Challengers Bangalore
+2014,SN0007,mega,Mitchell Starc,P0507,,Australia,0,Capped, ,,Royal Challengers Bengaluru,,T0004,20000000,50000000,
+2014,SN0007,mega,Muttiah Muralitharan,P0026,,Sri Lanka,61,Capped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,10000000,10000000,Chennai Super Kings / Kochi Tuskers Kerala / Royal Challengers Bangalore
+2014,SN0007,mega,Nic Maddinson,P0691,,Australia,0,Capped, ,,Royal Challengers Bengaluru,,T0004,5000000,5000000,
+2014,SN0007,mega,Varun Aaron,P0318,,India,12,Capped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,15000000,20000000,Delhi Daredevils / Kolkata Knight Riders
+2014,SN0007,mega,Vijay Zol,P0374,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,3000000,3000000,
+2014,SN0007,mega,Abu Nechim Ahmed,P0271,,India,10,Uncapped,Mumbai Indians,T0002,Royal Challengers Bengaluru,,T0004,3000000,3000000,Mumbai Indians
+2014,SN0007,mega,Shadab Jakati,P0169,,India,50,Uncapped,Chennai Super Kings,T0001,Royal Challengers Bengaluru,,T0004,2000000,2000000,Chennai Super Kings
+2014,SN0007,mega,Yuzvendra Chahal,P0295,,India,1,Uncapped,Mumbai Indians,T0002,Royal Challengers Bengaluru,,T0004,1000000,1000000,Mumbai Indians
+2014,SN0007,mega,Sandeep Warrier,P0641,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,1000000,1000000,
+2014,SN0007,mega,Yogesh Takawale,P0070,,India,11,Uncapped,Mumbai Indians,T0002,Royal Challengers Bengaluru,REC,T0004,1000000,1000000,Mumbai Indians
+2014,SN0007,mega,Sachin Rana,P0342,,India,2,Uncapped,Sunrisers Hyderabad,T0008,Royal Challengers Bengaluru,REC,T0004,2000000,2000000,Kolkata Knight Riders / Pune Warriors India / Sunrisers Hyderabad
+2014,SN0007,mega,Tanmay Mishra,P0389,,India,1,Uncapped, ,,Royal Challengers Bengaluru,REC,T0004,1000000,1000000,Deccan Chargers
+2014,SN0007,mega,Harshal Patel,P0367,,India,12,Uncapped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,RTM,T0004,3000000,4000000,Mumbai Indians / Royal Challengers Bangalore
+2014,SN0007,mega,David Warner,P0182,,Australia,55,Capped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,15000000,55000000,Delhi Daredevils
+2014,SN0007,mega,Amit Mishra,P0002,,India,76,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,20000000,47500000,Deccan Chargers / Delhi Daredevils / Sunrisers Hyderabad
+2014,SN0007,mega,Darren Sammy,P0649,,Saint Lucia,10,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,10000000,35000000,Sunrisers Hyderabad
+2014,SN0007,mega,Aaron Finch,P0280,,Australia,23,Capped,Pune Warriors India,T0014,Sunrisers Hyderabad,,T0008,10000000,40000000,Rajasthan Royals / Delhi Daredevils / Pune Warriors India
+2014,SN0007,mega,Naman Ojha,P0175,,India,56,Capped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,5000000,5000000,Delhi Daredevils / Rajasthan Royals
+2014,SN0007,mega,Irfan Pathan,P0036,,India,88,Capped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,15000000,24000000,Delhi Daredevils / Kings XI Punjab
+2014,SN0007,mega,Bhuvneshwar Kumar,P0336,,India,31,Capped,Pune Warriors India,T0014,Sunrisers Hyderabad,,T0008,15000000,42500000,Royal Challengers Bangalore / Pune Warriors India
+2014,SN0007,mega,Ishant Sharma,P0087,,India,59,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,15000000,42500000,Deccan Chargers / Kolkata Knight Riders / Sunrisers Hyderabad
+2014,SN0007,mega,Brendan Taylor,P0699,,Zimbabwe,0,Capped, ,,Sunrisers Hyderabad,,T0008,3000000,3000000,
+2014,SN0007,mega,Moises Henriques,P0191,,Australia,15,Capped,Royal Challengers Bengaluru,T0004,Sunrisers Hyderabad,,T0008,10000000,10000000,Kolkata Knight Riders / Delhi Daredevils / Mumbai Indians/ Royal Challengers Bangalore
+2014,SN0007,mega,Yalaka Venugopal Rao,P0080,,India,58,Capped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,3000000,5500000,Deccan Chargers / Delhi Daredevils
+2014,SN0007,mega,Jason Holder,P0664,,Barbados,6,Capped,Chennai Super Kings,T0001,Sunrisers Hyderabad,,T0008,5000000,7500000,Chennai Super Kings
+2014,SN0007,mega,Srikkanth Anirudha,P0149,,India,19,Uncapped,Chennai Super Kings,T0001,Sunrisers Hyderabad,,T0008,2000000,2000000,Chennai Super Kings
+2014,SN0007,mega,Manprit Juneja,P0327,,India,7,Uncapped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,1000000,1000000,Delhi Daredevils
+2014,SN0007,mega,KL Rahul,P0602,,India,5,Uncapped,Royal Challengers Bengaluru,T0004,Sunrisers Hyderabad,,T0008,1000000,10000000,Royal Challengers Bangalore
+2014,SN0007,mega,Parvez Rasool,P0654,,India,2,Uncapped,Pune Warriors India,T0014,Sunrisers Hyderabad,,T0008,2000000,9500000,Pune Warriors India
+2014,SN0007,mega,Prasanth Parameswaran,P0400,,India,8,Uncapped,Royal Challengers Bengaluru,T0004,Sunrisers Hyderabad,,T0008,3000000,3000000,Kochi Tuskers Kerala / Royal Challengers Bangalore
+2014,SN0007,mega,Karn Sharma,P0219,,India,14,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,3000000,37500000,Royal Challengers Bangalore / Sunrisers Hyderabad
+2014,SN0007,mega,Amit Paunikar,P0354,,India,5,Uncapped,Rajasthan Royals,T0005,Sunrisers Hyderabad,,T0008,2000000,2000000,Rajasthan Royals
+2014,SN0007,mega,Ashish Reddy,P0382,,India,21,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,REC,T0008,2000000,2000000,Deccan Chargers / Sunrisers Hyderabad
+2014,SN0007,mega,Ricky Bhui,P0700,,India,0,Uncapped, ,,Sunrisers Hyderabad,REC,T0008,1000000,1000000,
+2014,SN0007,mega,Chama Milind,P0701,,India,0,Uncapped, ,,Sunrisers Hyderabad,REC,T0008,1000000,1000000,
+2015,SN0008,mini,Michael Hussey,P0159,,Australia,55,Capped,Mumbai Indians,T0002,Chennai Super Kings,,T0001,15000000,15000000,Chennai Super Kings / Mumbai Indians
+2015,SN0008,mini,Irfan Pathan,P0036,,India,98,Capped,Sunrisers Hyderabad,T0008,Chennai Super Kings,,T0001,15000000,15000000,Delhi Daredevils / Kings XI Punjab / Sunrisers Hyderabad
+2015,SN0008,mini,Rahul Sharma,P0253,,India,44,Capped,Delhi Capitals,T0006,Chennai Super Kings,,T0001,3000000,3000000,Deccan Chargers / Pune Warriors India / Delhi Daredevils
+2015,SN0008,mini,Kyle Abbott,P0715,,South Africa,0,Capped, ,,Chennai Super Kings,,T0001,3000000,3000000,Kings XI Punjab
+2015,SN0008,mini,Andrew Tye,P0726,,Australia,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2015,SN0008,mini,Pratyush Singh,P0716,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,1000000,1000000,
+2015,SN0008,mini,Ankush Bains,P0704,,India,0,Uncapped,Rajasthan Royals,T0005,Chennai Super Kings,,T0001,1000000,1000000,Rajasthan Royals
+2015,SN0008,mini,Eklavya Dwivedi,P0338,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,1000000,1000000,Pune Warriors India
+2015,SN0008,mini,Yuvraj Singh,P0041,,India,84,Capped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,20000000,160000000,Kings XI Punjab / Pune Warriors India / Royal Challengers Bangalore
+2015,SN0008,mini,Angelo Mathews,P0186,,Sri Lanka,35,Capped, ,,Delhi Capitals,,T0006,15000000,75000000,Pune Warriors India / Kolkata Knight Riders
+2015,SN0008,mini,Zaheer Khan,P0136,,India,70,Capped,Mumbai Indians,T0002,Delhi Capitals,,T0006,10000000,40000000,Mumbai Indians / Royal Challengers Bangalore
+2015,SN0008,mini,Amit Mishra,P0002,,India,86,Capped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,1000000,35000000,Deccan Chargers / Delhi Daredevils / Sunrisers Hyderabad
+2015,SN0008,mini,Shreyas Iyer,P0555,,India,0,Uncapped, ,,Delhi Capitals,,T0006,1000000,26000000,
+2015,SN0008,mini,Gurinder Sandhu,P0717,,Australia,0,Capped, ,,Delhi Capitals,,T0006,3000000,17000000,
+2015,SN0008,mini,Jaydev Unadkat,P0269,,India,33,Capped,Delhi Capitals,T0006,Delhi Capitals,,T0006,5000000,11000000,Kolkata Knight Riders / Royal Challengers Bangalore / Delhi Daredevils
+2015,SN0008,mini,Domnic Joseph,P0714,,India,0,Uncapped, ,,Delhi Capitals,,T0006,1000000,7500000,
+2015,SN0008,mini,Albie Morkel,P0024,,South Africa,85,Capped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,3000000,3000000,Chennai Super Kings / Royal Challengers Bangalore
+2015,SN0008,mini,Marcus Stoinis,P0624,,Australia,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2500000,
+2015,SN0008,mini,CM Gautam,P0369,,India,12,Uncapped,Mumbai Indians,T0002,Delhi Capitals,,T0006,2000000,2000000,Delhi Daredevils / Royal Challengers Bangalore / Mumbai Indians
+2015,SN0008,mini,Srikar Bharat,P0718,,India,0,Uncapped, ,,Delhi Capitals,,T0006,1000000,1000000,
+2015,SN0008,mini,KK Jiyas,P0719,,India,0,Uncapped, ,,Delhi Capitals,,T0006,1000000,1000000,
+2015,SN0008,mini,Murali Vijay,P0178,,India,75,Capped,Delhi Capitals,T0006,Punjab Kings,,T0007,5000000,30000000,Chennai Super Kings / Delhi Daredevils
+2015,SN0008,mini,Nikhil Naik,P0720,,India,0,Uncapped, ,,Punjab Kings,,T0007,1000000,3000000,
+2015,SN0008,mini,Yogesh Golwalkar,P0721,,India,0,Uncapped, ,,Punjab Kings,,T0007,1000000,1000000,
+2015,SN0008,mini,KC Cariappa,P0708,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,1000000,24000000,
+2015,SN0008,mini,James Neesham,P0690,,New Zealand,4,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,3000000,5000000,Delhi Daredevils
+2015,SN0008,mini,Brad Hogg,P0356,,Australia,10,Capped, ,,Kolkata Knight Riders,,T0003,5000000,5000000,Rajasthan Royals
+2015,SN0008,mini,Aditya Garhwal,P0707,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,1000000,2500000,
+2015,SN0008,mini,Sheldon Jackson,P0685,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,1000000,1500000,Royal Challengers Bangalore
+2015,SN0008,mini,Sumit Narwal,P0261,,India,7,Uncapped, ,,Kolkata Knight Riders,,T0003,1000000,1000000,Rajasthan Royals
+2015,SN0008,mini,Vaibhav Rawal,P0709,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,1000000,1000000,
+2015,SN0008,mini,Aaron Finch,P0280,,Australia,36,Capped,Sunrisers Hyderabad,T0008,Mumbai Indians,,T0002,10000000,32000000,Rajasthan Royals / Delhi Daredevils / Pune Warriors India / Sunrisers Hyderabad
+2015,SN0008,mini,Pragyan Ojha,P0077,,India,91,Capped,Mumbai Indians,T0002,Mumbai Indians,,T0002,5000000,5000000,Deccan Chargers / Mumbai Indians
+2015,SN0008,mini,Abhimanyu Mithun,P0193,,India,16,Capped, ,,Mumbai Indians,,T0002,3000000,3000000,Royal Challengers Bangalore
+2015,SN0008,mini,Mitchell McClenaghan,P0710,,New Zealand,0,Capped, ,,Mumbai Indians,,T0002,3000000,3000000,
+2015,SN0008,mini,Aiden Blizzard,P0294,,Australia,7,Uncapped, ,,Mumbai Indians,,T0002,3000000,3000000,Mumbai Indians
+2015,SN0008,mini,Hardik Pandya,P0495,,India,0,Uncapped, ,,Mumbai Indians,,T0002,1000000,1000000,
+2015,SN0008,mini,Akshay Wakhare,P0711,,India,0,Uncapped, ,,Mumbai Indians,,T0002,1000000,1000000,
+2015,SN0008,mini,Nitish Rana,P0446,,India,0,Uncapped, ,,Mumbai Indians,,T0002,1000000,1000000,
+2015,SN0008,mini,Siddhesh Lad,P0712,,India,0,Uncapped, ,,Mumbai Indians,,T0002,1000000,1000000,
+2015,SN0008,mini,Jagadeesha Suchith,P0713,,India,0,Uncapped, ,,Mumbai Indians,,T0002,1000000,1000000,
+2015,SN0008,mini,Chris Morris,P0663,,South Africa,16,Capped, ,,Rajasthan Royals,,T0005,5000000,14000000,Chennai Super Kings
+2015,SN0008,mini,Rusty Theron,P0256,,South Africa,9,Capped, ,,Rajasthan Royals,,T0005,3000000,3000000,Deccan Chargers / Kings XI Punjab
+2015,SN0008,mini,Barinder Sran,P0723,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,1000000,1000000,
+2015,SN0008,mini,Dinesh Salunkhe,P0046,,India,6,Uncapped, ,,Rajasthan Royals,,T0005,1000000,1000000,Rajasthan Royals
+2015,SN0008,mini,Sagar Trivedi,P0724,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,1000000,1000000,
+2015,SN0008,mini,Pardeep Sahu,P0722,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,1000000,1000000,
+2015,SN0008,mini,Dinesh Karthik,P0006,,India,106,Capped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,20000000,105000000,Delhi Daredevils / Kings XI Punjab / Mumbai Indians
+2015,SN0008,mini,Darren Sammy,P0649,,Saint Lucia,20,Capped,Sunrisers Hyderabad,T0008,Royal Challengers Bengaluru,,T0004,10000000,28000000,Sunrisers Hyderabad
+2015,SN0008,mini,David Wiese,P0728,,South Africa,0,Capped, ,,Royal Challengers Bengaluru,,T0004,3000000,28000000,
+2015,SN0008,mini,Sean Abbott,P0727,,Australia,0,Capped, ,,Royal Challengers Bengaluru,,T0004,5000000,10000000,
+2015,SN0008,mini,Adam Milne,P0731,,New Zealand,0,Capped, ,,Royal Challengers Bengaluru,,T0004,3000000,7000000,
+2015,SN0008,mini,Sarfaraz Khan,P0729,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,1000000,5000000,
+2015,SN0008,mini,Subramaniam Badrinath,P0028,,India,95,Capped, ,,Royal Challengers Bengaluru,,T0004,3000000,3000000,Chennai Super Kings
+2015,SN0008,mini,Jalaj Saxena,P0644,,India,0,Uncapped,Mumbai Indians,T0002,Royal Challengers Bengaluru,,T0004,1000000,1000000,Mumbai Indians
+2015,SN0008,mini,Shishir Bhavane,P0730,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,1000000,1000000,
+2015,SN0008,mini,Trent Boult,P0608,,New Zealand,0,Capped, ,,Sunrisers Hyderabad,,T0008,5000000,38000000,
+2015,SN0008,mini,Praveen Kumar,P0055,,India,85,Capped,Mumbai Indians,T0002,Sunrisers Hyderabad,,T0008,5000000,22000000,Kings XI Punjab / Royal Challengers Bangalore / Mumbai Indians
+2015,SN0008,mini,Kevin Pietersen,P0208,,England,32,Capped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,20000000,20000000,Deccan Chargers / Delhi Daredevils / Royal Challengers Bangalore
+2015,SN0008,mini,Eoin Morgan,P0252,,England,32,Capped, ,,Sunrisers Hyderabad,,T0008,15000000,15000000,Royal Challengers Bangalore / Kolkata Knight Riders
+2015,SN0008,mini,Ravi Bopara,P0207,,England,15,Capped, ,,Sunrisers Hyderabad,,T0008,10000000,10000000,Kings XI Punjab
+2015,SN0008,mini,Kane Williamson,P0725,,New Zealand,0,Capped, ,,Sunrisers Hyderabad,,T0008,5000000,6000000,
+2015,SN0008,mini,Laxmi Ratan Shukla,P0091,,India,46,Capped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,3000000,3000000,Kolkata Knight Riders / Delhi Daredevils
+2015,SN0008,mini,Padmanabhan Prasanth,P0683,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,1000000,1000000,Kochi Tuskers Kerala
+2015,SN0008,mini,Hanuma Vihari,P0648,,India,17,Uncapped, ,,Sunrisers Hyderabad,,T0008,1000000,1000000,Sunrisers Hyderabad
+2015,SN0008,mini,Siddarth Kaul,P0129,,India,11,Uncapped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,1000000,1000000,Delhi Daredevils / Kolkata Knight Riders
+2016,SN0009,mini,Sanju Samson,P0315,,India,30,Uncapped,Rajasthan Royals,T0005,Delhi Capitals,,T0006,20000000,42000000,"RR, DD"
+2016,SN0009,mini,Chris Morris,P0663,,South Africa,24,Capped,Rajasthan Royals,T0005,Delhi Capitals,,T0006,5000000,70000000,"RR, DD, CSK"
+2016,SN0009,mini,Carlos Brathwaite,P0740,,West Indies,0,Capped,Debut,,Delhi Capitals,,T0006,3000000,42000000,"DD, SRH"
+2016,SN0009,mini,Karun Nair,P0375,,India,11,Uncapped,Rajasthan Royals,T0005,Delhi Capitals,,T0006,1000000,40000000,"RR, DD, KXIP"
+2016,SN0009,mini,Rishabh Pant,P0511,,India,0,Uncapped,Debut,,Delhi Capitals,,T0006,1000000,19000000,"DD, DC"
+2016,SN0009,mini,Pawan Negi,P0329,,India,12,Capped,Chennai Super Kings,T0001,Delhi Capitals,,T0006,3000000,85000000,"CSK, DD, RCB"
+2016,SN0009,mini,Sam Billings,P0742,,England,0,Capped,Debut,,Delhi Capitals,,T0006,3000000,3000000,"DD, CSK"
+2016,SN0009,mini,Khaleel Ahmed,P0597,,India,0,Uncapped,Debut,,Delhi Capitals,,T0006,1000000,1000000,"DD, SRH"
+2016,SN0009,mini,Pratyush Singh,P0716,,India,0,Uncapped,Debut,,Delhi Capitals,,T0006,1000000,1000000,DD
+2016,SN0009,mini,Joel Paris,P0988,,Australia,0,Capped,Debut,,Delhi Capitals,,T0006,3000000,3000000,DD
+2016,SN0009,mini,Pawan Suyal,P0301,,India,5,Uncapped,Mumbai Indians,T0002,Delhi Capitals,,T0006,1000000,1000000,"MI, DD, KKR"
+2016,SN0009,mini,Chama Milind,P0701,,India,0,Uncapped,Debut,,Delhi Capitals,,T0006,1000000,1000000,"DD, SRH"
+2016,SN0009,mini,Akhil Herwadkar,P0743,,India,0,Uncapped,Debut,,Delhi Capitals,,T0006,1000000,1000000,DD
+2016,SN0009,mini,Mahipal Lomror,P0568,,India,0,Uncapped,Debut,,Delhi Capitals,,T0006,1000000,1000000,"DD, RR"
+2016,SN0009,mini,Dwayne Smith,P0071,,West Indies,76,Capped,Chennai Super Kings,T0001,Gujarat Lions,,T0012,5000000,23000000,"CSK, GL, MI"
+2016,SN0009,mini,Dale Steyn,P0053,,South Africa,90,Capped,Sunrisers Hyderabad,T0008,Gujarat Lions,,T0012,15000000,23000000,"SRH, GL, RCB"
+2016,SN0009,mini,Dinesh Karthik,P0006,,India,116,Capped,Royal Challengers Bengaluru,T0004,Gujarat Lions,,T0012,20000000,23000000,"RCB, GL, KKR"
+2016,SN0009,mini,Dhawal Kulkarni,P0063,,India,47,Capped,Rajasthan Royals,T0005,Gujarat Lions,,T0012,20000000,23000000,"RR, GL, MI"
+2016,SN0009,mini,Praveen Kumar,P0055,,India,100,Capped,Mumbai Indians,T0002,Gujarat Lions,,T0012,5000000,35000000,"MI, GL, RCB"
+2016,SN0009,mini,Paras Dogra,P0240,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,40000000,GL
+2016,SN0009,mini,Ishan Kishan,P0436,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,3500000,"GL, MI"
+2016,SN0009,mini,Eklavya Dwivedi,P0338,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,2000000,10000000,GL
+2016,SN0009,mini,Pradeep Sangwan,P0112,,India,17,Uncapped,Kolkata Knight Riders,T0003,Gujarat Lions,,T0012,2000000,2000000,"KKR, GL, DD"
+2016,SN0009,mini,Pravin Tambe,P0542,,India,33,Uncapped,Rajasthan Royals,T0005,Gujarat Lions,,T0012,1000000,2000000,"RR, GL, SRH"
+2016,SN0009,mini,Shivil Kaushik,P0748,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,1000000,GL
+2016,SN0009,mini,Sarabjit Ladda,P0255,,India,4,Uncapped,Kolkata Knight Riders,T0003,Gujarat Lions,,T0012,1000000,1000000,"KKR, GL"
+2016,SN0009,mini,Aaron Finch,P0280,,Australia,58,Capped,Mumbai Indians,T0002,Gujarat Lions,,T0012,10000000,10000000,"MI, GL, SRH"
+2016,SN0009,mini,Umang Sharma,P0747,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,1000000,GL
+2016,SN0009,mini,Andrew Tye,P0726,,Australia,0,Capped,Debut,,Gujarat Lions,,T0012,3000000,5000000,"GL, CSK"
+2016,SN0009,mini,Shadab Jakati,P0169,,India,38,Uncapped,Chennai Super Kings,T0001,Gujarat Lions,,T0012,2000000,2000000,"CSK, GL"
+2016,SN0009,mini,Akshdeep Nath,P0746,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,1000000,"GL, LSG"
+2016,SN0009,mini,Jaydev Shah,P0221,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,2000000,2000000,GL
+2016,SN0009,mini,Amit Mishra,P0002,,India,112,Capped,Delhi Capitals,T0006,Gujarat Lions,,T0012,1000000,1000000,"DD, GL, SRH"
+2016,SN0009,mini,Mohit Sharma,P0509,,India,47,Capped,Chennai Super Kings,T0001,Punjab Kings,,T0007,15000000,65000000,"CSK, KXIP"
+2016,SN0009,mini,Marcus Stoinis,P0624,,Australia,0,Capped,Debut,,Punjab Kings,,T0007,3000000,5500000,"KXIP, LSG"
+2016,SN0009,mini,Kyle Abbott,P0715,,South Africa,0,Capped,Debut,,Punjab Kings,,T0007,3000000,21000000,KXIP
+2016,SN0009,mini,KC Cariappa,P0708,,India,1,Uncapped,Kolkata Knight Riders,T0003,Punjab Kings,,T0007,1000000,8000000,"KKR, KXIP"
+2016,SN0009,mini,Armaan Jaffer,P0745,,India,0,Uncapped,Debut,,Punjab Kings,,T0007,1000000,1000000,KXIP
+2016,SN0009,mini,Pardeep Sahu,P0722,,India,0,Uncapped,Debut,,Punjab Kings,,T0007,1000000,1000000,KXIP
+2016,SN0009,mini,Swapnil Singh,P0421,,India,0,Uncapped,Debut,,Punjab Kings,,T0007,1000000,1000000,KXIP
+2016,SN0009,mini,Farhaan Behardien,P0744,,South Africa,0,Capped,Debut,,Punjab Kings,,T0007,3000000,3000000,KXIP
+2016,SN0009,mini,Colin Munro,P0732,,New Zealand,0,Capped,Debut,,Kolkata Knight Riders,,T0003,3000000,3000000,KKR
+2016,SN0009,mini,John Hastings,P0695,,Australia,3,Capped,Chennai Super Kings,T0001,Kolkata Knight Riders,,T0003,10000000,13000000,"CSK, KKR"
+2016,SN0009,mini,Jaydev Unadkat,P0269,,India,26,Capped,Royal Challengers Bengaluru,T0004,Kolkata Knight Riders,,T0003,3000000,16000000,"RCB, KKR, RPS"
+2016,SN0009,mini,Ankit Rajpoot,P0660,,India,0,Uncapped,Debut,,Kolkata Knight Riders,,T0003,1000000,15000000,"KKR, KXIP"
+2016,SN0009,mini,Jason Holder,P0664,,West Indies,1,Capped,Chennai Super Kings,T0001,Kolkata Knight Riders,,T0003,5000000,7000000,"CSK, KKR"
+2016,SN0009,mini,Rajagopal Sathish,P0248,,India,20,Uncapped,Mumbai Indians,T0002,Kolkata Knight Riders,,T0003,2000000,2000000,"MI, KKR"
+2016,SN0009,mini,Manan Sharma,P0741,,India,2,Uncapped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,1000000,1000000,"DD, KKR"
+2016,SN0009,mini,Jos Buttler,P0544,,England,21,Capped,Rajasthan Royals,T0005,Mumbai Indians,,T0002,15000000,38000000,"MI, RR"
+2016,SN0009,mini,Tim Southee,P0703,,New Zealand,22,Capped,Rajasthan Royals,T0005,Mumbai Indians,,T0002,10000000,25000000,"RR, MI, CSK"
+2016,SN0009,mini,Nathu Singh,P0736,,India,0,Uncapped,Debut,,Mumbai Indians,,T0002,1000000,32000000,"MI, GL"
+2016,SN0009,mini,Jitesh Sharma,P0410,,India,0,Uncapped,Debut,,Mumbai Indians,,T0002,1000000,1000000,MI
+2016,SN0009,mini,Kishore Kamath,P0737,,India,0,Uncapped,Debut,,Mumbai Indians,,T0002,1000000,14000000,MI
+2016,SN0009,mini,Krunal Pandya,P0411,,India,0,Uncapped,Debut,,Mumbai Indians,,T0002,1000000,20000000,MI
+2016,SN0009,mini,Deepak Punia,P0735,,India,0,Uncapped,Debut,,Mumbai Indians,,T0002,1000000,1000000,MI
+2016,SN0009,mini,Kevin Pietersen,P0208,,England,36,Capped,Delhi Capitals,T0006,Rising Pune Supergiant,,T0015,20000000,30000000,"DD, RCB, RPS"
+2016,SN0009,mini,Ishant Sharma,P0087,,India,68,Capped,Sunrisers Hyderabad,T0008,Rising Pune Supergiant,,T0015,20000000,38000000,"SRH, RPS, KKR"
+2016,SN0009,mini,Irfan Pathan,P0036,,India,98,Capped,Sunrisers Hyderabad,T0008,Rising Pune Supergiant,,T0015,10000000,10000000,"SRH, RPS, KXIP"
+2016,SN0009,mini,Mitchell Marsh,P0272,,Australia,15,Capped,Pune Warriors India,T0014,Rising Pune Supergiant,,T0015,20000000,48000000,"PWI, RPS"
+2016,SN0009,mini,R. P. Singh,P0075,,India,82,Capped,Royal Challengers Bengaluru,T0004,Rising Pune Supergiant,,T0015,3000000,3000000,"RCB, RPS, DC"
+2016,SN0009,mini,Ankit Sharma,P0380,,India,19,Uncapped,Rajasthan Royals,T0005,Rising Pune Supergiant,,T0015,1000000,1000000,"RR, RPS"
+2016,SN0009,mini,Rajat Bhatia,P0118,,India,78,Uncapped,Kolkata Knight Riders,T0003,Rising Pune Supergiant,,T0015,3000000,6000000,"KKR, RPS, DD"
+2016,SN0009,mini,Ishwar Pandey,P0651,,India,18,Uncapped,Chennai Super Kings,T0001,Rising Pune Supergiant,,T0015,2000000,2000000,"CSK, RPS"
+2016,SN0009,mini,Murugan Ashwin,P0734,,India,0,Uncapped,Debut,,Rising Pune Supergiant,,T0015,1000000,45000000,"RPS, DC"
+2016,SN0009,mini,Ankush Bains,P0704,,India,0,Uncapped,Debut,,Rising Pune Supergiant,,T0015,1000000,1000000,RPS
+2016,SN0009,mini,Peter Handscomb,P0738,,Australia,0,Capped,Debut,,Rising Pune Supergiant,,T0015,3000000,3000000,RPS
+2016,SN0009,mini,Thisara Perera,P0260,,Sri Lanka,30,Capped,Sunrisers Hyderabad,T0008,Rising Pune Supergiant,,T0015,10000000,10000000,"SRH, RPS, CSK"
+2016,SN0009,mini,Baba Aparajith,P0661,,India,0,Uncapped,Debut,,Rising Pune Supergiant,,T0015,1000000,1000000,RPS
+2016,SN0009,mini,Deepak Chahar,P0351,,India,0,Uncapped,Debut,,Rising Pune Supergiant,,T0015,1000000,1000000,"RPS, CSK"
+2016,SN0009,mini,Ashok Dinda,P0094,,India,78,Capped,Kolkata Knight Riders,T0003,Rising Pune Supergiant,,T0015,5000000,5000000,"KKR, RPS, DD"
+2016,SN0009,mini,Scott Boland,P0739,,Australia,0,Capped,Debut,,Rising Pune Supergiant,,T0015,5000000,5000000,RPS
+2016,SN0009,mini,Adam Zampa,P0623,,Australia,0,Capped,Debut,,Rising Pune Supergiant,,T0015,3000000,3000000,RPS
+2016,SN0009,mini,Jaskaran Singh,P0231,,India,4,Uncapped,Punjab Kings,T0007,Rising Pune Supergiant,,T0015,1000000,1000000,"KXIP, RPS"
+2016,SN0009,mini,Shane Watson,P0016,,Australia,102,Capped,Rajasthan Royals,T0005,Royal Challengers Bengaluru,,T0004,20000000,95000000,"RR, RCB, CSK"
+2016,SN0009,mini,Stuart Binny,P0281,,India,50,Capped,Rajasthan Royals,T0005,Royal Challengers Bengaluru,,T0004,20000000,20000000,"RR, RCB"
+2016,SN0009,mini,Travis Head,P0627,,Australia,0,Capped,Debut,,Royal Challengers Bengaluru,,T0004,3000000,5000000,RCB
+2016,SN0009,mini,Sachin Baby,P0451,,India,5,Uncapped,Rajasthan Royals,T0005,Royal Challengers Bengaluru,,T0004,1000000,1000000,"RR, RCB"
+2016,SN0009,mini,Iqbal Abdulla,P0123,,India,27,Uncapped,Rajasthan Royals,T0005,Royal Challengers Bengaluru,,T0004,1000000,1000000,"RR, RCB, KKR"
+2016,SN0009,mini,Praveen Dubey,P0563,,India,0,Uncapped,Debut,,Royal Challengers Bengaluru,,T0004,1000000,3500000,"RCB, DC"
+2016,SN0009,mini,Akshay Karnewar,P0750,,India,0,Uncapped,Debut,,Royal Challengers Bengaluru,,T0004,1000000,1000000,RCB
+2016,SN0009,mini,Kane Richardson,P0653,,Australia,14,Capped,Rajasthan Royals,T0005,Royal Challengers Bengaluru,,T0004,20000000,20000000,"RR, RCB"
+2016,SN0009,mini,Samuel Badree,P0656,,West Indies,0,Capped,Debut,,Royal Challengers Bengaluru,,T0004,5000000,5000000,RCB
+2016,SN0009,mini,Vikramjeet Malik,P0201,,India,10,Uncapped,Punjab Kings,T0007,Royal Challengers Bengaluru,,T0004,2000000,2000000,"KXIP, RCB"
+2016,SN0009,mini,Vikas Tokas,P0749,,India,0,Uncapped,Debut,,Royal Challengers Bengaluru,,T0004,1000000,1000000,RCB
+2016,SN0009,mini,Ashish Nehra,P0062,,India,88,Capped,Chennai Super Kings,T0001,Sunrisers Hyderabad,,T0008,20000000,55000000,"CSK, SRH"
+2016,SN0009,mini,Yuvraj Singh,P0041,,India,120,Capped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,20000000,70000000,"DD, SRH, KXIP"
+2016,SN0009,mini,Mustafizur Rahman,P0672,,Bangladesh,0,Capped,Debut,,Sunrisers Hyderabad,,T0008,5000000,14000000,SRH
+2016,SN0009,mini,Barinder Sran,P0723,,India,0,Uncapped,Debut,,Sunrisers Hyderabad,,T0008,5000000,12000000,SRH
+2016,SN0009,mini,Abhimanyu Mithun,P0193,,India,16,Capped,Royal Challengers Bengaluru,T0004,Sunrisers Hyderabad,,T0008,3000000,3000000,"RCB, SRH"
+2016,SN0009,mini,Aditya Tare,P0251,,India,35,Uncapped,Mumbai Indians,T0002,Sunrisers Hyderabad,,T0008,2000000,12000000,"MI, SRH, DD"
+2016,SN0009,mini,Deepak Hooda,P0469,,India,10,Uncapped,Rajasthan Royals,T0005,Sunrisers Hyderabad,,T0008,1000000,42000000,"RR, SRH, DC"
+2016,SN0009,mini,Tirumalasetti Suman,P0179,,India,45,Uncapped,Mumbai Indians,T0002,Sunrisers Hyderabad,,T0008,1000000,1000000,"MI, SRH, DC"
+2016,SN0009,mini,Ben Cutting,P0702,,Australia,0,Capped,Debut,,Sunrisers Hyderabad,,T0008,5000000,5000000,SRH
+2016,SN0009,mini,Vijay Shankar,P0479,,India,0,Uncapped,Debut,,Sunrisers Hyderabad,,T0008,1000000,3500000,"SRH, DC"
+2017,SN0010,mini,Angelo Mathews,P0186,,Sri Lanka,46,Capped,Delhi Capitals,T0006,Delhi Capitals,,T0006,20000000,20000000,DD
+2017,SN0010,mini,Corey Anderson,P0686,,New Zealand,27,Capped,Mumbai Indians,T0002,Delhi Capitals,,T0006,10000000,10000000,"MI, DD"
+2017,SN0010,mini,Kagiso Rabada,P0551,,South Africa,0,Capped,Debut,,Delhi Capitals,,T0006,10000000,50000000,"DD, DC"
+2017,SN0010,mini,Pat Cummins,P0441,,Australia,16,Capped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,20000000,45000000,"KKR, DD, MI"
+2017,SN0010,mini,Ankit Bawne,P0776,,India,0,Uncapped,Debut,,Delhi Capitals,,T0006,1000000,1000000,DD
+2017,SN0010,mini,Aditya Tare,P0251,,India,35,Uncapped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,2000000,2500000,"SRH, DD, MI"
+2017,SN0010,mini,M Ashwin,P0734,,India,0,Uncapped,Rising Pune Supergiant,T0015,Delhi Capitals,,T0006,1000000,10000000,"RPS, DD"
+2017,SN0010,mini,Navdeep Saini,P0777,,India,0,Uncapped,Debut,,Delhi Capitals,,T0006,1000000,1000000,"DD, RCB"
+2017,SN0010,mini,Shashank Singh,P0556,,India,0,Uncapped,Debut,,Delhi Capitals,,T0006,1000000,1000000,"DD, SRH"
+2017,SN0010,mini,Nathu Singh,P0736,,India,0,Uncapped,Mumbai Indians,T0002,Gujarat Lions,,T0012,3000000,5000000,"MI, GL"
+2017,SN0010,mini,Basil Thampi,P0768,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,8500000,"GL, SRH"
+2017,SN0010,mini,Tejas Baroka,P0770,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,1000000,GL
+2017,SN0010,mini,Manpreet Gony,P0027,,India,44,Capped,Punjab Kings,T0007,Gujarat Lions,,T0012,3000000,6000000,"KXIP, GL, CSK"
+2017,SN0010,mini,Jason Roy,P0765,,England,0,Capped,Debut,,Gujarat Lions,,T0012,10000000,10000000,"GL, DC"
+2017,SN0010,mini,Munaf Patel,P0018,,India,63,Capped,Rajasthan Royals,T0005,Gujarat Lions,,T0012,3000000,3000000,"RR, GL, MI"
+2017,SN0010,mini,Chirag Suri,P0767,,UAE,0,Capped,Debut,,Gujarat Lions,,T0012,1000000,1000000,GL
+2017,SN0010,mini,Shelley Shaurya,P0772,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,1000000,GL
+2017,SN0010,mini,Shubham Agarwal,P0769,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,1000000,GL
+2017,SN0010,mini,Pratham Singh,P0771,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,1000000,GL
+2017,SN0010,mini,Akshdeep Nath,P0746,,India,0,Uncapped,Debut,,Gujarat Lions,,T0012,1000000,1000000,"GL, LSG"
+2017,SN0010,mini,Eoin Morgan,P0252,,England,52,Capped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,20000000,20000000,"SRH, KXIP, KKR"
+2017,SN0010,mini,Rahul Tewatia,P0547,,India,0,Uncapped,Debut,,Punjab Kings,,T0007,1000000,2500000,"KXIP, DC"
+2017,SN0010,mini,T Natarajan,P0525,,India,0,Uncapped,Debut,,Punjab Kings,,T0007,1000000,30000000,"KXIP, SRH"
+2017,SN0010,mini,Matt Henry,P0694,,New Zealand,0,Capped,Debut,,Punjab Kings,,T0007,5000000,5000000,KXIP
+2017,SN0010,mini,Varun Aaron,P0318,,India,29,Capped,Rajasthan Royals,T0005,Punjab Kings,,T0007,3000000,28000000,"RR, KXIP, RCB"
+2017,SN0010,mini,Martin Guptill,P0751,,New Zealand,0,Capped,Debut,,Punjab Kings,,T0007,5000000,5000000,"KXIP, MI"
+2017,SN0010,mini,Darren Sammy,P0649,,West Indies,22,Capped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,3000000,3000000,"SRH, KXIP, RCB"
+2017,SN0010,mini,Rinku Singh,P0404,,India,0,Uncapped,Debut,,Punjab Kings,,T0007,1000000,1000000,"KXIP, KKR"
+2017,SN0010,mini,Trent Boult,P0608,,New Zealand,16,Capped,Sunrisers Hyderabad,T0008,Kolkata Knight Riders,,T0003,15000000,50000000,"SRH, KKR, DC"
+2017,SN0010,mini,Chris Woakes,P0766,,England,0,Capped,Debut,,Kolkata Knight Riders,,T0003,20000000,42000000,"KKR, RCB, DC"
+2017,SN0010,mini,Rishi Dhawan,P0645,,India,26,Capped,Punjab Kings,T0007,Kolkata Knight Riders,,T0003,3000000,5500000,"KXIP, KKR, MI"
+2017,SN0010,mini,Nathan Coulter Nile,P0647,,Australia,11,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,10000000,35000000,"DD, KKR, RCB"
+2017,SN0010,mini,Rovman Powell,P0424,,Jamaica,0,Capped,Debut,,Kolkata Knight Riders,,T0003,3000000,3000000,KKR
+2017,SN0010,mini,R Sanjay Yadav,P0846,,India,0,Uncapped,Debut,,Kolkata Knight Riders,,T0003,1000000,1000000,"KKR, SRH"
+2017,SN0010,mini,Ishank Jaggi,P0387,,India,0,Uncapped,Debut,,Kolkata Knight Riders,,T0003,1000000,1000000,KKR
+2017,SN0010,mini,Darren Bravo,P0385,,West Indies,0,Capped,Debut,,Kolkata Knight Riders,,T0003,5000000,5000000,KKR
+2017,SN0010,mini,Sayan Ghosh,P0773,,India,0,Uncapped,Debut,,Kolkata Knight Riders,,T0003,1000000,1000000,KKR
+2017,SN0010,mini,Nicholas Pooran,P0613,,West Indies,0,Capped,Debut,,Mumbai Indians,,T0002,3000000,3000000,MI
+2017,SN0010,mini,Mitchell Johnson,P0297,,Australia,48,Capped,Punjab Kings,T0007,Mumbai Indians,,T0002,20000000,20000000,"KXIP, MI, KKR"
+2017,SN0010,mini,K Gowtham,P0764,,India,0,Uncapped,Debut,,Mumbai Indians,,T0002,1000000,20000000,"MI, RR"
+2017,SN0010,mini,Karn Sharma,P0219,,India,34,Capped,Sunrisers Hyderabad,T0008,Mumbai Indians,,T0002,3000000,32000000,"SRH, MI, CSK"
+2017,SN0010,mini,Saurabh Tiwary,P0148,,India,49,Uncapped,Royal Challengers Bengaluru,T0004,Mumbai Indians,,T0002,3000000,3000000,"RCB, MI, RPS"
+2017,SN0010,mini,Asela Gunaratne,P0778,,Sri Lanka,0,Capped,Debut,,Mumbai Indians,,T0002,3000000,3000000,MI
+2017,SN0010,mini,Kulwant Khejroliya,P0570,,India,0,Uncapped,Debut,,Mumbai Indians,,T0002,1000000,1000000,"MI, RCB"
+2017,SN0010,mini,Ben Stokes,P0761,,England,0,Capped,Debut,,Rising Pune Supergiant,,T0015,20000000,145000000,"RPS, RR, CSK"
+2017,SN0010,mini,Jaydev Unadkat,P0269,,India,26,Capped,Kolkata Knight Riders,T0003,Rising Pune Supergiant,,T0015,3000000,3000000,"KKR, RPS, DC"
+2017,SN0010,mini,Rahul Chahar,P0457,,India,0,Uncapped,Debut,,Rising Pune Supergiant,,T0015,1000000,1000000,"RPS, MI"
+2017,SN0010,mini,Saurabh Kumar,P0762,,India,0,Uncapped,Debut,,Rising Pune Supergiant,,T0015,1000000,1000000,RPS
+2017,SN0010,mini,Daniel Christian,P0379,,Australia,34,Capped,Royal Challengers Bengaluru,T0004,Rising Pune Supergiant,,T0015,10000000,10000000,"RCB, RPS, DD"
+2017,SN0010,mini,Milind Tandon,P0763,,India,0,Uncapped,Debut,,Rising Pune Supergiant,,T0015,1000000,1000000,RPS
+2017,SN0010,mini,Rahul Tripathi,P0596,,India,0,Uncapped,Debut,,Rising Pune Supergiant,,T0015,1000000,1000000,"RPS, RR, KKR"
+2017,SN0010,mini,Lockie Ferguson,P0577,,New Zealand,0,Capped,Debut,,Rising Pune Supergiant,,T0015,5000000,5000000,"RPS, KKR"
+2017,SN0010,mini,Manoj Tiwary,P0008,,India,98,Capped,Delhi Capitals,T0006,Rising Pune Supergiant,,T0015,5000000,5000000,"DD, RPS, KKR"
+2017,SN0010,mini,Pawan Negi,P0329,,India,12,Capped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,3000000,10000000,"DD, RCB, CSK"
+2017,SN0010,mini,Tymal Mills,P0757,,England,0,Capped,Debut,,Royal Challengers Bengaluru,,T0004,5000000,120000000,RCB
+2017,SN0010,mini,Aniket Choudhary,P0669,,India,0,Uncapped,Debut,,Royal Challengers Bengaluru,,T0004,1000000,20000000,RCB
+2017,SN0010,mini,Praveen Dubey,P0563,,India,0,Uncapped,Debut,,Royal Challengers Bengaluru,,T0004,1000000,1000000,"RCB, DC"
+2017,SN0010,mini,Billy Stanlake,P0760,,Australia,0,Capped,Debut,,Royal Challengers Bengaluru,,T0004,3000000,3000000,"RCB, SRH"
+2017,SN0010,mini,Tanmay Agarwal,P0759,,India,0,Uncapped,Debut,,Sunrisers Hyderabad,,T0008,1000000,1000000,SRH
+2017,SN0010,mini,Mohammad Nabi,P0758,,Afghanistan,0,Capped,Debut,,Sunrisers Hyderabad,,T0008,3000000,3000000,SRH
+2017,SN0010,mini,Eklavya Dwivedi,P0338,,India,0,Uncapped,Gujarat Lions,T0012,Sunrisers Hyderabad,,T0008,3000000,7500000,"GL, SRH"
+2017,SN0010,mini,Rashid Khan,P0550,,Afghanistan,0,Uncapped,Debut,,Sunrisers Hyderabad,,T0008,5000000,40000000,"SRH, GT"
+2017,SN0010,mini,Pravin Tambe,P0542,,India,33,Uncapped,Gujarat Lions,T0012,Sunrisers Hyderabad,,T0008,1000000,1000000,"GL, SRH, RR"
+2017,SN0010,mini,Chris Jordan,P0755,,England,0,Capped,Debut,,Sunrisers Hyderabad,,T0008,5000000,5000000,"SRH, RCB"
+2017,SN0010,mini,Ben Laughlin,P0659,,Australia,0,Capped,Debut,,Sunrisers Hyderabad,,T0008,3000000,3000000,"SRH, RR"
+2017,SN0010,mini,Mohammed Siraj,P0552,,India,0,Uncapped,Debut,,Sunrisers Hyderabad,,T0008,2000000,26000000,"SRH, RCB"
+2018,SN0011,mega,Harbhajan Singh,P0164,,India,136,Capped,Mumbai Indians,T0002,Chennai Super Kings,,T0001,20000000,20000000,Mumbai Indians
+2018,SN0011,mega,Shane Watson,P0016,,Australia,102,Capped,Royal Challengers Bengaluru,T0004,Chennai Super Kings,,T0001,10000000,40000000,"Royal Challengers Bangalore, Rajasthan Royals"
+2018,SN0011,mega,Kedar Jadhav,P0259,,India,64,Capped,Royal Challengers Bengaluru,T0004,Chennai Super Kings,,T0001,20000000,78000000,"Royal Challengers Bangalore, Delhi Daredevils, Kochi Tuskers Kerala"
+2018,SN0011,mega,Ambati Rayudu,P0250,,India,114,Capped,Mumbai Indians,T0002,Chennai Super Kings,,T0001,5000000,22000000,Mumbai Indians
+2018,SN0011,mega,Imran Tahir,P0706,,South Africa,32,Capped,Rising Pune Supergiant,T0015,Chennai Super Kings,,T0001,10000000,10000000,"Delhi Daredevils, Rising Pune Supergiant"
+2018,SN0011,mega,Karn Sharma,P0219,,India,56,Capped,Mumbai Indians,T0002,Chennai Super Kings,,T0001,20000000,50000000,"Sunrisers Hyderabad, Mumbai Indians, Royal Challengers Bangalore"
+2018,SN0011,mega,Shardul Thakur,P0515,,India,13,Capped,Rising Pune Supergiant,T0015,Chennai Super Kings,,T0001,7500000,26000000,"Kings XI Punjab, Rising Pune Supergiant"
+2018,SN0011,mega,Narayan Jagadeesan,P0792,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2018,SN0011,mega,Mitchell Santner,P0607,,New Zealand,0,Capped, ,,Chennai Super Kings,,T0001,5000000,5000000,
+2018,SN0011,mega,Deepak Chahar,P0351,,India,5,Uncapped,Rising Pune Supergiant,T0015,Chennai Super Kings,,T0001,2000000,8000000,Rising Pune Supergiant
+2018,SN0011,mega,KM Asif,P0786,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,4000000,
+2018,SN0011,mega,Lungisani Ngidi,P0621,,South Africa,0,Capped, ,,Chennai Super Kings,,T0001,5000000,5000000,
+2018,SN0011,mega,Kanishk Seth,P0787,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2018,SN0011,mega,Dhruv Shorey,P0788,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2018,SN0011,mega,Murali Vijay,P0178,REC  1,India,100,Capped,Punjab Kings,T0007,Chennai Super Kings,,T0001,20000000,20000000,"Kings XI Punjab, Chennai Super Kings, Delhi Daredevils"
+2018,SN0011,mega,Sam Billings,P0742,REC  1,England,11,Capped,Delhi Capitals,T0006,Chennai Super Kings,,T0001,10000000,10000000,Delhi Daredevils
+2018,SN0011,mega,Mark Wood,P0781,REC  1,England,0,Capped, ,,Chennai Super Kings,,T0001,15000000,15000000,
+2018,SN0011,mega,Kshitiz Sharma,P0789,REC  1,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2018,SN0011,mega,Monu Kumar,P0790,REC  1,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2018,SN0011,mega,Chaitanya Bishnoi,P0791,DI  REC  1,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2018,SN0011,mega,Faf du Plessis,P0286,,South Africa,53,Capped,Rising Pune Supergiant,T0015,Chennai Super Kings,RTM,T0001,15000000,16000000,"Rising Pune Supergiant, Chennai Super Kings"
+2018,SN0011,mega,Dwayne Bravo,P0134,,Trinidad and Tobago,106,Capped,Gujarat Lions,T0012,Chennai Super Kings,RTM,T0001,20000000,64000000,"Gujarat Lions, Chennai Super Kings, Mumbai Indians"
+2018,SN0011,mega,Glenn Maxwell,P0308,,Australia,57,Capped,Punjab Kings,T0007,Delhi Capitals,,T0006,20000000,90000000,"Kings XI Punjab, Delhi Daredevils, Mumbai Indians"
+2018,SN0011,mega,Gautam Gambhir,P0011,,India,148,Capped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,20000000,28000000,"Kolkata Knight Riders, Delhi Daredevils"
+2018,SN0011,mega,Jason Roy,P0765,,England,3,Capped,Gujarat Lions,T0012,Delhi Capitals,,T0006,15000000,15000000,Gujarat Lions
+2018,SN0011,mega,Colin Munro,P0732,,New Zealand,4,Capped, ,,Delhi Capitals,,T0006,5000000,19000000,"Kolkata Knight Riders, Mumbai Indians"
+2018,SN0011,mega,Amit Mishra,P0002,,India,126,Capped,Delhi Capitals,T0006,Delhi Capitals,,T0006,15000000,40000000,"Delhi Daredevils, Deccan Chargers, Sunrisers Hyderabad"
+2018,SN0011,mega,Prithvi Shaw,P0796,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,12000000,
+2018,SN0011,mega,Rahul Tewatia,P0547,,India,7,Uncapped,Punjab Kings,T0007,Delhi Capitals,,T0006,2000000,30000000,"Kings XI Punjab, Rajasthan Royals"
+2018,SN0011,mega,Vijay Shankar,P0479,,India,5,Uncapped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,4000000,32000000,"Sunrisers Hyderabad, Chennai Super Kings"
+2018,SN0011,mega,Harshal Patel,P0367,,India,36,Uncapped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,2000000,2000000,"Mumbai Indians, Royal Challengers Bangalore"
+2018,SN0011,mega,Avesh Khan,P0532,,India,1,Uncapped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,2000000,7000000,Royal Challengers Bangalore
+2018,SN0011,mega,Shahbaz Nadeem,P0309,,India,55,Uncapped,Delhi Capitals,T0006,Delhi Capitals,,T0006,4000000,32000000,Delhi Daredevils
+2018,SN0011,mega,Daniel Christian,P0379,,Australia,36,Capped,Rising Pune Supergiant,T0015,Delhi Capitals,,T0006,10000000,15000000,"Royal Challengers Bangalore, Deccan Chargers, Rising Pune Supergiant"
+2018,SN0011,mega,Jayant Yadav,P0567,,India,10,Capped,Delhi Capitals,T0006,Delhi Capitals,,T0006,5000000,5000000,Delhi Daredevils
+2018,SN0011,mega,Gurkeerat Singh,P0399,,India,30,Capped,Punjab Kings,T0007,Delhi Capitals,,T0006,5000000,7500000,Kings XI Punjab
+2018,SN0011,mega,Trent Boult,P0608,,New Zealand,14,Capped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,15000000,22000000,"Sunrisers Hyderabad, Kolkata Knight Riders"
+2018,SN0011,mega,Manjot Kalra,P0797,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,
+2018,SN0011,mega,Abhishek Sharma,P0435,1,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,5500000,
+2018,SN0011,mega,Sandeep Lamichhane,P0798,,Nepal,0,Associate, ,,Delhi Capitals,,T0006,2000000,2000000,
+2018,SN0011,mega,Naman Ojha,P0175,REC  1,India,112,Capped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,7500000,14000000,"Sunrisers Hyderabad, Delhi Daredevils, Rajasthan Royals"
+2018,SN0011,mega,Sayan Ghosh,P0773,REC  1,India,0,Uncapped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,2000000,2000000,Kolkata Knight Riders
+2018,SN0011,mega,Mohammed Shami,P0443,,India,39,Capped,Delhi Capitals,T0006,Delhi Capitals,RTM,T0006,10000000,30000000,"Delhi Daredevils, Kolkata Knight Riders"
+2018,SN0011,mega,Kagiso Rabada,P0551,,South Africa,6,Capped,Delhi Capitals,T0006,Delhi Capitals,RTM,T0006,15000000,42000000,Delhi Daredevils
+2018,SN0011,mega,Ravichandran Ashwin,P0213,,India,111,Capped,Rising Pune Supergiant,T0015,Punjab Kings,,T0007,20000000,76000000,"Rising Pune Supergiant, Chennai Super Kings"
+2018,SN0011,mega,Yuvraj Singh,P0041,,India,120,Capped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,20000000,20000000,"Sunrisers Hyderabad, Delhi Daredevils, Kings XI Punjab, Royal Challengers Bangalore, Pune Warriors"
+2018,SN0011,mega,Karun Nair,P0375,,India,55,Capped,Delhi Capitals,T0006,Punjab Kings,,T0007,5000000,56000000,"Delhi Daredevils, Rajasthan Royals, Royal Challengers Bangalore"
+2018,SN0011,mega,KL Rahul,P0602,,India,39,Capped,Royal Challengers Bengaluru,T0004,Punjab Kings,,T0007,20000000,110000000,"Royal Challengers Bangalore, Sunrisers Hyderabad"
+2018,SN0011,mega,Aaron Finch,P0280,,Australia,65,Capped,Gujarat Lions,T0012,Punjab Kings,,T0007,15000000,62000000,"Gujarat Lions, Delhi Daredevils, Mumbai Indians, Rajasthan Royals, Pune Warriors, Sunrisers Hyderabad"
+2018,SN0011,mega,Mayank Agarwal,P0366,,India,53,Uncapped,Rising Pune Supergiant,T0015,Punjab Kings,,T0007,2000000,10000000,"Delhi Daredevils, Royal Challengers Bangalore, Rising Pune Supergiant"
+2018,SN0011,mega,Ankit Rajpoot,P0660,,India,11,Uncapped,Kolkata Knight Riders,T0003,Punjab Kings,,T0007,3000000,30000000,"Kolkata Knight Riders, Chennai Super Kings"
+2018,SN0011,mega,Manoj Tiwary,P0008,,India,93,Capped,Rising Pune Supergiant,T0015,Punjab Kings,,T0007,5000000,10000000,"Rising Pune Supergiant, Kolkata Knight Riders, Delhi Daredevils"
+2018,SN0011,mega,Mujeeb Zadran,P0611,,Afghanistan,0,Capped, ,,Punjab Kings,,T0007,5000000,40000000,
+2018,SN0011,mega,Barinder Sran,P0723,,India,16,Capped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,5000000,22000000,"Rajasthan Royals, Sunrisers Hyderabad"
+2018,SN0011,mega,Andrew Tye,P0726,,Australia,6,Capped,Gujarat Lions,T0012,Punjab Kings,,T0007,10000000,72000000,"Gujarat Lions, Chennai Super Kings"
+2018,SN0011,mega,Akshdeep Nath,P0746,,India,5,Uncapped,Gujarat Lions,T0012,Punjab Kings,,T0007,2000000,10000000,Gujarat Lions
+2018,SN0011,mega,Ben Dwarshuis,P0793,,Australia,0,Uncapped, ,,Punjab Kings,,T0007,2000000,14000000,
+2018,SN0011,mega,Pardeep Sahu,P0722,DI  REC  1,India,5,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,2000000,2000000,"Kings XI Punjab, Rajasthan Royals"
+2018,SN0011,mega,Mayank Dagar,P0794,REC  1,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2018,SN0011,mega,Chris Gayle,P0128,REC  1&2,Jamaica,101,Capped,Royal Challengers Bengaluru,T0004,Punjab Kings,,T0007,20000000,20000000,"Royal Challengers Bangalore, Kolkata Knight Riders"
+2018,SN0011,mega,Manzoor Dar,P0795,DI  REC  2,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2018,SN0011,mega,David Miller,P0361,,South Africa,66,Capped,Punjab Kings,T0007,Punjab Kings,RTM,T0007,15000000,30000000,Kings XI Punjab
+2018,SN0011,mega,Marcus Stoinis,P0624,,Australia,12,Capped,Punjab Kings,T0007,Punjab Kings,RTM,T0007,20000000,62000000,"Kings XI Punjab, Delhi Daredevils"
+2018,SN0011,mega,Mohit Sharma,P0509,,India,75,Capped,Punjab Kings,T0007,Punjab Kings,RTM,T0007,15000000,24000000,"Kings XI Punjab, Chennai Super Kings"
+2018,SN0011,mega,Mitchell Starc,P0507,,Australia,27,Capped, ,,Kolkata Knight Riders,,T0003,20000000,94000000,Royal Challengers Bangalore
+2018,SN0011,mega,Chris Lynn,P0388,,Australia,12,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,20000000,96000000,"Kolkata Knight Riders, Deccan Chargers, Sunrisers Hyderabad"
+2018,SN0011,mega,Dinesh Karthik,P0006,,India,152,Capped,Gujarat Lions,T0012,Kolkata Knight Riders,,T0003,20000000,74000000,"Gujarat Lions, Delhi Daredevils, Kings XI Punjab, Mumbai Indians, Royal Challengers Bangalore"
+2018,SN0011,mega,Shubman Gill,P0543,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,18000000,
+2018,SN0011,mega,Ishank Jaggi,P0387,,India,7,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,2000000,2000000,"Deccan Chargers, Royal Challengers Bangalore, Kolkata Knight Riders"
+2018,SN0011,mega,Kamlesh Nagarkoti,P0478,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,32000000,
+2018,SN0011,mega,Nitish Rana,P0446,,India,17,Uncapped,Mumbai Indians,T0002,Kolkata Knight Riders,,T0003,2000000,34000000,Mumbai Indians
+2018,SN0011,mega,Vinay Kumar,P0051,,India,103,Capped,Mumbai Indians,T0002,Kolkata Knight Riders,,T0003,10000000,10000000,"Mumbai Indians, Kolkata Knight Riders, Royal Challengers Bangalore, Kochi Tuskers Kerala"
+2018,SN0011,mega,Apoorv Wankhade,P0306,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,Mumbai Indians
+2018,SN0011,mega,Rinku Singh,P0404,,India,0,Uncapped,Punjab Kings,T0007,Kolkata Knight Riders,,T0003,2000000,8000000,Kings XI Punjab
+2018,SN0011,mega,Shivam Mavi,P0800,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,30000000,
+2018,SN0011,mega,Cameron Delport,P0801,,South Africa,0,Uncapped, ,,Kolkata Knight Riders,,T0003,3000000,3000000,
+2018,SN0011,mega,Mitchell Johnson,P0297,REC  1,Australia,48,Capped,Mumbai Indians,T0002,Kolkata Knight Riders,,T0003,20000000,20000000,"Kings XI Punjab, Mumbai Indians"
+2018,SN0011,mega,Javon Searles,P0802,DI  REC  2,Barbados,0,Uncapped, ,,Kolkata Knight Riders,,T0003,3000000,3000000,
+2018,SN0011,mega,Robin Uthappa,P0067,,India,149,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,RTM,T0003,20000000,64000000,"Kolkata Knight Riders, Mumbai Indians, Royal Challengers Bangalore, Pune Warriors"
+2018,SN0011,mega,Piyush Chawla,P0034,,India,129,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,RTM,T0003,10000000,42000000,"Kolkata Knight Riders, Kings XI Punjab"
+2018,SN0011,mega,Kuldeep Yadav,P0508,,India,15,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,RTM,T0003,15000000,58000000,"Kolkata Knight Riders, Mumbai Indians"
+2018,SN0011,mega,Mustafizur Rahman,P0672,,Bangladesh,17,Capped,Sunrisers Hyderabad,T0008,Mumbai Indians,,T0002,10000000,22000000,Sunrisers Hyderabad
+2018,SN0011,mega,Pat Cummins,P0441,,Australia,16,Capped,Delhi Capitals,T0006,Mumbai Indians,,T0002,20000000,54000000,"Kolkata Knight Riders, Delhi Daredevils"
+2018,SN0011,mega,Suryakumar Yadav,P0302,,India,55,Uncapped,Kolkata Knight Riders,T0003,Mumbai Indians,,T0002,3000000,32000000,"Kolkata Knight Riders, Mumbai Indians"
+2018,SN0011,mega,Ishan Kishan,P0436,,India,16,Uncapped,Gujarat Lions,T0012,Mumbai Indians,,T0002,4000000,62000000,Gujarat Lions
+2018,SN0011,mega,Rahul Chahar,P0457,,India,3,Uncapped,Rising Pune Supergiant,T0015,Mumbai Indians,,T0002,2000000,19000000,Rising Pune Supergiant
+2018,SN0011,mega,Evin Lewis,P0780,,Trinidad and Tobago,0,Capped, ,,Mumbai Indians,,T0002,15000000,38000000,
+2018,SN0011,mega,Saurabh Tiwary,P0148,,India,81,Capped,Mumbai Indians,T0002,Mumbai Indians,,T0002,5000000,8000000,"Rising Pune Supergiant, Delhi Daredevils, Mumbai Indians, Royal Challengers Bangalore"
+2018,SN0011,mega,Ben Cutting,P0702,,Australia,9,Capped,Sunrisers Hyderabad,T0008,Mumbai Indians,,T0002,10000000,22000000,"Sunrisers Hyderabad, Rajasthan Royals, Kings XI Punjab"
+2018,SN0011,mega,Pradeep Sangwan,P0112,,India,35,Uncapped,Gujarat Lions,T0012,Mumbai Indians,,T0002,3000000,15000000,"Gujarat Lions, Delhi Daredevils, Kolkata Knight Riders"
+2018,SN0011,mega,Jean Paul Duminy,P0172,,South Africa,77,Capped,Delhi Capitals,T0006,Mumbai Indians,,T0002,10000000,10000000,"Delhi Daredevils, Deccan Chargers, Mumbai Indians"
+2018,SN0011,mega,Jason Behrendorff,P0830,,Australia,0,Capped, ,,Mumbai Indians,,T0002,10000000,15000000,
+2018,SN0011,mega,Tajinder Singh,P0782,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,5500000,
+2018,SN0011,mega,Sharad Lumba,P0783,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2018,SN0011,mega,Siddhesh Lad,P0712,REC  1,India,0,Uncapped,Mumbai Indians,T0002,Mumbai Indians,,T0002,2000000,2000000,Mumbai Indians
+2018,SN0011,mega,Aditya Tare,P0251,REC  1,India,35,Uncapped,Delhi Capitals,T0006,Mumbai Indians,,T0002,2000000,2000000,"Sunrisers Hyderabad, Delhi Daredevils, Mumbai Indians"
+2018,SN0011,mega,Mayank Markande,P0425,REC  1,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2018,SN0011,mega,Akila Dananjaya,P0662,DI  REC  1,Sri Lanka,0,Capped, ,,Mumbai Indians,,T0002,5000000,5000000,Chennai Super Kings
+2018,SN0011,mega,Anukul Roy,P0416,REC  1,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2018,SN0011,mega,Mohsin Khan,P0784,DI  REC  1,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2018,SN0011,mega,M. D. Nidheesh,P0785,DI  REC  1&2,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2018,SN0011,mega,Kieron Pollard,P0249,,Trinidad and Tobago,123,Capped,Mumbai Indians,T0002,Mumbai Indians,RTM,T0002,20000000,54000000,Mumbai Indians
+2018,SN0011,mega,Krunal Pandya,P0411,,India,37,Uncapped,Mumbai Indians,T0002,Mumbai Indians,RTM,T0002,4000000,88000000,Mumbai Indians
+2018,SN0011,mega,Ben Stokes,P0761,,England,12,Capped,Rising Pune Supergiant,T0015,Rajasthan Royals,,T0005,20000000,125000000,Rising Pune Supergiant
+2018,SN0011,mega,Stuart Binny,P0281,,India,80,Capped,Royal Challengers Bengaluru,T0004,Rajasthan Royals,,T0005,5000000,5000000,"Royal Challengers Bangalore, Mumbai Indians, Rajasthan Royals"
+2018,SN0011,mega,Sanju Samson,P0315,,India,66,Capped,Delhi Capitals,T0006,Rajasthan Royals,,T0005,10000000,80000000,"Kolkata Knight Riders, Delhi Daredevils, Rajasthan Royals"
+2018,SN0011,mega,Jos Buttler,P0544,,England,24,Capped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,15000000,44000000,Mumbai Indians
+2018,SN0011,mega,Rahul Tripathi,P0596,,India,14,Uncapped,Rising Pune Supergiant,T0015,Rajasthan Royals,,T0005,2000000,34000000,Rising Pune Supergiant
+2018,SN0011,mega,D'Arcy Short,P0806,,Australia,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,40000000,
+2018,SN0011,mega,Jofra Archer,P0591,,Barbados,0,Uncapped, ,,Rajasthan Royals,,T0005,4000000,72000000,
+2018,SN0011,mega,Krishnappa Gowtham,P0764,,India,0,Uncapped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,2000000,62000000,Mumbai Indians
+2018,SN0011,mega,Jaydev Unadkat,P0269,,India,47,Capped,Rising Pune Supergiant,T0015,Rajasthan Royals,,T0005,15000000,115000000,"Kolkata Knight Riders, Delhi Daredevils, Royal Challengers Bangalore, Rising Pune Supergiant"
+2018,SN0011,mega,Ankit Sharma,P0380,,India,21,Uncapped,Rising Pune Supergiant,T0015,Rajasthan Royals,,T0005,2000000,2000000,"Rising Pune Supergiant, Deccan Chargers, Rajasthan Royals, Sunrisers Hyderabad"
+2018,SN0011,mega,Anureet Singh,P0210,,India,20,Uncapped,Punjab Kings,T0007,Rajasthan Royals,,T0005,3000000,3000000,"Kings XI Punjab, Kolkata Knight Riders"
+2018,SN0011,mega,Zahir Khan Pakteen,P0808,,Afghanistan,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,6000000,
+2018,SN0011,mega,Shreyas Gopal,P0489,,India,6,Uncapped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,2000000,2000000,Mumbai Indians
+2018,SN0011,mega,Sudhesan Midhun,P0986,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2018,SN0011,mega,Prashant Chopra,P0809,REC  1,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2018,SN0011,mega,Ben Laughlin,P0659,REC  1,Australia,2,Capped,Sunrisers Hyderabad,T0008,Rajasthan Royals,,T0005,5000000,5000000,"Chennai Super Kings, Sunrisers Hyderabad"
+2018,SN0011,mega,Mahipal Lomror,P0568,DI  REC  1,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,Delhi Daredevils
+2018,SN0011,mega,Jatin Saxena,P0811,DI  REC  1,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2018,SN0011,mega,Aryaman Birla,P0810,REC  1,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,3000000,
+2018,SN0011,mega,Dushmantha Chameera,P0526,REC  1&2,Sri Lanka,0,Capped, ,,Rajasthan Royals,,T0005,5000000,5000000,
+2018,SN0011,mega,Ajinkya Rahane,P0154,,India,111,Capped,Rising Pune Supergiant,T0015,Rajasthan Royals,RTM,T0005,20000000,40000000,"Rising Pune Supergiant, Mumbai Indians, Rajasthan Royals"
+2018,SN0011,mega,Dhawal Kulkarni,P0063,,India,72,Capped,Gujarat Lions,T0012,Rajasthan Royals,RTM,T0005,5000000,7500000,"Gujarat Lions, Mumbai Indians, Rajasthan Royals"
+2018,SN0011,mega,Brendon McCullum,P0127,,New Zealand,103,Capped,Gujarat Lions,T0012,Royal Challengers Bengaluru,,T0004,20000000,36000000,"Gujarat Lions, Chennai Super Kings, Kolkata Knight Riders, Kochi Tuskers Kerala"
+2018,SN0011,mega,Chris Woakes,P0766,,England,13,Capped,Kolkata Knight Riders,T0003,Royal Challengers Bengaluru,,T0004,20000000,74000000,Kolkata Knight Riders
+2018,SN0011,mega,Colin de Grandhomme,P0775,,New Zealand,12,Capped,Kolkata Knight Riders,T0003,Royal Challengers Bengaluru,,T0004,7500000,22000000,Kolkata Knight Riders
+2018,SN0011,mega,Moeen Ali,P0423,,England,0,Capped, ,,Royal Challengers Bengaluru,,T0004,15000000,17000000,
+2018,SN0011,mega,Quinton de Kock,P0402,,South Africa,26,Capped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,20000000,28000000,"Delhi Daredevils, Sunrisers Hyderabad"
+2018,SN0011,mega,Umesh Yadav,P0233,,India,94,Capped,Kolkata Knight Riders,T0003,Royal Challengers Bengaluru,,T0004,10000000,42000000,"Kolkata Knight Riders, Delhi Daredevils"
+2018,SN0011,mega,Manan Vohra,P0668,,India,45,Uncapped,Punjab Kings,T0007,Royal Challengers Bengaluru,,T0004,2000000,11000000,Kings XI Punjab
+2018,SN0011,mega,Kulwant Khejroliya,P0570,,India,0,Uncapped,Mumbai Indians,T0002,Royal Challengers Bengaluru,,T0004,2000000,8500000,Mumbai Indians
+2018,SN0011,mega,Aniket Choudhary,P0669,,India,5,Uncapped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,3000000,3000000,Royal Challengers Bangalore
+2018,SN0011,mega,Navdeep Saini,P0777,,India,0,Uncapped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,2000000,30000000,Delhi Daredevils
+2018,SN0011,mega,Murugan Ashwin,P0734,,India,10,Uncapped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,2000000,22000000,"Delhi Daredevils, Rising Pune Supergiant"
+2018,SN0011,mega,Mandeep Singh,P0257,,India,70,Capped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,5000000,14000000,"Royal Challengers Bangalore, Kings XI Punjab, Kolkata Knight Riders"
+2018,SN0011,mega,Washington Sundar,P0561,,India,11,Capped,Rising Pune Supergiant,T0015,Royal Challengers Bengaluru,,T0004,15000000,32000000,Rising Pune Supergiant
+2018,SN0011,mega,Mohammed Siraj,P0552,,India,6,Capped,Sunrisers Hyderabad,T0008,Royal Challengers Bengaluru,,T0004,10000000,26000000,Sunrisers Hyderabad
+2018,SN0011,mega,Nathan Coulter Nile,P0647,,Australia,26,Capped,Kolkata Knight Riders,T0003,Royal Challengers Bengaluru,,T0004,15000000,22000000,"Delhi Daredevils, Kolkata Knight Riders, Mumbai Indians"
+2018,SN0011,mega,Aniruddha Joshi,P0804,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2018,SN0011,mega,Parthiv Patel,P0033,REC  1,India,119,Capped,Mumbai Indians,T0002,Royal Challengers Bengaluru,,T0004,10000000,17000000,"Mumbai Indians, Chennai Super Kings, Deccan Chargers, Royal Challengers Bangalore, Kochi Tuskers Kerala, Sunrisers Hyderabad"
+2018,SN0011,mega,Tim Southee,P0703,REC  1,New Zealand,29,Capped,Mumbai Indians,T0002,Royal Challengers Bengaluru,,T0004,10000000,10000000,"Mumbai Indians, Chennai Super Kings, Rajasthan Royals"
+2018,SN0011,mega,Pavan Deshpande,P0805,DI  REC  1,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2018,SN0011,mega,Yuzvendra Chahal,P0295,,India,56,Capped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,RTM,T0004,20000000,60000000,"Royal Challengers Bangalore, Mumbai Indians"
+2018,SN0011,mega,Pawan Negi,P0329,,India,41,Capped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,RTM,T0004,5000000,10000000,"Delhi Daredevils, Chennai Super Kings, Royal Challengers Bangalore"
+2018,SN0011,mega,Shakib Al Hasan,P0317,,Bangladesh,43,Capped,Kolkata Knight Riders,T0003,Sunrisers Hyderabad,,T0008,10000000,20000000,Kolkata Knight Riders
+2018,SN0011,mega,Kane Williamson,P0725,,New Zealand,15,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,15000000,30000000,Sunrisers Hyderabad
+2018,SN0011,mega,Manish Pandey,P0064,,India,103,Capped,Kolkata Knight Riders,T0003,Sunrisers Hyderabad,,T0008,10000000,110000000,"Kolkata Knight Riders, Mumbai Indians, Royal Challengers Bangalore, Pune Warriors"
+2018,SN0011,mega,Carlos Brathwaite,P0740,,Barbados,10,Capped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,10000000,20000000,Delhi Daredevils
+2018,SN0011,mega,Yusuf Pathan,P0015,,India,149,Capped,Kolkata Knight Riders,T0003,Sunrisers Hyderabad,,T0008,7500000,19000000,"Kolkata Knight Riders, Rajasthan Royals"
+2018,SN0011,mega,Wriddhiman Saha,P0090,,India,104,Capped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,10000000,50000000,"Kings XI Punjab, Chennai Super Kings, Kolkata Knight Riders"
+2018,SN0011,mega,Ricky Bhui,P0700,,India,0,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,2000000,2000000,Sunrisers Hyderabad
+2018,SN0011,mega,Siddharth Kaul,P0129,,India,21,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,3000000,38000000,"Sunrisers Hyderabad, Delhi Daredevils, Kolkata Knight Riders"
+2018,SN0011,mega,T Natarajan,P0525,,India,6,Uncapped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,4000000,4000000,Kings XI Punjab
+2018,SN0011,mega,Basil Thampi,P0768,,India,12,Uncapped,Gujarat Lions,T0012,Sunrisers Hyderabad,,T0008,3000000,9500000,Gujarat Lions
+2018,SN0011,mega,Khaleel Ahmed,P0597,,India,0,Uncapped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,2000000,30000000,Delhi Daredevils
+2018,SN0011,mega,Mohammad Nabi,P0758,,Afghanistan,3,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,5000000,10000000,Sunrisers Hyderabad
+2018,SN0011,mega,Sandeep Sharma,P0450,,India,56,Capped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,5000000,30000000,Kings XI Punjab
+2018,SN0011,mega,Sachin Baby,P0451,,India,18,Uncapped,Royal Challengers Bengaluru,T0004,Sunrisers Hyderabad,,T0008,2000000,2000000,"Royal Challengers Bangalore, Rajasthan Royals"
+2018,SN0011,mega,Chris Jordan,P0755,,England,10,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,10000000,10000000,"Royal Challengers Bangalore, Sunrisers Hyderabad"
+2018,SN0011,mega,Billy Stanlake,P0760,,Australia,2,Capped,Royal Challengers Bengaluru,T0004,Sunrisers Hyderabad,,T0008,5000000,5000000,Royal Challengers Bangalore
+2018,SN0011,mega,Tanmay Agarwal,P0759,,India,0,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,2000000,2000000,Sunrisers Hyderabad
+2018,SN0011,mega,Shreevats Goswami,P0060,,India,23,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,10000000,"Rajasthan Royals, Kolkata Knight Riders, Royal Challengers Bangalore"
+2018,SN0011,mega,Bipul Sharma,P0237,REC  1,India,33,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,2000000,2000000,"Sunrisers Hyderabad, Kings XI Punjab"
+2018,SN0011,mega,Mehdi Hasan,P0807,REC  1,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,
+2018,SN0011,mega,Shikhar Dhawan,P0009,,India,127,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,RTM,T0008,20000000,52000000,"Sunrisers Hyderabad, Deccan Chargers, Delhi Daredevils, Mumbai Indians"
+2018,SN0011,mega,Rashid Khan,P0550,,Afghanistan,14,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,RTM,T0008,20000000,90000000,Sunrisers Hyderabad
+2018,SN0011,mega,Deepak Hooda,P0469,,India,41,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,RTM,T0008,4000000,36000000,"Sunrisers Hyderabad, Rajasthan Royals"
+2019,SN0012,mini,Mohit Sharma,P0509,,India,84,Capped,Punjab Kings,T0007,Chennai Super Kings,,T0001,5000000,50000000,"Kings XI Punjab, Chennai Super Kings"
+2019,SN0012,mini,Ruturaj Gaikwad,P0467,DI  REC  2,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2019,SN0012,mini,Hanuma Vihari,P0648,,India,22,Capped, ,,Delhi Capitals,,T0006,5000000,20000000,Sunrisers Hyderabad
+2019,SN0012,mini,Axar Patel,P0504,,India,68,Capped,Punjab Kings,T0007,Delhi Capitals,,T0006,10000000,50000000,"Kings XI Punjab, Mumbai Indians"
+2019,SN0012,mini,Ishant Sharma,P0087,,India,76,Capped, ,,Delhi Capitals,,T0006,7500000,11000000,"Rising Pune Supergiant, Deccan Chargers, Kings XI Punjab, Kolkata Knight Riders, Sunrisers Hyderabad"
+2019,SN0012,mini,Ankush Bains,P0704,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,"Chennai Super Kings, Rajasthan Royals, Rising Pune Supergiants"
+2019,SN0012,mini,Nathu Singh,P0736,,India,2,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,"Mumbai Indians, Gujarat Lions"
+2019,SN0012,mini,Colin Ingram,P0331,,South Africa,3,Capped, ,,Delhi Capitals,,T0006,20000000,64000000,Delhi Daredevils
+2019,SN0012,mini,Sherfane Rutherford,P0633,ACC,Guyana,0,Uncapped, ,,Delhi Capitals,,T0006,4000000,20000000,
+2019,SN0012,mini,Keemo Paul,P0821,ACC,Guyana,0,Capped, ,,Delhi Capitals,,T0006,5000000,5000000,
+2019,SN0012,mini,Jalaj Saxena,P0644,REC  2,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,"Mumbai Indians, Royal Challengers Bangalore"
+2019,SN0012,mini,Bandaru Ayyappa,P0824,DI  REC  2,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,
+2019,SN0012,mini,Moises Henriques,P0191,,Australia,57,Capped, ,,Punjab Kings,,T0007,10000000,10000000,"Sunrisers Hyderabad, Delhi Daredevils, Kolkata Knight Riders, Royal Challengers Bangalore, Mumbai Indians"
+2019,SN0012,mini,Nicholas Pooran,P0613,,Trinidad and Tobago,0,Capped, ,,Punjab Kings,,T0007,7500000,42000000,Mumbai Indians
+2019,SN0012,mini,Mohammad Shami,P0443,,India,35,Capped,Delhi Capitals,T0006,Punjab Kings,,T0007,10000000,48000000,"Delhi Daredevils, Kolkata Knight Riders"
+2019,SN0012,mini,Sarfaraz Khan,P0729,,India,25,Uncapped,Royal Challengers Bengaluru,T0004,Punjab Kings,,T0007,2000000,2500000,Royal Challengers Bangalore
+2019,SN0012,mini,Varun Chakravarthy,P0408,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,84000000,
+2019,SN0012,mini,Sam Curran,P0471,,England,0,Capped, ,,Punjab Kings,,T0007,20000000,72000000,
+2019,SN0012,mini,Hardus Viljoen,P0828,ACC,South Africa,0,Capped, ,,Punjab Kings,,T0007,7500000,7500000,
+2019,SN0012,mini,Arshdeep Singh,P0558,ACC,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2019,SN0012,mini,Darshan Nalkande,P0519,ACC,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,3000000,
+2019,SN0012,mini,Prab Simran Singh,P0553,ACC,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,48000000,
+2019,SN0012,mini,Agnivesh Ayachi,P0829,ACC,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2019,SN0012,mini,Harpreet Brar,P0565,ACC,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2019,SN0012,mini,Murugan Ashwin,P0734,REC  2,India,12,Uncapped,Royal Challengers Bengaluru,T0004,Punjab Kings,,T0007,2000000,2000000,"Royal Challengers Bangalore, Delhi Daredevils, Rising Pune Supergiant"
+2019,SN0012,mini,Carlos Brathwaite,P0740,,Barbados,14,Capped,Sunrisers Hyderabad,T0008,Kolkata Knight Riders,,T0003,7500000,50000000,"Sunrisers Hyderabad, Delhi Daredevils"
+2019,SN0012,mini,Lockie Ferguson,P0577,,New Zealand,4,Capped, ,,Kolkata Knight Riders,,T0003,10000000,16000000,Rising Pune Supergiant
+2019,SN0012,mini,Anrich Nortje,P0415,ACC,South Africa,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2019,SN0012,mini,Nikhil Naik,P0720,ACC,India,2,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,Kings XI Punjab
+2019,SN0012,mini,Harry Gurney,P0819,ACC,England,0,Capped, ,,Kolkata Knight Riders,,T0003,7500000,7500000,
+2019,SN0012,mini,Prithvi Raj Yarra,P0820,ACC,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2019,SN0012,mini,Joe Denly,P0817,ACC][REC  2,England,0,Capped, ,,Kolkata Knight Riders,,T0003,10000000,10000000,
+2019,SN0012,mini,Shrikant Mundhe,P0818,ACC][REC  2,India,1,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,Pune Warriors
+2019,SN0012,mini,Lasith Malinga,P0171,,Sri Lanka,110,Capped, ,,Mumbai Indians,,T0002,20000000,20000000,Mumbai Indians
+2019,SN0012,mini,Anmolpreet Singh,P0822,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,8000000,
+2019,SN0012,mini,Barinder Sran,P0723,,India,22,Capped,Punjab Kings,T0007,Mumbai Indians,,T0002,5000000,34000000,"Kings XI Punjab, Rajasthan Royals, Sunrisers Hyderabad"
+2019,SN0012,mini,Pankaj Jaiswal,P0823,ACC,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2019,SN0012,mini,Rasikh Salam,P0412,ACC,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2019,SN0012,mini,Yuvraj Singh,P0041,REC  1,India,128,Capped,Punjab Kings,T0007,Mumbai Indians,,T0002,10000000,10000000,"Sunrisers Hyderabad, Delhi Daredevils, Kings XI Punjab, Royal Challengers Bangalore, Pune Warriors"
+2019,SN0012,mini,Jaydev Unadkat,P0269,,India,62,Capped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,15000000,84000000,"Kolkata Knight Riders, Delhi Daredevils, Royal Challengers Bangalore, Rising Pune Supergiant, Rajasthan Royals"
+2019,SN0012,mini,Varun Aaron,P0318,,India,42,Capped, ,,Rajasthan Royals,,T0005,5000000,24000000,"Royal Challengers Bangalore, Kolkata Knight Riders, Delhi Daredevils, Kings XI Punjab"
+2019,SN0012,mini,Oshane Thomas,P0827,ACC,Jamaica,0,Capped, ,,Rajasthan Royals,,T0005,5000000,11000000,
+2019,SN0012,mini,Shashank Singh,P0556,ACC,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,3000000,Delhi Daredevils
+2019,SN0012,mini,Liam Livingstone,P0616,ACC,England,0,Capped, ,,Rajasthan Royals,,T0005,5000000,5000000,
+2019,SN0012,mini,Shubham Ranjane,P0825,ACC][REC  2,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2019,SN0012,mini,Manan Vohra,P0668,REC  3,India,49,Uncapped,Royal Challengers Bengaluru,T0004,Rajasthan Royals,,T0005,2000000,2000000,"Royal Challengers Bangalore, Kings XI Punjab"
+2019,SN0012,mini,Ashton Turner,P0826,ACC][REC  3,Australia,0,Capped, ,,Rajasthan Royals,,T0005,5000000,5000000,
+2019,SN0012,mini,Riyan Parag,P0447,DI  REC  3,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2019,SN0012,mini,Shimron Hetmyer,P0589,,Guyana,0,Capped, ,,Royal Challengers Bengaluru,,T0004,5000000,42000000,
+2019,SN0012,mini,Gurkeerat Singh,P0399,,India,30,Capped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,5000000,5000000,"Delhi Daredevils, Kings XI Punjab"
+2019,SN0012,mini,Devdutt Padikkal,P0418,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2019,SN0012,mini,Shivam Dube,P0470,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,50000000,
+2019,SN0012,mini,Heinrich Klaasen,P0438,,South Africa,4,Capped,Rajasthan Royals,T0005,Royal Challengers Bengaluru,,T0004,5000000,5000000,Rajasthan Royals
+2019,SN0012,mini,Himmat Singh,P0522,ACC,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,6500000,
+2019,SN0012,mini,Milind Kumar,P0692,ACC,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,Delhi Daredevils
+2019,SN0012,mini,Prayas Ray Barman,P0815,ACC,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,15000000,
+2019,SN0012,mini,Akshdeep Nath,P0746,REC  1,India,6,Uncapped,Punjab Kings,T0007,Royal Challengers Bengaluru,,T0004,2000000,36000000,Kings XI Punjab. Gujarat Lions
+2019,SN0012,mini,Jonny Bairstow,P0816,,England,0,Capped, ,,Sunrisers Hyderabad,,T0008,15000000,22000000,
+2019,SN0012,mini,Wriddhiman Saha,P0090,,India,115,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,10000000,12000000,"Sunrisers Hyderabad, Kings XI Punjab, Chennai Super Kings, Kolkata Knight Riders"
+2019,SN0012,mini,Martin Guptill,P0751,REC  1,New Zealand,10,Capped, ,,Sunrisers Hyderabad,,T0008,10000000,10000000,"Kings XI Punjab, Mumbai Indians"
+2020,SN0013,mini,Sam Curran,P0471,,England,16,Capped,Punjab Kings,T0007,Chennai Super Kings,,T0001,10000000,55000000,KXIP
+2020,SN0013,mini,Piyush Chawla,P0034,,India,157,Capped,Kolkata Knight Riders,T0003,Chennai Super Kings,,T0001,10000000,67500000,"KXIP, KKR"
+2020,SN0013,mini,Josh Hazlewood,P0618,,Australia,0,Capped, ,,Chennai Super Kings,,T0001,20000000,20000000,MI
+2020,SN0013,mini,R Sai Kishore,P0548,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2020,SN0013,mini,Jason Roy,P0765,,England,8,Capped, ,,Delhi Capitals,,T0006,15000000,15000000,"GL, DD"
+2020,SN0013,mini,Chris Woakes,P0766,,England,18,Capped, ,,Delhi Capitals,,T0006,15000000,15000000,"KKR, RCB"
+2020,SN0013,mini,Alex Carey,P0837,,Australia,0,Capped, ,,Delhi Capitals,,T0006,5000000,24000000,
+2020,SN0013,mini,Shimron Hetmyer,P0589,,Guyana,5,Capped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,5000000,77500000,RCB
+2020,SN0013,mini,Mohit Sharma,P0509,,India,85,Capped,Chennai Super Kings,T0001,Delhi Capitals,,T0006,5000000,5000000,"CSK, KXIP"
+2020,SN0013,mini,Tushar Deshpande,P0449,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,
+2020,SN0013,mini,Marcus Stoinis,P0624,,Australia,29,Capped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,10000000,48000000,"RCB, KXIP, DD"
+2020,SN0013,mini,Lalit Yadav,P0839,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,
+2020,SN0013,mini,Glenn Maxwell,P0308,,Australia,69,Capped, ,,Punjab Kings,,T0007,20000000,107500000,"MI, KXIP, DD"
+2020,SN0013,mini,Sheldon Cottrell,P0836,,Jamaica,0,Capped, ,,Punjab Kings,,T0007,5000000,85000000,
+2020,SN0013,mini,Deepak Hooda,P0469,,India,61,Uncapped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,4000000,5000000,"RR, SRH"
+2020,SN0013,mini,Ishan Porel,P0840,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2020,SN0013,mini,Ravi Bishnoi,P0516,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,20000000,
+2020,SN0013,mini,James Neesham,P0690,,New Zealand,4,Capped, ,,Punjab Kings,,T0007,5000000,5000000,"DD, KKR"
+2020,SN0013,mini,Chris Jordan,P0755,,England,11,Capped, ,,Punjab Kings,,T0007,7500000,30000000,"RCB, SRH"
+2020,SN0013,mini,Tajinder Singh Dhillon,P0782,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,MI
+2020,SN0013,mini,Prabhsimran Singh,P0553,,India,1,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,2000000,5500000,KXIP
+2020,SN0013,mini,Eoin Morgan,P0252,,England,52,Capped, ,,Kolkata Knight Riders,,T0003,20000000,52500000,"RCB, KKR, SRH, KXIP"
+2020,SN0013,mini,Pat Cummins,P0441,,Australia,16,Capped, ,,Kolkata Knight Riders,,T0003,20000000,155000000,"MI, KKR, DD"
+2020,SN0013,mini,Rahul Tripathi,P0596,,India,34,Uncapped,Rajasthan Royals,T0005,Kolkata Knight Riders,,T0003,2000000,6000000,"RPS, RR"
+2020,SN0013,mini,Varun Chakravarthy,P0408,,India,1,Uncapped,Punjab Kings,T0007,Kolkata Knight Riders,,T0003,3000000,40000000,KXIP
+2020,SN0013,mini,M Siddharth,P0520,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2020,SN0013,mini,Chris Green,P0849,,Australia,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2020,SN0013,mini,Tom Banton,P0851,,England,0,Uncapped, ,,Kolkata Knight Riders,,T0003,10000000,10000000,
+2020,SN0013,mini,Pravin Tambe,P0542,,India,33,Capped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,"RR, GL, SRH"
+2020,SN0013,mini,Nikhil Naik,P0720,,India,3,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,2000000,2000000,"KKR, KXIP"
+2020,SN0013,mini,Chris Lynn,P0388,,Australia,41,Capped,Kolkata Knight Riders,T0003,Mumbai Indians,,T0002,20000000,20000000,"DCH, SRH, KKR"
+2020,SN0013,mini,Nathan Coulter Nile,P0647,,Australia,26,Capped,Royal Challengers Bengaluru,T0004,Mumbai Indians,,T0002,10000000,80000000,"MI, DD, KKR, RCB"
+2020,SN0013,mini,Saurabh Tiwary,P0148,,India,81,Capped, ,,Mumbai Indians,,T0002,5000000,5000000,"RCB, DD, RPS, MI"
+2020,SN0013,mini,Mohsin Khan,P0784,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,MI
+2020,SN0013,mini,Digvijay Deshmukh,P0834,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2020,SN0013,mini,Prince Balwant Rai,P0835,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2020,SN0013,mini,Robin Uthappa,P0067,,India,177,Capped,Kolkata Knight Riders,T0003,Rajasthan Royals,,T0005,15000000,30000000,"MI, RCB, PWI, KKR"
+2020,SN0013,mini,Jaydev Unadkat,P0269,,India,73,Capped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,10000000,30000000,"KKR, RCB, DD, RPS, RR"
+2020,SN0013,mini,Yashasvi Jaiswal,P0444,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,24000000,
+2020,SN0013,mini,Anuj Rawat,P0560,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,8000000,
+2020,SN0013,mini,Akash Singh,P0984,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2020,SN0013,mini,Kartik Tyagi,P0848,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,13000000,
+2020,SN0013,mini,David Miller,P0361,,South Africa,79,Capped,Punjab Kings,T0007,Rajasthan Royals,,T0005,7500000,7500000,KXIP
+2020,SN0013,mini,Oshane Thomas,P0827,,Jamaica,4,Capped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,5000000,5000000,RR
+2020,SN0013,mini,Aniruddha Joshi,P0804,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,RCB
+2020,SN0013,mini,Andrew Tye,P0726,,Australia,0,Capped,Punjab Kings,T0007,Rajasthan Royals,,T0005,10000000,10000000,"CSK, GL, KXIP"
+2020,SN0013,mini,Tom Curran,P0803,,England,5,Capped, ,,Rajasthan Royals,,T0005,10000000,10000000,KKR
+2020,SN0013,mini,Aaron Finch,P0280,,Australia,75,Capped, ,,Royal Challengers Bengaluru,,T0004,10000000,44000000,"RR, DD, PWI, SRH, MI, GL, KXIP"
+2020,SN0013,mini,Chris Morris,P0663,,South Africa,61,Capped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,15000000,100000000,"CSK, RR, DC"
+2020,SN0013,mini,Josh Philippe,P0842,,Australia,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2020,SN0013,mini,Kane Richardson,P0653,,Australia,14,Capped, ,,Royal Challengers Bengaluru,,T0004,15000000,40000000,"PWI, RR, RCB"
+2020,SN0013,mini,Pavan Deshpande,P0805,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,RCB
+2020,SN0013,mini,Dale Steyn,P0053,,South Africa,92,Capped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,20000000,20000000,"RCB, DCH, GL, SRH"
+2020,SN0013,mini,Shahbaz Ahmed,P0514,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2020,SN0013,mini,Isuru Udana,P0847,,Sri Lanka,0,Capped, ,,Royal Challengers Bengaluru,,T0004,5000000,5000000,
+2020,SN0013,mini,Virat Singh,P0843,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,19000000,
+2020,SN0013,mini,Priyam Garg,P0841,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,19000000,
+2020,SN0013,mini,Mitchell Marsh,P0272,,Australia,20,Capped, ,,Sunrisers Hyderabad,,T0008,20000000,20000000,"DCH, PWI, RPS"
+2020,SN0013,mini,Bavanaka Sandeep,P0844,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,
+2020,SN0013,mini,Fabian Allen,P0845,,Jamaica,0,Capped, ,,Sunrisers Hyderabad,,T0008,5000000,5000000,
+2020,SN0013,mini,Abdul Samad,P0521,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,
+2020,SN0013,mini,Sanjay Yadav,P0846,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,KKR
+2021,SN0014,mini,Moeen Ali,P0423,,England,19,Capped,Royal Challengers Bengaluru,T0004,Chennai Super Kings,,T0001,20000000,70000000,RCB
+2021,SN0014,mini,Krishnappa Gowtham,P0764,,India,24,Uncapped,Punjab Kings,T0007,Chennai Super Kings,,T0001,2000000,92500000,"MI, RR, PBKS"
+2021,SN0014,mini,Cheteshwar Pujara,P0246,,India,30,Capped, ,,Chennai Super Kings,,T0001,5000000,5000000,"KKR, RCB & PBKS"
+2021,SN0014,mini,Harishankar Reddy,P0856,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2021,SN0014,mini,Bhagath Varma,P0855,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2021,SN0014,mini,Chezhian Harinishanth,P0857,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2021,SN0014,mini,Steve Smith,P0335,,Australia,95,Capped,Rajasthan Royals,T0005,Delhi Capitals,,T0006,20000000,22000000,"RCB, PWI, RPS & RR"
+2021,SN0014,mini,Umesh Yadav,P0233,,India,121,Capped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,10000000,10000000,"DC, KKR & RCB"
+2021,SN0014,mini,Ripal Patel,P0859,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,
+2021,SN0014,mini,Vishnu Vinod,P0566,,India,3,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,RCB
+2021,SN0014,mini,Lukman Hussain Meriwala,P0858,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,
+2021,SN0014,mini,Manimaran Siddharth,P0520,,India,0,Uncapped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,2000000,2000000,KKR
+2021,SN0014,mini,Tom Curran,P0803,,England,10,Capped,Rajasthan Royals,T0005,Delhi Capitals,,T0006,15000000,52500000,KKR & RR
+2021,SN0014,mini,Sam Billings,P0742,,England,22,Capped, ,,Delhi Capitals,,T0006,20000000,20000000,DC & CSK
+2021,SN0014,mini,Shakib Al Hasan,P0317,,Bangladesh,63,Capped, ,,Kolkata Knight Riders,,T0003,20000000,32000000,KKR & SRH
+2021,SN0014,mini,Sheldon Jackson,P0685,,India,4,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,KKR & RCB
+2021,SN0014,mini,Vaibhav Arora,P0593,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2021,SN0014,mini,Karun Nair,P0375,,India,73,Capped,Punjab Kings,T0007,Kolkata Knight Riders,,T0003,5000000,5000000,"RCB, RR, DC & PBKS"
+2021,SN0014,mini,Harbhajan Singh,P0164,,India,160,Capped,Chennai Super Kings,T0001,Kolkata Knight Riders,,T0003,20000000,20000000,"MI, CSK"
+2021,SN0014,mini,Ben Cutting,P0702,,Australia,21,Capped, ,,Kolkata Knight Riders,,T0003,7500000,7500000,"PBKS, RR, SRH & MI"
+2021,SN0014,mini,Venkatesh Iyer,P0403,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2021,SN0014,mini,Pawan Negi,P0329,,India,50,Capped,Royal Challengers Bengaluru,T0004,Kolkata Knight Riders,,T0003,5000000,5000000,"DC, CSK & RCB"
+2021,SN0014,mini,Adam Milne,P0731,,New Zealand,5,Capped, ,,Mumbai Indians,,T0002,5000000,32000000,"RCB, MI"
+2021,SN0014,mini,Nathan Coulter Nile,P0647,,Australia,33,Capped,Mumbai Indians,T0002,Mumbai Indians,,T0002,15000000,50000000,"MI, DC, KKR & RCB"
+2021,SN0014,mini,Piyush Chawla,P0034,,India,164,Capped,Chennai Super Kings,T0001,Mumbai Indians,,T0002,5000000,24000000,"PBKS, KKR & CSK"
+2021,SN0014,mini,James Neesham,P0690,,New Zealand,0,Capped,Punjab Kings,T0007,Mumbai Indians,,T0002,5000000,5000000,"KKR, DC & PBKS"
+2021,SN0014,mini,Yudhvir Charak,P0461,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2021,SN0014,mini,Marco Jansen,P0625,,South Africa,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2021,SN0014,mini,Arjun Tendulkar,P0497,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2021,SN0014,mini,Dawid Malan,P0863,,England,0,Capped, ,,Punjab Kings,,T0007,15000000,15000000,
+2021,SN0014,mini,Jhye Richardson,P0860,,Australia,0,Capped, ,,Punjab Kings,,T0007,15000000,140000000,
+2021,SN0014,mini,Shahrukh Khan,P0546,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,52500000,
+2021,SN0014,mini,Riley Meredith,P0861,,Australia,0,Uncapped, ,,Punjab Kings,,T0007,4000000,80000000,
+2021,SN0014,mini,Moises Henriques,P0191,,Australia,57,Capped, ,,Punjab Kings,,T0007,10000000,42000000,"KKR, DC, MI, PBKS, RCB & SRH"
+2021,SN0014,mini,Jalaj Saxena,P0644,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,3000000,"MI, RCB & DC"
+2021,SN0014,mini,Utkarsh Singh,P0864,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2021,SN0014,mini,Fabian Allen,P0845,,Jamaica,0,Capped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,7500000,7500000,SRH
+2021,SN0014,mini,Saurabh Kumar,P0762,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,RPS
+2021,SN0014,mini,Shivam Dube,P0470,,India,15,Capped,Royal Challengers Bengaluru,T0004,Rajasthan Royals,,T0005,5000000,44000000,RCB
+2021,SN0014,mini,Chris Morris,P0663,,South Africa,70,Capped,Royal Challengers Bengaluru,T0004,Rajasthan Royals,,T0005,7500000,162500000,"CSK, RR, DC & RCB"
+2021,SN0014,mini,Mustafizur Rahman,P0672,,Bangladesh,24,Capped, ,,Rajasthan Royals,,T0005,10000000,10000000,MI & SRH
+2021,SN0014,mini,Chetan Sakariya,P0426,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,12000000,
+2021,SN0014,mini,K. C. Cariappa,P0708,,India,11,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,KKR & PBKS
+2021,SN0014,mini,Liam Livingstone,P0616,,England,4,Capped, ,,Rajasthan Royals,,T0005,7500000,7500000,RR
+2021,SN0014,mini,Kuldip Yadav,P0862,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2021,SN0014,mini,Akash Singh,P0984,,India,0,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,2000000,2000000,RR
+2021,SN0014,mini,Glenn Maxwell,P0308,,Australia,82,Capped,Punjab Kings,T0007,Royal Challengers Bengaluru,,T0004,20000000,142500000,"MI, PBKS & DC"
+2021,SN0014,mini,Sachin Baby,P0451,,India,18,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,"RR, RCB, SRH"
+2021,SN0014,mini,Rajat Patidar,P0409,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2021,SN0014,mini,Mohammed Azharuddeen,P0854,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2021,SN0014,mini,Kyle Jamieson,P0677,,New Zealand,0,Capped, ,,Royal Challengers Bengaluru,,T0004,7500000,150000000,
+2021,SN0014,mini,Dan Christian,P0379,,Australia,40,Capped, ,,Royal Challengers Bengaluru,,T0004,7500000,48000000,"DCH, RCB, RPS & DC"
+2021,SN0014,mini,Suyash Prabhudessai,P0853,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2021,SN0014,mini,Kona Srikar Bharat,P0718,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,DC
+2021,SN0014,mini,Jagadeesha Suchith,P0713,,India,15,Uncapped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,2000000,3000000,"MI, PBKS & DC"
+2021,SN0014,mini,Kedar Jadhav,P0259,,India,87,Capped,Chennai Super Kings,T0001,Sunrisers Hyderabad,,T0008,20000000,20000000,"DC, KTK, RCB & CSK"
+2021,SN0014,mini,Mujeeb Ur Rahman,P0611,,Afghanistan,18,Capped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,15000000,15000000,PBKS
+2022,SN0015,mega,Robin Uthappa,P0067,,India,193,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,20000000,20000000,"MI, RCB, PWI, KKR, RR, CSK"
+2022,SN0015,mega,Dwayne Bravo,P0134,,West Indies,151,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,15000000,44000000,"MI, GL, CSK"
+2022,SN0015,mega,Ambati Rayudu,P0250,,India,175,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,20000000,67500000,CSK
+2022,SN0015,mega,Deepak Chahar,P0351,,India,63,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,20000000,140000000,"RPS, CSK"
+2022,SN0015,mega,KM Asif,P0786,,India,3,Uncapped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,2000000,2000000,CSK
+2022,SN0015,mega,Tushar Deshpande,P0449,,India,5,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,DC
+2022,SN0015,mega,Shivam Dube,P0470,,India,24,Capped,Rajasthan Royals,T0005,Chennai Super Kings,,T0001,5000000,40000000,"RCB, RR"
+2022,SN0015,mega,Maheesh Theekshana,P0592,,Sri Lanka,0,Capped, ,,Chennai Super Kings,,T0001,5000000,7000000,
+2022,SN0015,mega,Rajvardhan Hangargekar,P0985,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,3000000,15000000,
+2022,SN0015,mega,Simarjeet Singh,P0442,,India,0,Uncapped,Mumbai Indians,T0002,Chennai Super Kings,,T0001,2000000,2000000,MI
+2022,SN0015,mega,Devon Conway,P0485,,New Zealand,0,Capped, ,,Chennai Super Kings,,T0001,10000000,10000000,
+2022,SN0015,mega,Dwaine Pretorius,P0899,,South Africa,0,Capped, ,,Chennai Super Kings,,T0001,5000000,5000000,
+2022,SN0015,mega,Mitchell Santner,P0607,,New Zealand,6,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,10000000,19000000,CSK
+2022,SN0015,mega,Adam Milne,P0731,,New Zealand,9,Capped,Mumbai Indians,T0002,Chennai Super Kings,,T0001,15000000,19000000,"RCB, MI"
+2022,SN0015,mega,Subhranshu Senapati,P0871,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2022,SN0015,mega,Mukesh Choudhary,P0487,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2022,SN0015,mega,Prashant Solanki,P0872,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,12000000,
+2022,SN0015,mega,C. Hari Nishanth,P0857,,India,0,Uncapped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,2000000,2000000,CSK
+2022,SN0015,mega,Narayan Jagadeesan,P0792,,India,5,Uncapped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,2000000,2000000,CSK
+2022,SN0015,mega,Chris Jordan,P0755,,England,24,Capped,Punjab Kings,T0007,Chennai Super Kings,,T0001,20000000,36000000,"RCB, SRH, PBKS"
+2022,SN0015,mega,K. Bhagath Varma,P0855,,India,0,Uncapped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,2000000,2000000,CSK
+2022,SN0015,mega,David Warner,P0182,,Australia,150,Capped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,20000000,62500000,"DC, SRH"
+2022,SN0015,mega,Mitchell Marsh,P0272,,Australia,21,Capped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,20000000,65000000,"DCH, PWI, RPS, SRH"
+2022,SN0015,mega,Shardul Thakur,P0515,,India,61,Capped,Chennai Super Kings,T0001,Delhi Capitals,,T0006,20000000,107500000,"PBKS, RPS, CSK"
+2022,SN0015,mega,Mustafizur Rahman,P0672,,Bangladesh,38,Capped,Rajasthan Royals,T0005,Delhi Capitals,,T0006,20000000,20000000,"SRH, MI, RR"
+2022,SN0015,mega,Kuldeep Yadav,P0508,,India,45,Capped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,10000000,20000000,"MI, KKR"
+2022,SN0015,mega,Ashwin Hebbar,P0877,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,
+2022,SN0015,mega,Sarfaraz Khan,P0729,,India,40,Uncapped,Punjab Kings,T0007,Delhi Capitals,,T0006,2000000,2000000,"RCB, PBKS"
+2022,SN0015,mega,Kamlesh Nagarkoti,P0478,,India,11,Uncapped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,4000000,11000000,KKR
+2022,SN0015,mega,K. S. Bharat,P0718,,India,8,Uncapped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,2000000,20000000,"DC, RCB"
+2022,SN0015,mega,Mandeep Singh,P0257,,India,105,Capped,Punjab Kings,T0007,Delhi Capitals,,T0006,5000000,11000000,"RCB, KKR, PBKS"
+2022,SN0015,mega,Khaleel Ahmed,P0597,,India,24,Capped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,5000000,52500000,"DC, SRH"
+2022,SN0015,mega,Chetan Sakariya,P0426,,India,14,Capped,Rajasthan Royals,T0005,Delhi Capitals,,T0006,5000000,42000000,RR
+2022,SN0015,mega,Lalit Yadav,P0839,,India,7,Uncapped,Delhi Capitals,T0006,Delhi Capitals,,T0006,2000000,6500000,DC
+2022,SN0015,mega,Ripal Patel,P0859,,India,2,Uncapped,Delhi Capitals,T0006,Delhi Capitals,,T0006,2000000,2000000,DC
+2022,SN0015,mega,Yash Dhull,P0878,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,5000000,
+2022,SN0015,mega,Rovman Powell,P0424,,West Indies,0,Capped, ,,Delhi Capitals,,T0006,7500000,28000000,KKR
+2022,SN0015,mega,Pravin Dubey,P0563,,India,3,Uncapped,Delhi Capitals,T0006,Delhi Capitals,,T0006,2000000,5000000,"RCB, DC"
+2022,SN0015,mega,Lungi Ngidi,P0621,,South Africa,14,Capped,Chennai Super Kings,T0001,Delhi Capitals,,T0006,5000000,5000000,CSK
+2022,SN0015,mega,Tim Seifert,P0681,,New Zealand,1,Capped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,5000000,5000000,KKR
+2022,SN0015,mega,Vicky Ostwal,P0879,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,
+2022,SN0015,mega,Mohammed Shami,P0443,,India,77,Capped,Punjab Kings,T0007,Gujarat Titans,,T0009,20000000,62500000,"KKR, DC, PBKS"
+2022,SN0015,mega,Jason Roy,P0765,,England,13,Capped,Sunrisers Hyderabad,T0008,Gujarat Titans,,T0009,20000000,20000000,"GL, DC, SRH"
+2022,SN0015,mega,Lockie Ferguson,P0577,,New Zealand,22,Capped,Kolkata Knight Riders,T0003,Gujarat Titans,,T0009,20000000,100000000,"RPS, KKR"
+2022,SN0015,mega,Abhinav Manohar Sadarangani,P0440,,India,0,Uncapped, ,,Gujarat Titans,,T0009,2000000,26000000,
+2022,SN0015,mega,Rahul Tewatia,P0547,,India,48,Uncapped,Rajasthan Royals,T0005,Gujarat Titans,,T0009,4000000,90000000,"PBKS, DC, RR"
+2022,SN0015,mega,Noor Ahmad,P0472,,Afghanistan,0,Uncapped, ,,Gujarat Titans,,T0009,3000000,3000000,
+2022,SN0015,mega,Ravisrinivasan Sai Kishore,P0548,,India,0,Uncapped,Chennai Super Kings,T0001,Gujarat Titans,,T0009,2000000,30000000,CSK
+2022,SN0015,mega,Dominic Drakes,P0870,,West Indies,0,Capped,Chennai Super Kings,T0001,Gujarat Titans,,T0009,7500000,11000000,CSK
+2022,SN0015,mega,Jayant Yadav,P0567,,India,19,Capped,Mumbai Indians,T0002,Gujarat Titans,,T0009,10000000,17000000,"DC, MI"
+2022,SN0015,mega,Vijay Shankar,P0479,,India,47,Capped,Sunrisers Hyderabad,T0008,Gujarat Titans,,T0009,5000000,14000000,"CSK, DC, SRH"
+2022,SN0015,mega,Darshan Nalkande,P0519,,India,0,Uncapped,Punjab Kings,T0007,Gujarat Titans,,T0009,2000000,2000000,PBKS
+2022,SN0015,mega,Yash Dayal,P0414,,India,0,Uncapped, ,,Gujarat Titans,,T0009,2000000,32000000,
+2022,SN0015,mega,Alzarri Joseph,P0831,,West Indies,3,Capped, ,,Gujarat Titans,,T0009,7500000,24000000,MI
+2022,SN0015,mega,Pradeep Sangwan,P0112,,India,39,Uncapped, ,,Gujarat Titans,,T0009,2000000,2000000,"DC, KKR, GL, MI"
+2022,SN0015,mega,David Miller,P0361,,South Africa,89,Capped,Rajasthan Royals,T0005,Gujarat Titans,,T0009,10000000,30000000,"PBKS, RR"
+2022,SN0015,mega,Wriddhiman Saha,P0090,,India,133,Capped,Sunrisers Hyderabad,T0008,Gujarat Titans,,T0009,10000000,19000000,"KKR, CSK, PBKS, SRH"
+2022,SN0015,mega,Matthew Wade,P0890,,Australia,3,Capped, ,,Gujarat Titans,,T0009,20000000,24000000,DC
+2022,SN0015,mega,Gurkeerat Singh,P0399,,India,41,Capped,Kolkata Knight Riders,T0003,Gujarat Titans,,T0009,5000000,5000000,"PBKS, DC, RCB, KKR"
+2022,SN0015,mega,Varun Aaron,P0318,,India,50,Capped, ,,Gujarat Titans,,T0009,5000000,5000000,"DC, RCB, PBKS, RR"
+2022,SN0015,mega,B. Sai Sudharshan,P0545,,India,0,Uncapped, ,,Gujarat Titans,,T0009,2000000,2000000,
+2022,SN0015,mega,Pat Cummins,P0441,,Australia,37,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,20000000,72500000,"DC, MI, KKR"
+2022,SN0015,mega,Shreyas Iyer,P0555,,India,87,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,20000000,122500000,DC
+2022,SN0015,mega,Nitish Rana,P0446,,India,77,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,15000000,80000000,"MI, KKR"
+2022,SN0015,mega,Shivam Mavi,P0800,,India,26,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,4000000,72500000,KKR
+2022,SN0015,mega,Sheldon Jackson,P0685,,India,4,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,3000000,6000000,"RCB, KKR"
+2022,SN0015,mega,Ajinkya Rahane,P0154,,India,151,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,10000000,10000000,"MI, RPS, RR, DC"
+2022,SN0015,mega,Rinku Singh,P0404,,India,11,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,2000000,5500000,"PBKS, KKR"
+2022,SN0015,mega,Anukul Roy,P0416,,India,1,Uncapped,Mumbai Indians,T0002,Kolkata Knight Riders,,T0003,2000000,2000000,MI
+2022,SN0015,mega,Rasikh Salam Dar,P0412,,India,1,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,MI
+2022,SN0015,mega,Baba Indrajith,P0874,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2022,SN0015,mega,Chamika Karunaratne,P0873,,Sri Lanka,0,Capped, ,,Kolkata Knight Riders,,T0003,5000000,5000000,
+2022,SN0015,mega,Abhijeet Tomar,P0875,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,4000000,
+2022,SN0015,mega,Pratham Singh,P0771,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,GL
+2022,SN0015,mega,Ashok Sharma,P0462,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,5000000,
+2022,SN0015,mega,Sam Billings,P0742,,England,22,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,20000000,20000000,"CSK, DC"
+2022,SN0015,mega,Alex Hales,P0733,,England,6,Capped, ,,Kolkata Knight Riders,,T0003,15000000,15000000,"MI, SRH"
+2022,SN0015,mega,Tim Southee,P0703,,New Zealand,43,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,15000000,15000000,"CSK, RR, MI, RCB, KKR"
+2022,SN0015,mega,Ramesh Kumar,P0876,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2022,SN0015,mega,Mohammad Nabi,P0758,,Afghanistan,17,Capped,Sunrisers Hyderabad,T0008,Kolkata Knight Riders,,T0003,10000000,10000000,SRH
+2022,SN0015,mega,Umesh Yadav,P0233,,India,121,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,20000000,20000000,"DC, KKR, RCB"
+2022,SN0015,mega,Aman Khan,P0983,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2022,SN0015,mega,Quinton de Kock,P0402,,South Africa,77,Capped,Mumbai Indians,T0002,Lucknow Super Giants,,T0010,20000000,67500000,"SRH, DC, RCB, MI"
+2022,SN0015,mega,Manish Pandey,P0064,,India,154,Capped,Sunrisers Hyderabad,T0008,Lucknow Super Giants,,T0010,15000000,46000000,"MI, RCB, PWI, KKR, SRH"
+2022,SN0015,mega,Jason Holder,P0664,,West Indies,26,Capped,Sunrisers Hyderabad,T0008,Lucknow Super Giants,,T0010,15000000,87500000,"CSK, KKR, SRH"
+2022,SN0015,mega,Deepak Hooda,P0469,,India,80,Capped,Punjab Kings,T0007,Lucknow Super Giants,,T0010,7500000,57500000,"RR, SRH, PBKS"
+2022,SN0015,mega,Krunal Pandya,P0411,,India,84,Capped,Mumbai Indians,T0002,Lucknow Super Giants,,T0010,20000000,82500000,MI
+2022,SN0015,mega,Mark Wood,P0781,,England,1,Capped, ,,Lucknow Super Giants,,T0010,20000000,75000000,CSK
+2022,SN0015,mega,Avesh Khan,P0532,,India,25,Uncapped,Delhi Capitals,T0006,Lucknow Super Giants,,T0010,2000000,100000000,"RCB, DC"
+2022,SN0015,mega,Ankit Rajpoot,P0660,,India,29,Uncapped, ,,Lucknow Super Giants,,T0010,2000000,5000000,"CSK, KKR, PBKS, RR"
+2022,SN0015,mega,Krishnappa Gowtham,P0764,,India,24,Capped,Chennai Super Kings,T0001,Lucknow Super Giants,,T0010,5000000,9000000,"MI, RR, PBKS, CSK"
+2022,SN0015,mega,Dushmantha Chameera,P0526,,Sri Lanka,0,Capped,Royal Challengers Bengaluru,T0004,Lucknow Super Giants,,T0010,5000000,20000000,"RR, RCB"
+2022,SN0015,mega,Shahbaz Nadeem,P0309,,India,72,Capped,Sunrisers Hyderabad,T0008,Lucknow Super Giants,,T0010,5000000,5000000,"DC, SRH"
+2022,SN0015,mega,Manan Vohra,P0668,,India,53,Uncapped,Rajasthan Royals,T0005,Lucknow Super Giants,,T0010,2000000,2000000,"PBKS, RCB, RR"
+2022,SN0015,mega,Mohsin Khan,P0784,,India,0,Uncapped,Mumbai Indians,T0002,Lucknow Super Giants,,T0010,2000000,2000000,MI
+2022,SN0015,mega,Ayush Badoni,P0510,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,2000000,2000000,
+2022,SN0015,mega,Kyle Mayers,P0900,,West Indies,0,Capped, ,,Lucknow Super Giants,,T0010,5000000,5000000,
+2022,SN0015,mega,Karan Sharma,P0891,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,2000000,2000000,
+2022,SN0015,mega,Evin Lewis,P0780,,West Indies,21,Capped,Rajasthan Royals,T0005,Lucknow Super Giants,,T0010,20000000,20000000,"MI, RR"
+2022,SN0015,mega,Mayank Yadav,P0537,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,2000000,2000000,
+2022,SN0015,mega,Ishan Kishan,P0436,,India,61,Capped,Mumbai Indians,T0002,Mumbai Indians,,T0002,15000000,152500000,"GL, MI"
+2022,SN0015,mega,Dewald Brevis,P0630,,South Africa,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,30000000,
+2022,SN0015,mega,Basil Thampi,P0768,,India,20,Uncapped,Sunrisers Hyderabad,T0008,Mumbai Indians,,T0002,3000000,3000000,"GL, SRH"
+2022,SN0015,mega,Murugan Ashwin,P0734,,India,34,Uncapped,Punjab Kings,T0007,Mumbai Indians,,T0002,2000000,16000000,"RPS, DC, RCB, PBKS"
+2022,SN0015,mega,Jaydev Unadkat,P0269,,India,86,Capped,Rajasthan Royals,T0005,Mumbai Indians,,T0002,7500000,13000000,"KKR, DC, RCB, RPS, RR"
+2022,SN0015,mega,Mayank Markande,P0425,,India,18,Capped,Rajasthan Royals,T0005,Mumbai Indians,,T0002,5000000,6500000,"MI, RR"
+2022,SN0015,mega,Tilak Varma,P0474,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,17000000,
+2022,SN0015,mega,R. Sanjay Yadav,P0846,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,5000000,"KKR, SRH"
+2022,SN0015,mega,Jofra Archer,P0591,,England,35,Capped,Rajasthan Royals,T0005,Mumbai Indians,,T0002,20000000,80000000,RR
+2022,SN0015,mega,Daniel Sams,P0838,,Australia,5,Capped,Royal Challengers Bengaluru,T0004,Mumbai Indians,,T0002,10000000,26000000,"DC, RCB"
+2022,SN0015,mega,Tymal Mills,P0757,,England,5,Capped, ,,Mumbai Indians,,T0002,10000000,15000000,RCB
+2022,SN0015,mega,Tim David,P0617,,Australia,1,Capped,Royal Challengers Bengaluru,T0004,Mumbai Indians,,T0002,4000000,82500000,RCB
+2022,SN0015,mega,Riley Meredith,P0861,,Australia,5,Capped,Punjab Kings,T0007,Mumbai Indians,,T0002,10000000,10000000,PBKS
+2022,SN0015,mega,Mohammed Arshad Khan,P0549,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2022,SN0015,mega,Anmolpreet Singh,P0822,,India,1,Uncapped,Mumbai Indians,T0002,Mumbai Indians,,T0002,2000000,2000000,MI
+2022,SN0015,mega,Ramandeep Singh,P0405,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2022,SN0015,mega,Rahul Buddhi,P0881,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2022,SN0015,mega,Hrithik Shokeen,P0880,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2022,SN0015,mega,Arjun Tendulkar,P0497,,India,0,Uncapped,Mumbai Indians,T0002,Mumbai Indians,,T0002,2000000,3000000,MI
+2022,SN0015,mega,Aryan Juyal,P0535,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2022,SN0015,mega,Fabian Allen,P0845,,West Indies,4,Capped,Punjab Kings,T0007,Mumbai Indians,,T0002,7500000,7500000,"SRH, PBKS"
+2022,SN0015,mega,Shikhar Dhawan,P0009,,India,192,Capped,Delhi Capitals,T0006,Punjab Kings,,T0007,20000000,82500000,"MI, DCH, SRH, DC"
+2022,SN0015,mega,Kagiso Rabada,P0551,,South Africa,50,Capped,Delhi Capitals,T0006,Punjab Kings,,T0007,20000000,92500000,DC
+2022,SN0015,mega,Jonny Bairstow,P0816,,England,28,Capped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,10000000,67500000,SRH
+2022,SN0015,mega,Rahul Chahar,P0457,,India,42,Capped,Mumbai Indians,T0002,Punjab Kings,,T0007,7500000,52500000,"RPS, MI"
+2022,SN0015,mega,M. Shahrukh Khan,P0546,,India,11,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,4000000,90000000,PBKS
+2022,SN0015,mega,Harpreet Brar,P0565,,India,10,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,2000000,38000000,PBKS
+2022,SN0015,mega,Prabhsimran Singh,P0553,,India,5,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,2000000,6000000,PBKS
+2022,SN0015,mega,Jitesh Sharma,P0410,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,MI
+2022,SN0015,mega,Ishan Porel,P0840,,India,1,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,2000000,2500000,PBKS
+2022,SN0015,mega,Liam Livingstone,P0616,,England,9,Capped,Rajasthan Royals,T0005,Punjab Kings,,T0007,10000000,115000000,RR
+2022,SN0015,mega,Odean Smith,P0883,,West Indies,0,Capped, ,,Punjab Kings,,T0007,10000000,60000000,
+2022,SN0015,mega,Sandeep Sharma,P0450,,India,99,Capped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,5000000,5000000,"PBKS, SRH"
+2022,SN0015,mega,Raj Bawa,P0484,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,20000000,
+2022,SN0015,mega,Rishi Dhawan,P0645,,India,26,Capped, ,,Punjab Kings,,T0007,5000000,5500000,"MI, PBKS, KKR"
+2022,SN0015,mega,Prerak Mankad,P0887,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2022,SN0015,mega,Vaibhav Arora,P0593,,India,0,Uncapped,Kolkata Knight Riders,T0003,Punjab Kings,,T0007,2000000,20000000,KKR
+2022,SN0015,mega,Writtick Chatterjee,P0886,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2022,SN0015,mega,Baltej Singh,P0885,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2022,SN0015,mega,Ansh Patel,P0888,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2022,SN0015,mega,Nathan Ellis,P0473,,Australia,3,Capped,Punjab Kings,T0007,Punjab Kings,,T0007,7500000,7500000,PBKS
+2022,SN0015,mega,Atharva Taide,P0459,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2022,SN0015,mega,Bhanuka Rajapaksa,P0882,,Sri Lanka,0,Capped, ,,Punjab Kings,,T0007,5000000,5000000,
+2022,SN0015,mega,Benny Howell,P0884,,England,0,Uncapped, ,,Punjab Kings,,T0007,4000000,4000000,
+2022,SN0015,mega,Ravichandran Ashwin,P0213,,India,167,Capped,Delhi Capitals,T0006,Rajasthan Royals,,T0005,20000000,50000000,"CSK, RPS, PBKS, DC"
+2022,SN0015,mega,Trent Boult,P0608,,New Zealand,62,Capped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,20000000,80000000,"SRH, KKR, DC, MI"
+2022,SN0015,mega,Shimron Hetmyer,P0589,,West Indies,31,Capped,Delhi Capitals,T0006,Rajasthan Royals,,T0005,15000000,85000000,"RCB, DC"
+2022,SN0015,mega,Devdutt Padikkal,P0418,,India,332,Capped,Royal Challengers Bengaluru,T0004,Rajasthan Royals,,T0005,15000000,77500000,RCB
+2022,SN0015,mega,Prasidh Krishna,P0599,,India,34,Capped,Kolkata Knight Riders,T0003,Rajasthan Royals,,T0005,10000000,100000000,KKR
+2022,SN0015,mega,Yuzvendra Chahal,P0295,,India,114,Capped,Royal Challengers Bengaluru,T0004,Rajasthan Royals,,T0005,20000000,65000000,"MI, RCB"
+2022,SN0015,mega,Riyan Parag,P0447,,India,30,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,3000000,38000000,RR
+2022,SN0015,mega,K. C. Cariappa,P0708,,India,11,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,2000000,3000000,"KKR, PBKS, RR"
+2022,SN0015,mega,Navdeep Saini,P0777,,India,28,Capped,Royal Challengers Bengaluru,T0004,Rajasthan Royals,,T0005,7500000,26000000,"DC, RCB"
+2022,SN0015,mega,Obed McCoy,P0896,,West Indies,0,Capped, ,,Rajasthan Royals,,T0005,7500000,7500000,
+2022,SN0015,mega,Anunay Singh,P0897,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2022,SN0015,mega,Kuldeep Sen,P0581,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2022,SN0015,mega,Karun Nair,P0375,,India,73,Capped,Kolkata Knight Riders,T0003,Rajasthan Royals,,T0005,5000000,14000000,"RCB, RR, DC, PBKS, KKR"
+2022,SN0015,mega,Dhruv Jurel,P0448,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2022,SN0015,mega,Tejas Baroka,P0770,,India,1,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,GL
+2022,SN0015,mega,Kuldip Yadav,P0862,,India,1,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,2000000,2000000,RR
+2022,SN0015,mega,Shubham Garhwal,P0898,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2022,SN0015,mega,James Neesham,P0690,,New Zealand,12,Capped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,15000000,15000000,"DC, KKR, PBKS, MI"
+2022,SN0015,mega,Nathan Coulter Nile,P0647,,Australia,38,Capped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,20000000,20000000,"DC, KKR, RCB, MI"
+2022,SN0015,mega,Rassie van der Dussen,P0894,,South Africa,0,Capped, ,,Rajasthan Royals,,T0005,10000000,10000000,
+2022,SN0015,mega,Daryl Mitchell,P0895,,New Zealand,0,Capped, ,,Rajasthan Royals,,T0005,7500000,7500000,
+2022,SN0015,mega,Faf du Plessis,P0286,,South Africa,100,Capped,Chennai Super Kings,T0001,Royal Challengers Bengaluru,,T0004,20000000,70000000,"CSK, RPS"
+2022,SN0015,mega,Harshal Patel,P0367,,India,63,Capped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,15000000,107500000,"MI, DC, RCB"
+2022,SN0015,mega,Wanindu Hasaranga,P0590,,Sri Lanka,2,Capped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,10000000,107500000,RCB
+2022,SN0015,mega,Dinesh Karthik,P0006,,India,213,Capped,Kolkata Knight Riders,T0003,Royal Challengers Bengaluru,,T0004,20000000,55000000,"DC, PBKS, MI, RCB, GL, KKR"
+2022,SN0015,mega,Josh Hazlewood,P0618,,Australia,12,Capped,Chennai Super Kings,T0001,Royal Challengers Bengaluru,,T0004,15000000,77500000,"MI, CSK"
+2022,SN0015,mega,Shahbaz Ahmed,P0514,,India,13,Uncapped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,3000000,24000000,RCB
+2022,SN0015,mega,Anuj Rawat,P0560,,India,2,Uncapped,Rajasthan Royals,T0005,Royal Challengers Bengaluru,,T0004,2000000,34000000,RR
+2022,SN0015,mega,Akash Deep,P0533,,India,0,Uncapped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,2000000,2000000,RCB
+2022,SN0015,mega,Mahipal Lomror,P0568,,India,11,Uncapped,Rajasthan Royals,T0005,Royal Challengers Bengaluru,,T0004,4000000,9500000,"DC, RR"
+2022,SN0015,mega,Finn Allen,P0852,,New Zealand,0,Capped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,5000000,8000000,RCB
+2022,SN0015,mega,Sherfane Rutherford,P0633,,West Indies,7,Capped,Sunrisers Hyderabad,T0008,Royal Challengers Bengaluru,,T0004,10000000,10000000,"DC, MI, SRH"
+2022,SN0015,mega,Jason Behrendorff,P0830,,Australia,5,Capped,Chennai Super Kings,T0001,Royal Challengers Bengaluru,,T0004,7500000,7500000,"MI, CSK"
+2022,SN0015,mega,Suyash Prabhudessai,P0853,,India,0,Uncapped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,2000000,3000000,RCB
+2022,SN0015,mega,Chama Milind,P0701,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2500000,"SRH, DC"
+2022,SN0015,mega,Aneeshwar Gautam,P0889,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,10000000,10000000,
+2022,SN0015,mega,Karn Sharma,P0219,,India,68,Capped,Chennai Super Kings,T0001,Royal Challengers Bengaluru,,T0004,5000000,5000000,"RCB, SRH, MI, CSK"
+2022,SN0015,mega,Siddharth Kaul,P0129,,India,54,Capped,Sunrisers Hyderabad,T0008,Royal Challengers Bengaluru,,T0004,7500000,7500000,"KKR, DC, SRH"
+2022,SN0015,mega,Luvnith Sisodia,P0417,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2022,SN0015,mega,David Willey,P0813,,England,3,Capped, ,,Royal Challengers Bengaluru,,T0004,20000000,20000000,CSK
+2022,SN0015,mega,Washington Sundar,P0561,,India,42,Capped,Royal Challengers Bengaluru,T0004,Sunrisers Hyderabad,,T0008,15000000,87500000,"RPS, RCB"
+2022,SN0015,mega,Nicholas Pooran,P0613,,West Indies,33,Capped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,15000000,107500000,"MI, PBKS"
+2022,SN0015,mega,T. Natarajan,P0525,,India,24,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,10000000,40000000,"PBKS, SRH"
+2022,SN0015,mega,Bhuvneshwar Kumar,P0336,,India,132,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,20000000,42000000,"RCB, PWI, SRH"
+2022,SN0015,mega,Priyam Garg,P0841,,India,19,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,2000000,2000000,SRH
+2022,SN0015,mega,Rahul Tripathi,P0596,,India,62,Uncapped,Kolkata Knight Riders,T0003,Sunrisers Hyderabad,,T0008,4000000,85000000,"RPS, RR, KKR"
+2022,SN0015,mega,Abhishek Sharma,P0435,,India,22,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,2000000,65000000,"DC, SRH"
+2022,SN0015,mega,Kartik Tyagi,P0848,,India,14,Uncapped,Rajasthan Royals,T0005,Sunrisers Hyderabad,,T0008,2000000,40000000,RR
+2022,SN0015,mega,Shreyas Gopal,P0489,,India,48,Uncapped,Rajasthan Royals,T0005,Sunrisers Hyderabad,,T0008,2000000,7500000,"MI, RR"
+2022,SN0015,mega,Jagadeesha Suchith,P0713,,India,17,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,2000000,2000000,"MI, DC, PBKS, SRH"
+2022,SN0015,mega,Aiden Markram,P0612,,South Africa,6,Capped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,10000000,26000000,PBKS
+2022,SN0015,mega,Marco Jansen,P0625,,South Africa,2,Capped,Mumbai Indians,T0002,Sunrisers Hyderabad,,T0008,5000000,42000000,MI
+2022,SN0015,mega,Romario Shepherd,P0620,,West Indies,0,Capped, ,,Sunrisers Hyderabad,,T0008,7500000,77500000,
+2022,SN0015,mega,Sean Abbott,P0727,,Australia,2,Capped, ,,Sunrisers Hyderabad,,T0008,2000000,24000000,RCB
+2022,SN0015,mega,Ravikumar Samarth,P0892,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,
+2022,SN0015,mega,Shashank Singh,P0556,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,"DC, RR"
+2022,SN0015,mega,Saurabh Dubey,P0893,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,
+2022,SN0015,mega,Vishnu Vinod,P0566,,India,3,Uncapped,Delhi Capitals,T0006,Sunrisers Hyderabad,,T0008,2000000,5000000,"RCB, DC"
+2022,SN0015,mega,Glenn Phillips,P0559,,New Zealand,3,Capped,Rajasthan Royals,T0005,Sunrisers Hyderabad,,T0008,15000000,15000000,RR
+2022,SN0015,mega,Fazalhaq Farooqi,P0595,,Afghanistan,0,Capped, ,,Sunrisers Hyderabad,,T0008,5000000,5000000,
+2023,SN0016,mini,Ajinkya Rahane,P0154,,India,158,Capped,Kolkata Knight Riders,T0003,Chennai Super Kings,,T0001,5000000,5000000,"Delhi Capitals,Rajasthan Royals,Rising Pune Supergiant,Mumbai Indians"
+2023,SN0016,mini,Ben Stokes,P0761,,England,43,Capped, ,,Chennai Super Kings,,T0001,20000000,162500000,"Rajasthan Royals,Rising Pune Supergiant"
+2023,SN0016,mini,Shaik Rasheed,P0481,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2023,SN0016,mini,Nishant Sindhu,P0575,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,6000000,
+2023,SN0016,mini,Kyle Jamieson,P0677,,New Zealand,9,Capped,Royal Challengers Bengaluru,T0004,Chennai Super Kings,,T0001,10000000,10000000,
+2023,SN0016,mini,Ajay Mandal,P0527,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,
+2023,SN0016,mini,Bhagath Varma,P0855,,India,0,Uncapped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,2000000,2000000,
+2023,SN0016,mini,Phil Salt,P0616,,England,0,Capped, ,,Delhi Capitals,,T0006,20000000,20000000,
+2023,SN0016,mini,Ishant Sharma,P0087,,India,93,Capped, ,,Delhi Capitals,,T0006,5000000,5000000,"Kolkata Knight Riders,Deccan Chargers,Sunrisers Hyderabad,Rising Pune Supergiants,Kings XI Punjab"
+2023,SN0016,mini,Mukesh Kumar,P0603,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,55000000,
+2023,SN0016,mini,Manish Pandey,P0064,,India,160,Capped,Lucknow Super Giants,T0010,Delhi Capitals,,T0006,10000000,24000000,"Mumbai Indians,Royal Challengers Bangalore,Pune Warriors India,Kolkata Knight Riders,Sunrisers Hyderabad"
+2023,SN0016,mini,Kane Williamson,P0725,,New Zealand,76,Capped,Sunrisers Hyderabad,T0008,Gujarat Titans,,T0009,20000000,20000000,
+2023,SN0016,mini,Odean Smith,P0883,,West Indies,6,Capped,Punjab Kings,T0007,Gujarat Titans,,T0009,5000000,5000000,
+2023,SN0016,mini,K. S. Bharat,P0718,,India,10,Uncapped,Delhi Capitals,T0006,Gujarat Titans,,T0009,2000000,12000000,Royal Challengers Bangalore
+2023,SN0016,mini,Shivam Mavi,P0800,,India,32,Uncapped,Kolkata Knight Riders,T0003,Gujarat Titans,,T0009,4000000,60000000,
+2023,SN0016,mini,Urvil Patel,P0676,,India,0,Uncapped, ,,Gujarat Titans,,T0009,2000000,2000000,
+2023,SN0016,mini,Josh Little,P0902,,Ireland,0,Capped, ,,Gujarat Titans,,T0009,5000000,44000000,
+2023,SN0016,mini,Mohit Sharma,P0509,,India,86,Capped, ,,Gujarat Titans,,T0009,5000000,5000000,"Kings XI Punjab,Chennai Super Kings,Delhi Capitals"
+2023,SN0016,mini,N Jagadeesan,P0792,,India,7,Uncapped,Chennai Super Kings,T0001,Kolkata Knight Riders,,T0003,2000000,9000000,
+2023,SN0016,mini,Vaibhav Arora,P0593,,India,5,Uncapped,Punjab Kings,T0007,Kolkata Knight Riders,,T0003,2000000,6000000,Kolkata Knight Riders
+2023,SN0016,mini,Suyash Sharma,P0413,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,
+2023,SN0016,mini,David Wiese,P0728,,Namibia,15,Associate, ,,Kolkata Knight Riders,,T0003,10000000,10000000,Royal Challengers Bangalore
+2023,SN0016,mini,Kulwant Khejroliya,P0570,,India,5,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,"Mumbai Indians,Royal Challengers Bangalore"
+2023,SN0016,mini,Litton Das,P0938,,Bangladesh,0,Capped, ,,Kolkata Knight Riders,,T0003,5000000,5000000,
+2023,SN0016,mini,Mandeep Singh,P0257,,India,108,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,5000000,5000000,"Kolkata Knight Riders,Royal Challengers Bangalore,Punjab Kings"
+2023,SN0016,mini,Shakib al Hasan,P0317,,Bangladesh,71,Capped, ,,Kolkata Knight Riders,,T0003,15000000,15000000,"Kolkata Knight Riders,Sunrisers Hyderabad"
+2023,SN0016,mini,Nicholas Pooran,P0613,,West Indies,47,Capped,Sunrisers Hyderabad,T0008,Lucknow Super Giants,,T0010,20000000,160000000,"Mumbai Indians,Punjab Kings"
+2023,SN0016,mini,Jaydev Unadkat,P0269,,India,91,Capped,Mumbai Indians,T0002,Lucknow Super Giants,,T0010,5000000,5000000,"Rising Pune Supergiants,Kolkata Knight Riders,Royal Challengers Bangalore,Delhi Daredevils,Rajasthan Royals"
+2023,SN0016,mini,Yash Thakur,P0579,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,2000000,4500000,
+2023,SN0016,mini,Romario Shepherd,P0620,,West Indies,3,Capped,Sunrisers Hyderabad,T0008,Lucknow Super Giants,,T0010,5000000,5000000,
+2023,SN0016,mini,Daniel Sams,P0838,,Australia,16,Capped,Mumbai Indians,T0002,Lucknow Super Giants,,T0010,7500000,7500000,"Delhi Capitals,Royal Challengers Bangalore"
+2023,SN0016,mini,Amit Mishra,P0002,,India,154,Capped, ,,Lucknow Super Giants,,T0010,5000000,5000000,"Deccan Chargers,Sunrisers Hyderabad,Delhi Capitals"
+2023,SN0016,mini,Prerak Mankad,P0887,,India,0,Uncapped,Punjab Kings,T0007,Lucknow Super Giants,,T0010,2000000,18000000,
+2023,SN0016,mini,Swapnil Singh,P0421,,India,5,Uncapped, ,,Lucknow Super Giants,,T0010,2000000,2000000,"Mumbai Indians,Kings XI Punjab"
+2023,SN0016,mini,Naveen ul Haq,P0912,,Afghanistan,0,Capped, ,,Lucknow Super Giants,,T0010,5000000,5000000,
+2023,SN0016,mini,Yudhvir Singh Charak,P0461,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,2000000,2000000,Mumbai Indians
+2023,SN0016,mini,Cameron Green,P0937,,Australia,0,Capped, ,,Mumbai Indians,,T0002,20000000,175000000,
+2023,SN0016,mini,Jhye Richardson,P0860,,Australia,3,Capped, ,,Mumbai Indians,,T0002,15000000,15000000,Punjab Kings
+2023,SN0016,mini,Piyush Chawla,P0034,,India,165,Capped, ,,Mumbai Indians,,T0002,5000000,5000000,"Kings XI Punjab,Kolkata Knight Riders,Chennai Super Kings,Mumbai Indians"
+2023,SN0016,mini,Duan Jansen,P0933,,South Africa,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2023,SN0016,mini,Vishnu Vinod,P0566,,India,3,Uncapped,Sunrisers Hyderabad,T0008,Mumbai Indians,,T0002,2000000,2000000,"Royal Challengers Bangalore,Delhi Capitals"
+2023,SN0016,mini,Shams Mulani,P0865,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,Delhi Capitals
+2023,SN0016,mini,Nehal Wadhera,P0562,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2023,SN0016,mini,Raghav Goyal,P0934,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,
+2023,SN0016,mini,Sam Curran,P0471,,England,32,Capped, ,,Punjab Kings,,T0007,20000000,185000000,"Chennai Super Kings,Kings XI Punjab"
+2023,SN0016,mini,Sikandar Raza,P0905,,Zimbabwe,0,Capped, ,,Punjab Kings,,T0007,5000000,5000000,
+2023,SN0016,mini,Harpreet Singh Bhatia,P0258,,India,4,Uncapped, ,,Punjab Kings,,T0007,2000000,4000000,"Kolkata Knight Riders,Pune Warriors India,Royal Challengers Bangalore"
+2023,SN0016,mini,Vidwath Kaverappa,P0907,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2023,SN0016,mini,Mohit Rathee,P0427,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2023,SN0016,mini,Shivam Singh,P0908,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,
+2023,SN0016,mini,Jason Holder,P0664,,West Indies,38,Capped,Lucknow Super Giants,T0010,Rajasthan Royals,,T0005,20000000,57500000,"Chennai Super Kings,Kolkata Knight Riders,Sunrisers Hyderabad"
+2023,SN0016,mini,Donavon Ferreira,P0517,,South Africa,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2023,SN0016,mini,Kunal Rathore,P0454,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2023,SN0016,mini,Adam Zampa,P0623,,Australia,14,Capped, ,,Rajasthan Royals,,T0005,15000000,15000000,"Rising Pune Supergiant,Royal Challengers Bangalore"
+2023,SN0016,mini,KM Asif,P0786,,India,3,Uncapped,Chennai Super Kings,T0001,Rajasthan Royals,,T0005,2000000,3000000,
+2023,SN0016,mini,Murugan Ashwin,P0734,,India,42,Uncapped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,2000000,2000000,"Rising Pune Supergiant,Delhi Daredevils,Royal Challengers Bangalore,Punjab Kings"
+2023,SN0016,mini,Akash Vasisht,P0923,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2023,SN0016,mini,Abdul Basith,P0922,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,
+2023,SN0016,mini,Joe Root,P0924,,England,0,Capped, ,,Rajasthan Royals,,T0005,10000000,10000000,
+2023,SN0016,mini,Reece Topley,P0600,,England,0,Capped, ,,Royal Challengers Bengaluru,,T0004,7500000,19000000,
+2023,SN0016,mini,Himanshu Sharma,P0932,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2023,SN0016,mini,Will Jacks,P0606,,England,0,Capped, ,,Royal Challengers Bengaluru,,T0004,15000000,32000000,
+2023,SN0016,mini,Manoj Bhandage,P0420,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2023,SN0016,mini,Rajan Kumar,P0930,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2023,SN0016,mini,Avinash Singh,P0931,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,6000000,
+2023,SN0016,mini,Sonu Yadav,P0929,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,
+2023,SN0016,mini,Rilee Rossouw,P0373,,South Africa,5,Capped, ,,Royal Challengers Bengaluru,,T0004,20000000,46000000,Royal Challengers Bangalore
+2023,SN0016,mini,Harry Brook,P0916,,England,0,Capped, ,,Sunrisers Hyderabad,,T0008,15000000,132500000,
+2023,SN0016,mini,Mayank Agarwal,P0366,,India,113,Capped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,10000000,82500000,"Rising Pune Supergiant,Delhi Daredevils,Royal Challengers Bangalore"
+2023,SN0016,mini,Heinrich Klaasen,P0438,,South Africa,7,Capped, ,,Sunrisers Hyderabad,,T0008,10000000,52500000,"Rajasthan Royals,Royal Challengers Bangalore"
+2023,SN0016,mini,Adil Rashid,P0868,,England,0,Capped, ,,Sunrisers Hyderabad,,T0008,20000000,20000000,Punjab Kings
+2023,SN0016,mini,Mayank Markande,P0425,,India,20,Capped,Mumbai Indians,T0002,Sunrisers Hyderabad,,T0008,5000000,5000000,Rajasthan Royals
+2023,SN0016,mini,Vivrant Sharma,P0917,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,26000000,
+2023,SN0016,mini,Samarth Vyas,P0920,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,
+2023,SN0016,mini,Sanvir Singh,P0921,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,
+2023,SN0016,mini,Upendra Yadav,P0918,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2500000,
+2023,SN0016,mini,Mayank Dagar,P0794,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,18000000,Kings XI Punjab
+2023,SN0016,mini,Nitish Kumar Reddy,P0437,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,
+2023,SN0016,mini,Akeal Hosein,P0919,,West Indies,0,Capped, ,,Sunrisers Hyderabad,,T0008,10000000,10000000,
+2023,SN0016,mini,Anmolpreet Singh,P0822,,India,3,Uncapped,Mumbai Indians,T0002,Sunrisers Hyderabad,,T0008,2000000,2000000,
+2024,SN0017,mini,Rachin Ravindra,P0468,,New Zealand,0,Capped, ,,Chennai Super Kings,,T0001,5000000,18000000,0
+2024,SN0017,mini,Shardul Thakur,P0515,,India,86,Capped,Kolkata Knight Riders,T0003,Chennai Super Kings,,T0001,20000000,40000000,"Kings XI Punjab,Rising Pune Supergiants,Delhi Capitals"
+2024,SN0017,mini,Daryl Mitchell,P0895,,New Zealand,2,Capped, ,,Chennai Super Kings,,T0001,10000000,140000000,Rajasthan Royals
+2024,SN0017,mini,Sameer Rizvi,P0503,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,84000000,0
+2024,SN0017,mini,Mustafizur Rahman,P0672,,Bangladesh,48,Capped,Delhi Capitals,T0006,Chennai Super Kings,,T0001,20000000,20000000,"Sunrisers Hyderabad,Mumbai Indians,Rajasthan Royals"
+2024,SN0017,mini,Avanish Rao Aravelly,P0943,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,2000000,2000000,0
+2024,SN0017,mini,Harry Brook,P0916,,England,11,Capped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,20000000,40000000,0
+2024,SN0017,mini,Tristan Stubbs,P0505,,South Africa,4,Capped, ,,Delhi Capitals,,T0006,5000000,5000000,0
+2024,SN0017,mini,Ricky Bhui,P0700,,India,2,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,Sunrisers Hyderabad
+2024,SN0017,mini,Kumar Kushagra,P0573,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,72000000,0
+2024,SN0017,mini,Rasikh Dar,P0412,,India,3,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,"Mumbai Indians,Kolkata Knight Riders"
+2024,SN0017,mini,Jhye Richardson,P0860,,Australia,3,Capped, ,,Delhi Capitals,,T0006,15000000,50000000,"Punjab Kings,Mumbai Indians"
+2024,SN0017,mini,Sumit Kumar,P0945,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,10000000,0
+2024,SN0017,mini,Shai Hope,P0959,,West Indies,0,Capped, ,,Delhi Capitals,,T0006,7500000,7500000,0
+2024,SN0017,mini,Swastik Chhikara,P0428,,India,0,Uncapped, ,,Delhi Capitals,,T0006,2000000,2000000,0
+2024,SN0017,mini,Azmatullah Omarzai,P0626,,Afghanistan,0,Capped, ,,Gujarat Titans,,T0009,5000000,5000000,0
+2024,SN0017,mini,Umesh Yadav,P0233,,India,141,Capped,Kolkata Knight Riders,T0003,Gujarat Titans,,T0009,20000000,58000000,0
+2024,SN0017,mini,Shahrukh Khan,P0546,,India,33,Uncapped, ,,Gujarat Titans,,T0009,2000000,74000000,0
+2024,SN0017,mini,Sushant Mishra,P0901,,India,0,Uncapped, ,,Gujarat Titans,,T0009,2000000,22000000,0
+2024,SN0017,mini,Kartik Tyagi,P0848,,India,19,Uncapped,Sunrisers Hyderabad,T0008,Gujarat Titans,,T0009,2000000,50000000,Rajasthan Royals
+2024,SN0017,mini,Manav Suthar,P0572,,India,0,Uncapped, ,,Gujarat Titans,,T0009,2000000,2000000,0
+2024,SN0017,mini,Spencer Johnson,P0406,,Australia,0,Capped, ,,Gujarat Titans,,T0009,5000000,100000000,0
+2024,SN0017,mini,Robin Minz,P0476,,India,0,Uncapped, ,,Gujarat Titans,,T0009,2000000,36000000,0
+2024,SN0017,mini,K. S. Bharat,P0718,,India,10,Capped,Gujarat Titans,T0009,Kolkata Knight Riders,,T0003,5000000,5000000,"Royal Challengers Bengaluru,Delhi Capitals"
+2024,SN0017,mini,Chetan Sakariya,P0426,,India,19,Capped, ,,Kolkata Knight Riders,,T0003,5000000,5000000,0
+2024,SN0017,mini,Mitchell Starc,P0507,,Australia,27,Capped, ,,Kolkata Knight Riders,,T0003,20000000,247500000,0
+2024,SN0017,mini,Angkrish Raghuvanshi,P0609,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,0
+2024,SN0017,mini,Ramandeep Singh,P0405,,India,5,Uncapped,Mumbai Indians,T0002,Kolkata Knight Riders,,T0003,2000000,2000000,0
+2024,SN0017,mini,Sherfane Rutherford,P0633,,West Indies,10,Capped, ,,Kolkata Knight Riders,,T0003,15000000,15000000,"Delhi Capitals,Mumbai Indians,Rajasthan Royals,Royal Challengers Bengaluru"
+2024,SN0017,mini,Manish Pandey,P0064,,India,170,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,5000000,5000000,"Mumbai Indians,Royal Challengers Bengaluru,Pune Warriors India,Sunrisers Hyderabad,Lucknow Super Giants"
+2024,SN0017,mini,Mujeeb Ur Rahman,P0611,,Afghanistan,19,Capped, ,,Kolkata Knight Riders,,T0003,20000000,20000000,"Kings XI Punjab,Sunrisers Hyderabad"
+2024,SN0017,mini,Gus Atkinson,P0989,,England,0,Capped, ,,Kolkata Knight Riders,,T0003,10000000,10000000,0
+2024,SN0017,mini,Sakib Hussain,P0950,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,2000000,2000000,0
+2024,SN0017,mini,Shivam Mavi,P0800,,India,32,Capped, ,,Lucknow Super Giants,,T0010,5000000,64000000,0
+2024,SN0017,mini,Arshin Kulkarni,P0530,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,2000000,2000000,0
+2024,SN0017,mini,Manimaran Siddharth,P0520,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,2000000,24000000,0
+2024,SN0017,mini,Ashton Turner,P0826,,Australia,4,Capped, ,,Lucknow Super Giants,,T0010,10000000,10000000,Rajasthan Royals
+2024,SN0017,mini,David Willey,P0813,,England,11,Capped,Royal Challengers Bengaluru,T0004,Lucknow Super Giants,,T0010,20000000,20000000,Chennai Super Kings
+2024,SN0017,mini,Arshad Khan,P0549,,India,6,Uncapped,Mumbai Indians,T0002,Lucknow Super Giants,,T0010,2000000,2000000,0
+2024,SN0017,mini,Gerald Coetzee,P0571,,South Africa,0,Capped, ,,Mumbai Indians,,T0002,20000000,50000000,0
+2024,SN0017,mini,Dilshan Madushanka,P0987,,Sri Lanka,0,Capped, ,,Mumbai Indians,,T0002,5000000,46000000,0
+2024,SN0017,mini,Shreyas Gopal,P0489,,India,49,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,"Rajasthan Royals,Sunrisers Hyderabad"
+2024,SN0017,mini,Nuwan Thushara,P0622,,Sri Lanka,0,Capped, ,,Mumbai Indians,,T0002,5000000,48000000,0
+2024,SN0017,mini,Naman Dhir,P0475,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,0
+2024,SN0017,mini,Anshul Kamboj,P0488,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,0
+2024,SN0017,mini,Mohammad Nabi,P0758,,Afghanistan,17,Capped, ,,Mumbai Indians,,T0002,15000000,15000000,"Sunrisers Hyderabad,Kolkata Knight Riders"
+2024,SN0017,mini,Shivalik Sharma,P0956,,India,0,Uncapped, ,,Mumbai Indians,,T0002,2000000,2000000,0
+2024,SN0017,mini,Harshal Patel,P0367,,India,92,Capped,Royal Challengers Bengaluru,T0004,Punjab Kings,,T0007,20000000,117500000,Delhi Daredevils
+2024,SN0017,mini,Chris Woakes,P0766,,England,21,Capped, ,,Punjab Kings,,T0007,20000000,42000000,"Kolkata Knight Riders,Royal Challengers Bengaluru,Delhi Capitals"
+2024,SN0017,mini,Ashutosh Sharma,P0604,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,0
+2024,SN0017,mini,Vishwanath Singh,P0948,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,0
+2024,SN0017,mini,Shashank Singh,P0556,,India,10,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,"Delhi Capitals,Rajasthan Royals,Sunrisers Hyderabad"
+2024,SN0017,mini,Tanay Thyagarajan,P0946,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,0
+2024,SN0017,mini,Prince Choudary,P0947,,India,0,Uncapped, ,,Punjab Kings,,T0007,2000000,2000000,0
+2024,SN0017,mini,Rilee Rossouw,P0373,,South Africa,14,Capped,Delhi Capitals,T0006,Punjab Kings,,T0007,20000000,80000000,Royal Challengers Bengaluru
+2024,SN0017,mini,Rovman Powell,P0424,,West Indies,17,Capped,Delhi Capitals,T0006,Rajasthan Royals,,T0005,10000000,74000000,Kolkata Knight Riders
+2024,SN0017,mini,Shubham Dubey,P0445,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,58000000,0
+2024,SN0017,mini,Tom Kohler Cadmore,P0953,,England,0,Uncapped, ,,Rajasthan Royals,,T0005,4000000,4000000,0
+2024,SN0017,mini,Abid Mushtaq,P0954,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,2000000,2000000,0
+2024,SN0017,mini,Nandre Burger,P0670,,South Africa,0,Capped, ,,Rajasthan Royals,,T0005,5000000,5000000,0
+2024,SN0017,mini,Alzarri Joseph,P0831,,West Indies,19,Capped, ,,Royal Challengers Bengaluru,,T0004,10000000,115000000,0
+2024,SN0017,mini,Yash Dayal,P0414,,India,14,Uncapped,Gujarat Titans,T0009,Royal Challengers Bengaluru,,T0004,2000000,50000000,0
+2024,SN0017,mini,Tom Curran,P0803,,England,13,Capped, ,,Royal Challengers Bengaluru,,T0004,15000000,15000000,"Kolkata Knight Riders,Rajasthan Royals,Delhi Capitals"
+2024,SN0017,mini,Lockie Ferguson,P0577,,New Zealand,38,Capped,Kolkata Knight Riders,T0003,Royal Challengers Bengaluru,,T0004,20000000,20000000,"Rising Pune Supergiants,Gujarat Titans"
+2024,SN0017,mini,Swapnil Singh,P0421,,India,7,Uncapped,Lucknow Super Giants,T0010,Royal Challengers Bengaluru,,T0004,2000000,2000000,Kings XI Punjab
+2024,SN0017,mini,Saurav Chauhan,P0944,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,2000000,2000000,0
+2024,SN0017,mini,Travis Head,P0627,,Australia,10,Capped, ,,Sunrisers Hyderabad,,T0008,20000000,68000000,Royal Challengers Bengaluru
+2024,SN0017,mini,Wanindu Hasaranga,P0590,,Sri Lanka,26,Capped,Royal Challengers Bengaluru,T0004,Sunrisers Hyderabad,,T0008,15000000,15000000,0
+2024,SN0017,mini,Pat Cummins,P0441,,Australia,42,Capped, ,,Sunrisers Hyderabad,,T0008,20000000,205000000,"Kolkata Knight Riders,Delhi Daredevils"
+2024,SN0017,mini,Jaydev Unadkat,P0269,,India,94,Capped, ,,Sunrisers Hyderabad,,T0008,5000000,16000000,0
+2024,SN0017,mini,Akash Singh,P0984,,India,7,Uncapped,Chennai Super Kings,T0001,Sunrisers Hyderabad,,T0008,2000000,2000000,Rajasthan Royals
+2024,SN0017,mini,Jhathavedh Subramanyan,P0951,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,2000000,2000000,0
+2025,SN0018,mega,Shaik Rasheed,P0481,,India,0,Uncapped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,3000000,3000000,0
+2025,SN0018,mega,Anshul Kamboj,P0488,,India,3,Uncapped,Mumbai Indians,T0002,Chennai Super Kings,,T0001,3000000,34000000,0
+2025,SN0018,mega,Vansh Bedi,P0493,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,3000000,5500000,
+2025,SN0018,mega,Mukesh Choudhary,P0487,,India,14,Uncapped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,3000000,3000000,CSK
+2025,SN0018,mega,Deepak Hooda,P0469,,India,118,Capped,Lucknow Super Giants,T0010,Chennai Super Kings,,T0001,7500000,17000000,"RR, SRH, PBKS, LSG"
+2025,SN0018,mega,Andre Siddarth,P0492,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,3000000,3000000,
+2025,SN0018,mega,Gurjapneet Singh,P0490,,India,2,Uncapped, ,,Chennai Super Kings,,T0001,3000000,22000000,
+2025,SN0018,mega,Nathan Ellis,P0473,,Australia,16,Capped,Punjab Kings,T0007,Chennai Super Kings,,T0001,10000000,20000000,PBKS
+2025,SN0018,mega,Jamie Overton,P0480,,England,0,Capped, ,,Chennai Super Kings,,T0001,15000000,15000000,
+2025,SN0018,mega,Kamlesh Nagarkoti,P0478,,India,12,Uncapped, ,,Chennai Super Kings,,T0001,3000000,3000000,"KKR, DC"
+2025,SN0018,mega,Ramakrishna Ghosh,P0491,,India,0,Uncapped, ,,Chennai Super Kings,,T0001,3000000,3000000,
+2025,SN0018,mega,Sam Curran,P0471,,England,59,Capped,Punjab Kings,T0007,Chennai Super Kings,,T0001,20000000,24000000,CSK
+2025,SN0018,mega,Shreyas Gopal,P0489,,India,52,Uncapped,Mumbai Indians,T0002,Chennai Super Kings,,T0001,3000000,3000000,"RR, SRH"
+2025,SN0018,mega,Vijay Shankar,P0479,,India,72,Uncapped,Gujarat Titans,T0009,Chennai Super Kings,,T0001,3000000,12000000,"DC, SRH"
+2025,SN0018,mega,Noor Ahmad,P0472,,Afghanistan,23,Capped,Gujarat Titans,T0009,Chennai Super Kings,,T0001,20000000,100000000,0
+2025,SN0018,mega,Khaleel Ahmed,P0597,,India,57,Capped,Delhi Capitals,T0006,Chennai Super Kings,,T0001,20000000,48000000,SRH
+2025,SN0018,mega,Ravichandran Ashwin,P0213,,India,212,Capped,Rajasthan Royals,T0005,Chennai Super Kings,,T0001,20000000,97500000,"RPS, PBKS, DC"
+2025,SN0018,mega,Rachin Ravindra ,P0468,,New Zealand,10,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,15000000,40000000,0
+2025,SN0018,mega,Devon Conway,P0485,,New Zealand,23,Capped,Chennai Super Kings,T0001,Chennai Super Kings,,T0001,20000000,62500000,0
+2025,SN0018,mega,Rahul Tripathi,P0596,,India,95,Capped,Sunrisers Hyderabad,T0008,Chennai Super Kings,,T0001,7500000,34000000,"RPS, RR, KKR"
+2025,SN0018,mega,Darshan Nalkande,P0519,,India,5,Uncapped,Gujarat Titans,T0009,Delhi Capitals,,T0006,3000000,3000000,PBKS
+2025,SN0018,mega,Ajay Mandal,P0527,,India,0,Uncapped,Chennai Super Kings,T0001,Delhi Capitals,,T0006,3000000,3000000,CSK
+2025,SN0018,mega,Vipraj Nigam,P0506,,India,0,Uncapped, ,,Delhi Capitals,,T0006,3000000,5000000,
+2025,SN0018,mega,Dushmantha Chameera,P0526,,Sri Lanka,13,Capped,Lucknow Super Giants,T0010,Delhi Capitals,,T0006,7500000,7500000,"RR, RCB, LSG, KKR"
+2025,SN0018,mega,Manvanth Kumar L,P0528,,India,0,Uncapped, ,,Delhi Capitals,,T0006,3000000,3000000,
+2025,SN0018,mega,Tripurana Vijay,P0518,,India,0,Uncapped, ,,Delhi Capitals,,T0006,3000000,3000000,
+2025,SN0018,mega,Madhav Tiwari,P0529,,India,0,Uncapped, ,,Delhi Capitals,,T0006,3000000,4000000,
+2025,SN0018,mega,Mukesh Kumar ,P0603,,India,20,Capped,Delhi Capitals,T0006,Delhi Capitals,,T0006,20000000,80000000,0
+2025,SN0018,mega,Donovan Ferreira,P0517,,South Africa,2,Capped,Rajasthan Royals,T0005,Delhi Capitals,,T0006,7500000,7500000,0
+2025,SN0018,mega,Faf du Plessis,P0286,,South Africa,145,Capped,Royal Challengers Bengaluru,T0004,Delhi Capitals,,T0006,20000000,20000000,"CSK, RPS"
+2025,SN0018,mega,Mohit Sharma,P0509,,India,111,Uncapped,Gujarat Titans,T0009,Delhi Capitals,,T0006,5000000,22000000,"CSK, PBKS"
+2025,SN0018,mega,Sameer Rizvi,P0503,,India,9,Uncapped,Chennai Super Kings,T0001,Delhi Capitals,,T0006,3000000,9500000,0
+2025,SN0018,mega,Ashutosh Sharma,P0604,,India,11,Uncapped,Punjab Kings,T0007,Delhi Capitals,,T0006,3000000,38000000,0
+2025,SN0018,mega,Karun Nair,P0375,,India,76,Uncapped, ,,Delhi Capitals,,T0006,3000000,5000000,"RCB, RR, PBKS, LSG"
+2025,SN0018,mega,T. Natarajan,P0525,,India,61,Capped,Sunrisers Hyderabad,T0008,Delhi Capitals,,T0006,20000000,107500000,PBKS
+2025,SN0018,mega,Harry Brook,P0916,,England,11,Capped,Delhi Capitals,T0006,Delhi Capitals,,T0006,20000000,62500000,SRH
+2025,SN0018,mega,Jake Fraser McGurk ,P0501,,Australia,9,Capped,Delhi Capitals,T0006,Delhi Capitals,,T0006,20000000,90000000,0
+2025,SN0018,mega,KL Rahul,P0602,,India,132,Capped,Lucknow Super Giants,T0010,Delhi Capitals,,T0006,20000000,140000000,"SRH, RCB, PBKS"
+2025,SN0018,mega,Mitchell Starc,P0507,,Australia,41,Capped,Kolkata Knight Riders,T0003,Delhi Capitals,,T0006,20000000,117500000,RCB
+2025,SN0018,mega,Arshad Khan,P0549,,India,10,Uncapped,Lucknow Super Giants,T0010,Gujarat Titans,,T0009,3000000,13000000,MI
+2025,SN0018,mega,Gurnoor Brar,P0574,,India,1,Uncapped,Gujarat Titans,T0009,Gujarat Titans,,T0009,3000000,13000000,"PBKS, GT"
+2025,SN0018,mega,Sherfane Rutherford,P0633,,West Indies,10,Capped,Kolkata Knight Riders,T0003,Gujarat Titans,,T0009,15000000,26000000,"DC, MI, RR, RCB, KKR"
+2025,SN0018,mega,Sai Kishore ,P0548,,India,10,Capped,Gujarat Titans,T0009,Gujarat Titans,,T0009,7500000,20000000,"CSK, GT"
+2025,SN0018,mega,Ishant Sharma,P0087,,India,109,Capped,Delhi Capitals,T0006,Gujarat Titans,,T0009,7500000,7500000,"KKR, DCH, SRH, RPS, PBKS, DC"
+2025,SN0018,mega,Jayant Yadav,P0567,,India,20,Capped,Gujarat Titans,T0009,Gujarat Titans,,T0009,7500000,7500000,"DC, MI, GT"
+2025,SN0018,mega,Kulwant Khejroliya,P0570,,India,7,Uncapped, ,,Gujarat Titans,,T0009,3000000,3000000,"MI, RCB, KKR"
+2025,SN0018,mega,Karim Janat,P0569,,Afghanistan,0,Capped, ,,Gujarat Titans,,T0009,3000000,7500000,
+2025,SN0018,mega,Gerald Coetzee,P0571,,South Africa,10,Capped,Mumbai Indians,T0002,Gujarat Titans,,T0009,12500000,24000000,0
+2025,SN0018,mega,Washington Sundar,P0561,,India,61,Capped,Sunrisers Hyderabad,T0008,Gujarat Titans,,T0009,20000000,32000000,"RPS, RCB"
+2025,SN0018,mega,Glenn Phillips,P0559,,New Zealand,8,Capped,Sunrisers Hyderabad,T0008,Gujarat Titans,,T0009,20000000,20000000,RR
+2025,SN0018,mega,Manav Suthar,P0572,,India,0,Uncapped,Gujarat Titans,T0009,Gujarat Titans,,T0009,3000000,3000000,0
+2025,SN0018,mega,Kumar Kushagra,P0573,,India,0,Uncapped,Gujarat Titans,T0009,Gujarat Titans,,T0009,3000000,6500000,0
+2025,SN0018,mega,Anuj Rawat,P0560,,India,24,Uncapped,Royal Challengers Bengaluru,T0004,Gujarat Titans,,T0009,3000000,3000000,RR
+2025,SN0018,mega,Mahipal Lomror,P0568,,India,40,Uncapped,Royal Challengers Bengaluru,T0004,Gujarat Titans,,T0009,3000000,17000000,RR
+2025,SN0018,mega,Nishant Sindhu,P0575,,India,0,Uncapped,Chennai Super Kings,T0001,Gujarat Titans,,T0009,3000000,3000000,0
+2025,SN0018,mega,Prasidh Krishna,P0599,,India,51,Capped,Rajasthan Royals,T0005,Gujarat Titans,,T0009,20000000,95000000,KKR
+2025,SN0018,mega,Mohammed Siraj,P0552,,India,93,Capped,Royal Challengers Bengaluru,T0004,Gujarat Titans,,T0009,20000000,122500000,SRH
+2025,SN0018,mega,Jos Buttler,P0544,,England,107,Capped,Rajasthan Royals,T0005,Gujarat Titans,,T0009,20000000,157500000,MI
+2025,SN0018,mega,Kagiso Rabada,P0551,,South Africa,80,Capped,Punjab Kings,T0007,Gujarat Titans,,T0009,20000000,107500000,DC
+2025,SN0018,mega,Anukul Roy,P0416,,India,11,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,3000000,4000000,MI
+2025,SN0018,mega,Manish Pandey,P0064,,India,171,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,7500000,7500000,"MI, RCB, PWI, SRH, LSG, DC, KKR"
+2025,SN0018,mega,Spencer Johnson,P0406,,Australia,5,Capped,Gujarat Titans,T0009,Kolkata Knight Riders,,T0003,20000000,28000000,GT
+2025,SN0018,mega,Umran Malik,P0869,,India,26,Capped,Sunrisers Hyderabad,T0008,Kolkata Knight Riders,,T0003,7500000,7500000,SRH
+2025,SN0018,mega,Rovman Powell,P0424,,West Indies,27,Capped,Rajasthan Royals,T0005,Kolkata Knight Riders,,T0003,15000000,15000000,DC
+2025,SN0018,mega,Ajinkya Rahane,P0154,,India,185,Capped,Chennai Super Kings,T0001,Kolkata Knight Riders,,T0003,15000000,15000000,"MI, RPS, RR, DC, KKR, SRH"
+2025,SN0018,mega,Mayank Markande,P0425,,India,37,Uncapped,Sunrisers Hyderabad,T0008,Kolkata Knight Riders,,T0003,3000000,3000000,"MI, RR"
+2025,SN0018,mega,Vaibhav Arora,P0593,,India,20,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,3000000,18000000,PBKS
+2025,SN0018,mega,Luvnith Sisodia,P0417,,India,0,Uncapped, ,,Kolkata Knight Riders,,T0003,3000000,3000000,RCB
+2025,SN0018,mega,Moeen Ali,P0423,,England,73,Capped,Chennai Super Kings,T0001,Kolkata Knight Riders,,T0003,20000000,20000000,"RCB,CSK"
+2025,SN0018,mega,Angkrish Raghuvanshi,P0609,,India,10,Uncapped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,3000000,30000000,0
+2025,SN0018,mega,Anrich Nortje,P0415,,South Africa,46,Capped,Delhi Capitals,T0006,Kolkata Knight Riders,,T0003,20000000,65000000,0
+2025,SN0018,mega,Quinton de Kock,P0402,,South Africa,107,Capped,Lucknow Super Giants,T0010,Kolkata Knight Riders,,T0003,20000000,36000000,"SRH, DC, RCB, MI"
+2025,SN0018,mega,Rahmanullah Gurbaz,P0422,,Afghanistan,14,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,20000000,20000000,GT
+2025,SN0018,mega,Venkatesh Iyer,P0403,,India,51,Capped,Kolkata Knight Riders,T0003,Kolkata Knight Riders,,T0003,20000000,237500000,0
+2025,SN0018,mega,Himmat Singh,P0522,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,3000000,3000000,RCB
+2025,SN0018,mega,Manimaran Siddharth,P0520,,India,3,Uncapped,Lucknow Super Giants,T0010,Lucknow Super Giants,,T0010,3000000,7500000,"KKR, DC, LSG"
+2025,SN0018,mega,Digvesh Singh,P0513,,India,3,Uncapped, ,,Lucknow Super Giants,,T0010,3000000,3000000,
+2025,SN0018,mega,Shahbaz Ahmed,P0514,,India,55,Capped,Sunrisers Hyderabad,T0008,Lucknow Super Giants,,T0010,10000000,24000000,"RCB, SRH"
+2025,SN0018,mega,Rajvardhan Hangargekar,P0985,,India,2,Uncapped,Chennai Super Kings,T0001,Lucknow Super Giants,,T0010,3000000,3000000,CSK
+2025,SN0018,mega,Arshin Kulkarni,P0530,,India,2,Uncapped,Lucknow Super Giants,T0010,Lucknow Super Giants,,T0010,3000000,3000000,LSG
+2025,SN0018,mega,Akash Singh,P0984,,India,7,Uncapped,Sunrisers Hyderabad,T0008,Lucknow Super Giants,,T0010,3000000,3000000,"RR, CSK, SRH"
+2025,SN0018,mega,Matthew Breetzke,P0534,,South Africa,0,Capped, ,,Lucknow Super Giants,,T0010,#VALUE!,7500000,
+2025,SN0018,mega,Shamar Joseph ,P0531,,West Indies,1,Capped,Lucknow Super Giants,T0010,Lucknow Super Giants,,T0010,7500000,7500000,LSG
+2025,SN0018,mega,Prince Yadav,P0512,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,3000000,3000000,
+2025,SN0018,mega,Yuvraj Chaudhary,P0536,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,3000000,3000000,
+2025,SN0018,mega,Akash Deep,P0533,,India,8,Capped,Royal Challengers Bengaluru,T0004,Lucknow Super Giants,,T0010,10000000,80000000,0
+2025,SN0018,mega,Aryan Juyal,P0535,,India,0,Uncapped, ,,Lucknow Super Giants,,T0010,3000000,3000000,MI
+2025,SN0018,mega,Abdul Samad,P0521,,India,50,Uncapped,Sunrisers Hyderabad,T0008,Lucknow Super Giants,,T0010,3000000,42000000,0
+2025,SN0018,mega,Avesh Khan,P0532,,India,63,Capped,Rajasthan Royals,T0005,Lucknow Super Giants,,T0010,20000000,97500000,"RCB, DC"
+2025,SN0018,mega,Mitchell Marsh,P0272,,Australia,42,Capped,Delhi Capitals,T0006,Lucknow Super Giants,,T0010,20000000,34000000,"DCH, PWI, RPS, SRH"
+2025,SN0018,mega,Aiden Markram,P0612,,South Africa,44,Capped,Sunrisers Hyderabad,T0008,Lucknow Super Giants,,T0010,20000000,20000000,PBKS
+2025,SN0018,mega,David Miller,P0361,,South Africa,130,Capped,Gujarat Titans,T0009,Lucknow Super Giants,,T0010,15000000,75000000,"PBKS, RR"
+2025,SN0018,mega,Rishabh Pant,P0511,,India,111,Capped,Delhi Capitals,T0006,Lucknow Super Giants,,T0010,20000000,270000000,0
+2025,SN0018,mega,Arjun Tendulkar,P0497,,India,5,Uncapped,Mumbai Indians,T0002,Mumbai Indians,,T0002,3000000,3000000,MI
+2025,SN0018,mega,Will Jacks,P0606,,England,8,Capped,Royal Challengers Bengaluru,T0004,Mumbai Indians,,T0002,20000000,52500000,RCB
+2025,SN0018,mega,Ashwani Kumar,P0483,,India,0,Uncapped, ,,Mumbai Indians,,T0002,3000000,3000000,
+2025,SN0018,mega,Mitchell Santner,P0607,,New Zealand,18,Capped,Chennai Super Kings,T0001,Mumbai Indians,,T0002,20000000,20000000,CSK
+2025,SN0018,mega,Reece Topley,P0600,,England,5,Capped,Royal Challengers Bengaluru,T0004,Mumbai Indians,,T0002,7500000,7500000,RCB
+2025,SN0018,mega,Lizaad Williams,P0964,,South Africa,2,Capped,Delhi Capitals,T0006,Mumbai Indians,,T0002,7500000,7500000,DC
+2025,SN0018,mega,Krishnan Shrijith,P0496,,India,0,Uncapped, ,,Mumbai Indians,,T0002,3000000,3000000,
+2025,SN0018,mega,Raj Angad Bawa,P0484,,India,2,Uncapped, ,,Mumbai Indians,,T0002,3000000,3000000,PBKS
+2025,SN0018,mega,Bevon Jacobs,P0601,,New Zealand,0,Uncapped, ,,Mumbai Indians,,T0002,3000000,3000000,
+2025,SN0018,mega,Vignesh Puthur,P0482,,India,0,Uncapped, ,,Mumbai Indians,,T0002,3000000,3000000,
+2025,SN0018,mega,Allah Ghazanfar,P0957,,Afghanistan,0,Capped,Kolkata Knight Riders,T0003,Mumbai Indians,,T0002,7500000,48000000,0
+2025,SN0018,mega,Deepak Chahar,P0351,,India,81,Capped,Chennai Super Kings,T0001,Mumbai Indians,,T0002,20000000,92500000,RPS
+2025,SN0018,mega,Ryan Rickelton,P0605,,South Africa,0,Capped, ,,Mumbai Indians,,T0002,10000000,10000000,
+2025,SN0018,mega,Karn Sharma,P0219,,India,84,Uncapped,Royal Challengers Bengaluru,T0004,Mumbai Indians,,T0002,5000000,5000000,"SRH, CSK"
+2025,SN0018,mega,Venkata Satyanarayana Penmetsa,P0477,,India,0,Uncapped, ,,Mumbai Indians,,T0002,3000000,3000000,
+2025,SN0018,mega,Robin Minz,P0476,,India,0,Uncapped,Gujarat Titans,T0009,Mumbai Indians,,T0002,3000000,6500000,0
+2025,SN0018,mega,Naman Dhir ,P0475,,India,7,Uncapped,Mumbai Indians,T0002,Mumbai Indians,,T0002,3000000,52500000,0
+2025,SN0018,mega,Trent Boult,P0608,,New Zealand,104,Capped,Rajasthan Royals,T0005,Mumbai Indians,,T0002,20000000,125000000,"SRH, KKR DC"
+2025,SN0018,mega,Azmatullah Omarzai,P0626,,Afghanistan,7,Capped,Gujarat Titans,T0009,Punjab Kings,,T0007,15000000,24000000,GT
+2025,SN0018,mega,Harnoor Singh,P0582,,India,0,Uncapped, ,,Punjab Kings,,T0007,3000000,3000000,
+2025,SN0018,mega,Kuldeep Sen,P0581,,India,12,Capped,Rajasthan Royals,T0005,Punjab Kings,,T0007,7500000,8000000,RR
+2025,SN0018,mega,Priyansh Arya,P0554,,India,0,Uncapped, ,,Punjab Kings,,T0007,3000000,38000000,
+2025,SN0018,mega,Praveen Dubey,P0563,,India,4,Uncapped,Delhi Capitals,T0006,Punjab Kings,,T0007,3000000,3000000,DC
+2025,SN0018,mega,Aaron Hardie,P0580,,Australia,0,Capped, ,,Punjab Kings,,T0007,12500000,12500000,
+2025,SN0018,mega,Musheer Khan,P0583,,India,0,Uncapped, ,,Punjab Kings,,T0007,3000000,3000000,
+2025,SN0018,mega,Suryansh Shedge,P0557,,India,0,Uncapped, ,,Punjab Kings,,T0007,3000000,3000000,
+2025,SN0018,mega,Xavier Bartlett,P0578,,Australia,0,Capped, ,,Punjab Kings,,T0007,7500000,8000000,
+2025,SN0018,mega,Pyla Avinash,P0584,,India,0,Uncapped, ,,Punjab Kings,,T0007,3000000,3000000,
+2025,SN0018,mega,Lockie Ferguson,P0577,,New Zealand,45,Capped,Royal Challengers Bengaluru,T0004,Punjab Kings,,T0007,20000000,20000000,"RPS, GT, KKR"
+2025,SN0018,mega,Josh Inglis,P0576,,Australia,0,Capped, ,,Punjab Kings,,T0007,20000000,26000000,
+2025,SN0018,mega,Marco Jansen,P0625,,South Africa,21,Capped,Sunrisers Hyderabad,T0008,Punjab Kings,,T0007,12500000,70000000,MI
+2025,SN0018,mega,Yash Thakur,P0579,,India,19,Uncapped,Lucknow Super Giants,T0010,Punjab Kings,,T0007,3000000,16000000,0
+2025,SN0018,mega,Vijaykumar Vyshak,P0564,,India,11,Uncapped,Royal Challengers Bengaluru,T0004,Punjab Kings,,T0007,3000000,18000000,0
+2025,SN0018,mega,Vishnu Vinod,P0566,,India,6,Uncapped,Mumbai Indians,T0002,Punjab Kings,,T0007,3000000,9500000,"RCB, DC, SRH"
+2025,SN0018,mega,Harpreet Brar,P0565,,India,41,Uncapped,Punjab Kings,T0007,Punjab Kings,,T0007,3000000,15000000,0
+2025,SN0018,mega,Nehal Wadhera,P0562,,India,20,Uncapped,Mumbai Indians,T0002,Punjab Kings,,T0007,3000000,42000000,0
+2025,SN0018,mega,Glenn Maxwell,P0308,,Australia,134,Capped,Royal Challengers Bengaluru,T0004,Punjab Kings,,T0007,20000000,42000000,"DC, MI"
+2025,SN0018,mega,Marcus Stoinis,P0624,,Australia,96,Capped,Lucknow Super Giants,T0010,Punjab Kings,,T0007,20000000,110000000,"RCB, DC"
+2025,SN0018,mega,Yuzvendra Chahal,P0295,,India,160,Capped,Rajasthan Royals,T0005,Punjab Kings,,T0007,20000000,180000000,"MI, RCB"
+2025,SN0018,mega,Shreyas Iyer,P0555,,India,116,Capped,Kolkata Knight Riders,T0003,Punjab Kings,,T0007,20000000,267500000,DC
+2025,SN0018,mega,Arshdeep Singh ,P0558,,India,65,Capped,Punjab Kings,T0007,Punjab Kings,,T0007,20000000,180000000,0
+2025,SN0018,mega,Shubham Dubey,P0445,,India,4,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,3000000,8000000,0
+2025,SN0018,mega,Kunal Rathore,P0454,,India,0,Uncapped,Rajasthan Royals,T0005,Rajasthan Royals,,T0005,3000000,3000000,0
+2025,SN0018,mega,Yudhvir Singh,P0461,,India,5,Uncapped,Lucknow Super Giants,T0010,Rajasthan Royals,,T0005,3000000,3500000,"MI, LSG"
+2025,SN0018,mega,Fazalhaq Farooqi,P0595,,Afghanistan,7,Capped,Sunrisers Hyderabad,T0008,Rajasthan Royals,,T0005,20000000,20000000,SRH
+2025,SN0018,mega,Kwena Maphaka,P0594,,South Africa,2,Capped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,7500000,15000000,MI
+2025,SN0018,mega,Ashok Sharma,P0462,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,3000000,3000000,
+2025,SN0018,mega,Vaibhav Sooryavanshi,P0463,,India,0,Uncapped, ,,Rajasthan Royals,,T0005,3000000,11000000,
+2025,SN0018,mega,Tushar Deshpande,P0449,,India,36,Capped,Chennai Super Kings,T0001,Rajasthan Royals,,T0005,10000000,65000000,DC
+2025,SN0018,mega,Nitish Rana,P0446,,India,107,Capped,Kolkata Knight Riders,T0003,Rajasthan Royals,,T0005,15000000,42000000,MI
+2025,SN0018,mega,Kumar Kartikeya,P0456,,India,12,Uncapped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,3000000,3000000,0
+2025,SN0018,mega,Akash Madhwal,P0455,,India,12,Uncapped,Mumbai Indians,T0002,Rajasthan Royals,,T0005,3000000,12000000,0
+2025,SN0018,mega,Wanindu Hasaranga,P0590,,Sri Lanka,26,Capped,Sunrisers Hyderabad,T0008,Rajasthan Royals,,T0005,20000000,52500000,RCB
+2025,SN0018,mega,Maheesh Theekshana,P0592,,Sri Lanka,27,Capped,Chennai Super Kings,T0001,Rajasthan Royals,,T0005,20000000,44000000,0
+2025,SN0018,mega,Jofra Archer,P0591,,England,40,Capped, ,,Rajasthan Royals,,T0005,20000000,125000000,MI
+2025,SN0018,mega,Swastik Chikara,P0428,,India,0,Uncapped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,3000000,3000000,0
+2025,SN0018,mega,Swapnil Singh ,P0421,,India,14,Uncapped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,3000000,5000000,"PBKS, LSG"
+2025,SN0018,mega,Tim David,P0617,,Australia,38,Capped,Mumbai Indians,T0002,Royal Challengers Bengaluru,,T0004,20000000,30000000,"RCB, MI"
+2025,SN0018,mega,Romario Shepherd,P0620,,West Indies,10,Capped,Mumbai Indians,T0002,Royal Challengers Bengaluru,,T0004,15000000,15000000,"SRH, LSG, MI"
+2025,SN0018,mega,Nuwan Thushara,P0622,,Sri Lanka,7,Capped,Mumbai Indians,T0002,Royal Challengers Bengaluru,,T0004,7500000,16000000,MI
+2025,SN0018,mega,Manoj Bhandage,P0420,,India,0,Uncapped,Royal Challengers Bengaluru,T0004,Royal Challengers Bengaluru,,T0004,3000000,3000000,RCB
+2025,SN0018,mega,Mohit Rathee,P0427,,India,1,Uncapped, ,,Royal Challengers Bengaluru,,T0004,3000000,3000000,PBKS
+2025,SN0018,mega,Jacob Bethell,P0619,,England,0,Capped, ,,Royal Challengers Bengaluru,,T0004,12500000,26000000,
+2025,SN0018,mega,Lungi Ngidi,P0621,,South Africa,0,Capped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,3000000,10000000,"CSK, DC"
+2025,SN0018,mega,Abhinandan Singh,P0419,,India,0,Uncapped, ,,Royal Challengers Bengaluru,,T0004,3000000,3000000,
+2025,SN0018,mega,Bhuvneshwar Kumar,P0336,,India,176,Capped,Sunrisers Hyderabad,T0008,Royal Challengers Bengaluru,,T0004,20000000,107500000,PWI
+2025,SN0018,mega,Krunal Pandya,P0411,,India,127,Capped,Lucknow Super Giants,T0010,Royal Challengers Bengaluru,,T0004,20000000,57500000,MI
+2025,SN0018,mega,Suyash Sharma,P0413,,India,13,Uncapped,Kolkata Knight Riders,T0003,Royal Challengers Bengaluru,,T0004,3000000,26000000,0
+2025,SN0018,mega,Rasikh Salam Dar,P0412,,India,11,Uncapped,Delhi Capitals,T0006,Royal Challengers Bengaluru,,T0004,3000000,60000000,"MI, KKR"
+2025,SN0018,mega,Josh Hazlewood,P0618,,Australia,27,Capped, ,,Royal Challengers Bengaluru,,T0004,20000000,125000000,CSK
+2025,SN0018,mega,Phil Salt,P0616,,England,21,Capped,Kolkata Knight Riders,T0003,Royal Challengers Bengaluru,,T0004,20000000,115000000,DC
+2025,SN0018,mega,Jitesh Sharma,P0410,,India,40,Capped,Punjab Kings,T0007,Royal Challengers Bengaluru,,T0004,10000000,110000000,MI
+2025,SN0018,mega,Devdutt Padikkal,P0418,,India,64,Capped,Lucknow Super Giants,T0010,Royal Challengers Bengaluru,,T0004,20000000,20000000,"RCB, RR"
+2025,SN0018,mega,Liam Livingstone,P0616,,England,39,Capped,Punjab Kings,T0007,Royal Challengers Bengaluru,,T0004,20000000,87500000,RR
+2025,SN0018,mega,Zeeshan Ansari,P0452,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,3000000,4000000,
+2025,SN0018,mega,Jaydev Unadkat,P0269,,India,105,Capped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,10000000,10000000,"RCB, DC, KKR, RPS, RR, MI, LSG, SRH"
+2025,SN0018,mega,Sachin Baby,P0451,,India,19,Uncapped,Sunrisers Hyderabad,T0008,Sunrisers Hyderabad,,T0008,3000000,3000000,"RR, SRH, RCB"
+2025,SN0018,mega,Brydon Carse,P0990,,England,0,Capped, ,,Sunrisers Hyderabad,,T0008,10000000,10000000,
+2025,SN0018,mega,Kamindu Mendis,P0458,,Sri Lanka,0,Capped, ,,Sunrisers Hyderabad,,T0008,7500000,7500000,
+2025,SN0018,mega,Aniket Verma,P0439,,India,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,3000000,3000000,
+2025,SN0018,mega,Eshan Malinga,P0460,,Sri Lanka,0,Uncapped, ,,Sunrisers Hyderabad,,T0008,3000000,12000000,
+2025,SN0018,mega,Simarjeet Singh,P0442,,India,10,Uncapped,Chennai Super Kings,T0001,Sunrisers Hyderabad,,T0008,3000000,15000000,0
+2025,SN0018,mega,Abhinav Manohar,P0440,,India,18,Uncapped,Gujarat Titans,T0009,Sunrisers Hyderabad,,T0008,3000000,32000000,0
+2025,SN0018,mega,Atharva Taide,P0459,,India,9,Uncapped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,3000000,3000000,0
+2025,SN0018,mega,Rahul Chahar,P0457,,India,78,Capped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,10000000,32000000,"RPS, MI"
+2025,SN0018,mega,Adam Zampa,P0623,,Australia,20,Capped,Rajasthan Royals,T0005,Sunrisers Hyderabad,,T0008,20000000,24000000,"RPS, RCB"
+2025,SN0018,mega,Ishan Kishan,P0436,,India,104,Capped,Mumbai Indians,T0002,Sunrisers Hyderabad,,T0008,20000000,112500000,GL
+2025,SN0018,mega,Harshal Patel,P0367,,India,106,Capped,Punjab Kings,T0007,Sunrisers Hyderabad,,T0008,20000000,80000000,"DC, RCB"
+2025,SN0018,mega,Mohammed Shami,P0443,,India,110,Capped,Gujarat Titans,T0009,Sunrisers Hyderabad,,T0008,20000000,100000000,"KKR, DC, PBKS"

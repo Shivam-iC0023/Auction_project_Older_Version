@@ -1,0 +1,1484 @@
+﻿season,season_id,auction_type,players,player_id,nationality,purchased_team,purchased_team_id,base_price,auctioned_price
+2009,SN0002,mini,Shaun Tait,P0226,Australia,Rajasthan Royals,T0005,12102500,18153750
+2009,SN0002,mini,JP Duminy,P0172,South Africa,Mumbai Indians,T0002,14523000,45989500
+2009,SN0002,mini,Andrew Flintoff,P0212,England,Chennai Super Kings,T0001,45989500,75035500
+2009,SN0002,mini,Kevin Pietersen,P0208,England,Royal Challengers Bengaluru,T0004,65353500,75035500
+2009,SN0002,mini,Fidel Edwards,P0202,West Indies,Deccan Chargers,T0011,7261500,7261500
+2009,SN0002,mini,Owais Shah,P0247,England,Delhi Capitals,T0006,7261500,13312750
+2009,SN0002,mini,Paul Collingwood,P0264,England,Delhi Capitals,T0006,12102500,13312750
+2009,SN0002,mini,Tyron Henderson,P0228,South Africa,Rajasthan Royals,T0005,4841000,31466500
+2009,SN0002,mini,Ravi Bopara,P0207,England,Punjab Kings,T0007,7261500,21784500
+2009,SN0002,mini,Thilan Thushara,P0211,Sri Lanka,Chennai Super Kings,T0001,4841000,6777400
+2009,SN0002,mini,Jesse Ryder,P0184,New Zealand,Royal Challengers Bengaluru,T0004,4841000,7745600
+2009,SN0002,mini,Kyle Mills,P0223,New Zealand,Mumbai Indians,T0002,7261500,7261500
+2009,SN0002,mini,Dwayne Smith,P0071,West Indies,Deccan Chargers,T0011,4841000,4841000
+2009,SN0002,mini,Jerome Taylor,P0753,West Indies,Punjab Kings,T0007,7261500,7261500
+2009,SN0002,mini,Mohammad Ashraful,P0222,Bangladesh,Mumbai Indians,T0002,3630750,3630750
+2009,SN0002,mini,Mashrafe Mortaza,P0216,Bangladesh,Kolkata Knight Riders,T0003,2420500,29046000
+2009,SN0002,mini,George Bailey,P0197,Australia,Chennai Super Kings,T0001,2420500,2420500
+2010,SN0003,mini,Shane Bond,P0245,New Zealand,Kolkata Knight Riders,T0003,4573000,34297500
+2010,SN0003,mini,Kieron Pollard,P0249,West Indies,Mumbai Indians,T0002,9146000,34297500
+2010,SN0003,mini,Kemar Roach,P0263,West Indies,Deccan Chargers,T0011,4573000,32925600
+2010,SN0003,mini,Wayne Parnell,P0337,South Africa,Delhi Capitals,T0006,9146000,27895300
+2010,SN0003,mini,Mohammad Kaif,P0019,India,Punjab Kings,T0007,4573000,11432500
+2010,SN0003,mini,Eoin Morgan,P0252,England,Royal Challengers Bengaluru,T0004,9146000,10060600
+2010,SN0003,mini,Damien Martyn,P0284,Australia,Rajasthan Royals,T0005,4573000,4573000
+2010,SN0003,mini,Justin Kemp,P0234,South Africa,Chennai Super Kings,T0001,4573000,4573000
+2010,SN0003,mini,Thissara Perera,P0260,Sri Lanka,Chennai Super Kings,T0001,2286500,2286500
+2010,SN0003,mini,Adam Voges,P0241,Australia,Rajasthan Royals,T0005,2286500,2286500
+2010,SN0003,mini,Yusuf Abdulla,P0198,South Africa,Punjab Kings,T0007,2286500,2286500
+2011,SN0004,mega,Gautam Gambhir,P0011,India,Kolkata Knight Riders,T0003,9334000,128256000
+2011,SN0004,mega,Yusuf Pathan,P0015,India,Kolkata Knight Riders,T0003,14001000,98007000
+2011,SN0004,mega,Robin Uthappa,P0067,India,Pune Warriors India,T0014,9334000,98007000
+2011,SN0004,mega,Rohit Sharma,P0102,India,Mumbai Indians,T0002,9334000,93340000
+2011,SN0004,mega,Irfan Pathan,P0036,India,Delhi Capitals,T0006,9334000,88673000
+2011,SN0004,mega,Yuvraj Singh,P0041,India,Pune Warriors India,T0014,18668000,84006000
+2011,SN0004,mega,Saurabh Tiwary,P0148,India,Royal Challengers Bengaluru,T0004,4667000,74672000
+2011,SN0004,mega,Mahela Jayawardene,P0037,Sri Lanka,Kochi Tuskers Kerala,T0013,18668000,70005000
+2011,SN0004,mega,David Hussey,P0096,Australia,Punjab Kings,T0007,9334000,65338000
+2011,SN0004,mega,Dale Steyn,P0053,South Africa,Deccan Chargers,T0011,9334000,56004000
+2011,SN0004,mega,Muttiah Muralitharan,P0026,Sri Lanka,Kochi Tuskers Kerala,T0013,14001000,51337000
+2011,SN0004,mega,Cameron White,P0052,Australia,Deccan Chargers,T0011,14001000,51337000
+2011,SN0004,mega,Jacques Kallis,P0104,South Africa,Kolkata Knight Riders,T0003,14001000,51337000
+2011,SN0004,mega,AB de Villiers,P0117,South Africa,Royal Challengers Bengaluru,T0004,18668000,51337000
+2011,SN0004,mega,Ross Taylor,P0153,New Zealand,Rajasthan Royals,T0005,18668000,46670000
+2011,SN0004,mega,Angelo Mathews,P0186,Sri Lanka,Pune Warriors India,T0014,9334000,44336500
+2011,SN0004,mega,Ravindra Jadeja,P0014,India,Kochi Tuskers Kerala,T0013,4667000,44336500
+2011,SN0004,mega,Johan Botha,P0174,South Africa/Australia,Rajasthan Royals,T0005,9334000,44336500
+2011,SN0004,mega,Dinesh Karthik,P0006,India,Punjab Kings,T0007,9334000,42003000
+2011,SN0004,mega,Piyush Chawla,P0034,India,Punjab Kings,T0007,4667000,42003000
+2011,SN0004,mega,Sreesanth,P0039,India,Kochi Tuskers Kerala,T0013,9334000,42003000
+2011,SN0004,mega,Adam Gilchrist,P0083,Australia,Punjab Kings,T0007,18668000,42003000
+2011,SN0004,mega,Zaheer Khan,P0136,India,Royal Challengers Bengaluru,T0004,14001000,42003000
+2011,SN0004,mega,Dan Christian,P0379,Australia,Deccan Chargers,T0011,2333500,42003000
+2011,SN0004,mega,Ravichandran Ashwin,P0213,India,Chennai Super Kings,T0001,4667000,39669500
+2011,SN0004,mega,Ashish Nehra,P0062,India,Pune Warriors India,T0014,9334000,39669500
+2011,SN0004,mega,Andrew Symonds,P0157,Australia,Mumbai Indians,T0002,14001000,39669500
+2011,SN0004,mega,Subramaniam Badrinath,P0028,India,Chennai Super Kings,T0001,4667000,37336000
+2011,SN0004,mega,Praveen Kumar,P0055,India,Punjab Kings,T0007,9334000,37336000
+2011,SN0004,mega,Abhishek Nayar,P0066,India,Punjab Kings,T0007,2333500,37336000
+2011,SN0004,mega,David Warner,P0182,Australia,Delhi Capitals,T0006,9334000,35002500
+2011,SN0004,mega,Umesh Yadav,P0233,India,Delhi Capitals,T0006,2333500,35002500
+2011,SN0004,mega,Munaf Patel,P0018,India,Mumbai Indians,T0002,4667000,32669000
+2011,SN0004,mega,Venugopal Rao,P0080,India,Delhi Capitals,T0006,4667000,32669000
+2011,SN0004,mega,Kumar Sangakkara,P0042,Sri Lanka,Deccan Chargers,T0011,14001000,32669000
+2011,SN0004,mega,Cheteshwar Pujara,P0246,India,Royal Challengers Bengaluru,T0004,4667000,32669000
+2011,SN0004,mega,Doug Bollinger,P0267,Australia,Chennai Super Kings,T0001,9334000,32669000
+2011,SN0004,mega,Dirk Nannes,P0181,Australia/Netherlands,Royal Challengers Bengaluru,T0004,9334000,30335500
+2011,SN0004,mega,Tillakaratne Dilshan,P0007,Sri Lanka,Royal Challengers Bengaluru,T0004,18668000,30335500
+2011,SN0004,mega,Kevin Pietersen,P0208,England,Deccan Chargers,T0011,18668000,30335500
+2011,SN0004,mega,Daniel Vettori,P0111,New Zealand,Royal Challengers Bengaluru,T0004,18668000,25668500
+2011,SN0004,mega,Pragyan Ojha,P0077,India,Deccan Chargers,T0011,9334000,23335000
+2011,SN0004,mega,Rahul Dravid,P0058,India,Rajasthan Royals,T0005,18668000,23335000
+2011,SN0004,mega,Graeme Smith,P0022,South Africa,Pune Warriors India,T0014,18668000,23335000
+2011,SN0004,mega,RP Singh,P0075,India,Kochi Tuskers Kerala,T0013,9334000,23335000
+2011,SN0004,mega,Lakshmipathy Balaji,P0023,India,Kolkata Knight Riders,T0003,4667000,23335000
+2011,SN0004,mega,Manoj Tiwari,P0008,India,Kolkata Knight Riders,T0003,4667000,22168250
+2011,SN0004,mega,Morne Morkel,P0188,South Africa,Delhi Capitals,T0006,4667000,22168250
+2011,SN0004,mega,Brendon McCullum,P0127,New Zealand,Kochi Tuskers Kerala,T0013,18668000,22168250
+2011,SN0004,mega,Vinay Kumar,P0051,India,Kochi Tuskers Kerala,T0013,4667000,22168250
+2011,SN0004,mega,Ishant Sharma,P0087,India,Deccan Chargers,T0011,9334000,21001500
+2011,SN0004,mega,Brad Hodge,P0124,Australia,Kochi Tuskers Kerala,T0013,9334000,19834750
+2011,SN0004,mega,Shakib Al Hasan,P0317,Bangladesh,Kolkata Knight Riders,T0003,9334000,19834750
+2011,SN0004,mega,Michael Hussey,P0159,Australia,Chennai Super Kings,T0001,9334000,19834750
+2011,SN0004,mega,Brett Lee,P0161,Australia,Kolkata Knight Riders,T0003,18668000,18668000
+2011,SN0004,mega,Shaun Marsh,P0044,Australia,Punjab Kings,T0007,18668000,18668000
+2011,SN0004,mega,Stuart Broad,P0360,England,Punjab Kings,T0007,18668000,18668000
+2011,SN0004,mega,VVS Laxman,P0150,India,Kochi Tuskers Kerala,T0013,14001000,18668000
+2011,SN0004,mega,Murali Kartik,P0122,India,Pune Warriors India,T0014,9334000,18668000
+2011,SN0004,mega,Ashok Dinda,P0094,India,Delhi Capitals,T0006,4667000,17501250
+2011,SN0004,mega,Eoin Morgan,P0252,England,Kolkata Knight Riders,T0003,9334000,16334500
+2011,SN0004,mega,James Hopes,P0043,Australia,Delhi Capitals,T0006,9334000,16334500
+2011,SN0004,mega,Ryan Harris,P0196,Australia,Punjab Kings,T0007,9334000,15167750
+2011,SN0004,mega,Brad Haddin,P0310,Australia,Kolkata Knight Riders,T0003,9334000,15167750
+2011,SN0004,mega,Callum Ferguson,P0333,Australia,Pune Warriors India,T0014,9334000,14001000
+2011,SN0004,mega,Aaron Finch,P0280,Australia,Delhi Capitals,T0006,4667000,14001000
+2011,SN0004,mega,Amit Mishra,P0002,India,Deccan Chargers,T0011,4667000,14001000
+2011,SN0004,mega,Shikhar Dhawan,P0009,India,Deccan Chargers,T0011,4667000,14001000
+2011,SN0004,mega,JP Duminy,P0172,South Africa,Deccan Chargers,T0011,9334000,14001000
+2011,SN0004,mega,Shaun Tait,P0226,Australia,Rajasthan Royals,T0005,14001000,14001000
+2011,SN0004,mega,Parthiv Patel,P0033,India,Kochi Tuskers Kerala,T0013,4667000,13534300
+2011,SN0004,mega,Mitchell Marsh,P0272,Australia,Pune Warriors India,T0014,4667000,13534300
+2011,SN0004,mega,Manpreet Gony,P0027,India,Deccan Chargers,T0011,2333500,13534300
+2011,SN0004,mega,Naman Ojha,P0175,India,Delhi Capitals,T0006,4667000,12600900
+2011,SN0004,mega,Tim Paine,P0981,Australia,Pune Warriors India,T0014,4667000,12600900
+2011,SN0004,mega,Abhimanyu Mithun,P0193,India,Royal Challengers Bengaluru,T0004,4667000,12134200
+2011,SN0004,mega,Jaydev Unadkat,P0269,India,Kolkata Knight Riders,T0003,2333500,11667500
+2011,SN0004,mega,Paul Collingwood,P0264,England,Rajasthan Royals,T0005,9334000,11667500
+2011,SN0004,mega,Sudeep Tyagi,P0168,India,Chennai Super Kings,T0001,2333500,11200800
+2011,SN0004,mega,Ajit Agarkar,P0125,India,Delhi Capitals,T0006,4667000,9800700
+2011,SN0004,mega,Steve Smith,P0335,Australia,Pune Warriors India,T0014,9334000,9334000
+2011,SN0004,mega,Dwayne Bravo,P0134,West Indies,Chennai Super Kings,T0001,9334000,9334000
+2011,SN0004,mega,Owais Shah,P0247,England,Kochi Tuskers Kerala,T0013,9334000,9334000
+2011,SN0004,mega,Scott Styris,P0081,New Zealand,Chennai Super Kings,T0001,4667000,9334000
+2011,SN0004,mega,Davy Jacobs,P0296,South Africa,Mumbai Indians,T0002,933400,8867300
+2011,SN0004,mega,Ramesh Powar,P0040,India,Kochi Tuskers Kerala,T0013,4667000,8400600
+2011,SN0004,mega,Wayne Parnell,P0337,South Africa,Pune Warriors India,T0014,4667000,7467200
+2011,SN0004,mega,Ryan ten Doeschate,P0313,Netherlands/South Africa,Kolkata Knight Riders,T0003,2333500,7000500
+2011,SN0004,mega,Jesse Ryder,P0184,New Zealand,Pune Warriors India,T0014,4667000,7000500
+2011,SN0004,mega,Joginder Sharma,P0142,India,Chennai Super Kings,T0001,4667000,7000500
+2011,SN0004,mega,Charl Langeveldt,P0214,South Africa,Royal Challengers Bengaluru,T0004,4667000,6533800
+2011,SN0004,mega,Mohammad Kaif,P0019,India,Royal Challengers Bengaluru,T0004,4667000,6067100
+2011,SN0004,mega,Francois du Plessis,P0286,South Africa,Chennai Super Kings,T0001,933400,5600400
+2011,SN0004,mega,Clint McKay,P0298,Australia,Mumbai Indians,T0002,4667000,5133700
+2011,SN0004,mega,Nathan McCullum,P0341,New Zealand,Pune Warriors India,T0014,4667000,4667000
+2011,SN0004,mega,James Franklin,P0288,New Zealand,Mumbai Indians,T0002,4667000,4667000
+2011,SN0004,mega,Wriddhiman Saha,P0090,India,Chennai Super Kings,T0001,4667000,4667000
+2011,SN0004,mega,Jerome Taylor,P0753,West Indies,Pune Warriors India,T0014,4667000,4667000
+2011,SN0004,mega,James Pattinson,P0312,Australia,Kolkata Knight Riders,T0003,4667000,4667000
+2011,SN0004,mega,Alfonso Thomas,P0346,South Africa,Pune Warriors India,T0014,2333500,4667000
+2011,SN0004,mega,Nuwan Kulasekara,P0291,Sri Lanka,Chennai Super Kings,T0001,4667000,4667000
+2011,SN0004,mega,Matthew Wade,P0890,Australia,Delhi Capitals,T0006,4667000,4667000
+2011,SN0004,mega,Dimitri Mascarenhas,P0143,England,Punjab Kings,T0007,4667000,4667000
+2011,SN0004,mega,Colin Ingram,P0331,South Africa,Delhi Capitals,T0006,4667000,4667000
+2011,SN0004,mega,Ben Hilfenhaus,P0289,Australia,Chennai Super Kings,T0001,4667000,4667000
+2011,SN0004,mega,Pankaj Singh,P0050,India,Rajasthan Royals,T0005,2333500,4433650
+2011,SN0004,mega,Rusty Theron,P0256,South Africa,Deccan Chargers,T0011,2333500,3966950
+2011,SN0004,mega,Suraj Randiv,P0290,Sri Lanka,Chennai Super Kings,T0001,2333500,3733600
+2011,SN0004,mega,John Hastings,P0695,Australia,Kochi Tuskers Kerala,T0013,933400,933400
+2011,SN0004,mega,Andrew McDonald,P0232,Australia,Delhi Capitals,T0006,2333500,3733600
+2011,SN0004,mega,Thissara Perera,P0260,Sri Lanka,Kochi Tuskers Kerala,T0013,2333500,3733600
+2011,SN0004,mega,Michael Lumb,P0244,England,Deccan Chargers,T0011,2333500,3733600
+2011,SN0004,mega,Michael Klinger,P0969,Australia,Kochi Tuskers Kerala,T0013,933400,3500250
+2011,SN0004,mega,Johan van der Wath,P0974,South Africa,Royal Challengers Bengaluru,T0004,2333500,2333500
+2011,SN0004,mega,Moises Henriques,P0191,Australia,Mumbai Indians,T0002,2333500,2333500
+2011,SN0004,mega,George Bailey,P0197,Australia,Chennai Super Kings,T0001,2333500,2333500
+2011,SN0004,mega,Roelof van der Merwe,P0177,South Africa/Netherlands,Delhi Capitals,T0006,2333500,2333500
+2011,SN0004,mega,Luke Pomersbach,P0045,Australia,Royal Challengers Bengaluru,T0004,933400,2333500
+2011,SN0004,mega,Rilee Rossouw,P0373,South Africa,Royal Challengers Bengaluru,T0004,933400,933400
+2011,SN0004,mega,Nuwan Pradeep,P0972,Sri Lanka,Royal Challengers Bengaluru,T0004,933400,933400
+2011,SN0004,mega,Chris Lynn,P0388,Australia,Deccan Chargers,T0011,933400,933400
+2011,SN0004,mega,Travis Birt,P0326,Australia,Delhi Capitals,T0006,933400,933400
+2011,SN0004,mega,Nathan Rimmington,P0362,Australia,Punjab Kings,T0007,933400,933400
+2011,SN0004,mega,Jonathan Vandiar,P0973,South Africa,Royal Challengers Bengaluru,T0004,933400,933400
+2011,SN0004,mega,Aiden Blizzard,P0294,Australia,Mumbai Indians,T0002,933400,933400
+2011,SN0004,mega,Robert Frylinck,P0975,South Africa,Delhi Capitals,T0006,933400,933400
+2011,SN0004,mega,Stephen O'Keefe,P0970,Australia,Kochi Tuskers Kerala,T0013,933400,933400
+2012,SN0005,mini,Brendon McCullum,P0127,New Zealand,Kolkata Knight Riders,T0003,21376000,48096000
+2012,SN0005,mini,Ravindra Jadeja,P0014,India,Chennai Super Kings,T0001,5344000,106880000
+2012,SN0005,mini,Muttiah Muralitharan,P0026,Sri Lanka,Royal Challengers Bengaluru,T0004,10688000,11756800
+2012,SN0005,mini,Mahela Jayawardene,P0037,Sri Lanka,Delhi Capitals,T0006,16032000,74816000
+2012,SN0005,mini,Herschelle Gibbs,P0082,South Africa,Mumbai Indians,T0002,2672000,2672000
+2012,SN0005,mini,Brad Hodge,P0124,Australia,Rajasthan Royals,T0005,10688000,25384000
+2012,SN0005,mini,Parthiv Patel,P0033,India,Deccan Chargers,T0011,10688000,34736000
+2012,SN0005,mini,Dinesh Chandimal,P0352,Sri Lanka,Rajasthan Royals,T0005,2672000,2672000
+2012,SN0005,mini,Andre Russell,P0332,West Indies,Delhi Capitals,T0006,2672000,24048000
+2012,SN0005,mini,Mitchell Johnson,P0297,Australia,Mumbai Indians,T0002,16032000,16032000
+2012,SN0005,mini,R. P. Singh,P0075,India,Mumbai Indians,T0002,10688000,32064000
+2012,SN0005,mini,Vinay Kumar,P0051,India,Royal Challengers Bengaluru,T0004,5344000,53440000
+2012,SN0005,mini,Sreesanth,P0039,India,Rajasthan Royals,T0005,21376000,21376000
+2012,SN0005,mini,Ramesh Powar,P0040,India,Punjab Kings,T0007,5344000,8550400
+2012,SN0005,mini,Brad Hogg,P0356,Australia,Rajasthan Royals,T0005,5344000,9619200
+2012,SN0005,mini,Sunil Narine,P0311,West Indies,Kolkata Knight Riders,T0003,2672000,37408000
+2012,SN0005,mini,Robin Peterson,P0300,South Africa,Mumbai Indians,T0002,5344000,5344000
+2012,SN0005,mini,Daniel Harris,P0378,Australia,Deccan Chargers,T0011,2672000,3740800
+2012,SN0005,mini,Kevon Cooper,P0349,West Indies,Rajasthan Royals,T0005,2672000,2672000
+2012,SN0005,mini,James Faulkner,P0350,Australia,Punjab Kings,T0007,5344000,10153600
+2012,SN0005,mini,Azhar Mahmood,P0358,Pakistan,Punjab Kings,T0007,5344000,10688000
+2012,SN0005,mini,Thisara Perera,P0260,Sri Lanka,Mumbai Indians,T0002,2672000,34736000
+2012,SN0005,mini,Marchant de Lange,P0307,South Africa,Kolkata Knight Riders,T0003,2672000,2672000
+2012,SN0005,mini,Darren Bravo,P0385,West Indies,Deccan Chargers,T0011,5344000,5344000
+2012,SN0005,mini,Doug Bracewell,P0321,New Zealand,Delhi Capitals,T0006,2672000,2672000
+2013,SN0006,mini,Christopher Barnwell,P0643,West Indies,Royal Challengers Bengaluru,T0004,2828500,2828500
+2013,SN0006,mini,Johan Botha,P0174,South Africa/Australia,Delhi Capitals,T0006,16971000,25456500
+2013,SN0006,mini,Daniel Christian,P0379,Australia,Royal Challengers Bengaluru,T0004,5657000,5657000
+2013,SN0006,mini,Michael Clarke,P0398,Australia,Pune Warriors India,T0014,22628000,22628000
+2013,SN0006,mini,Nathan Coulter-Nile,P0647,Australia,Mumbai Indians,T0002,5657000,25456500
+2013,SN0006,mini,Akila Dananjaya,P0662,Sri Lanka,Chennai Super Kings,T0001,1131400,1131400
+2013,SN0006,mini,Quinton de Kock,P0402,South Africa,Sunrisers Hyderabad,T0008,1131400,1131400
+2013,SN0006,mini,Fidel Edwards,P0202,West Indies,Rajasthan Royals,T0005,5657000,11879700
+2013,SN0006,mini,James Faulkner,P0350,Australia,Rajasthan Royals,T0005,5657000,22628000
+2013,SN0006,mini,Manpreet Gony,P0027,India,Punjab Kings,T0007,11314000,28285000
+2013,SN0006,mini,Moises Henriques,P0191,Australia,Royal Challengers Bengaluru,T0004,5657000,16971000
+2013,SN0006,mini,Jason Holder,P0664,West Indies,Chennai Super Kings,T0001,1131400,1131400
+2013,SN0006,mini,Phillip Hughes,P0646,Australia,Mumbai Indians,T0002,5657000,5657000
+2013,SN0006,mini,Ben Laughlin,P0659,Australia,Chennai Super Kings,T0001,1131400,1131400
+2013,SN0006,mini,Glenn Maxwell,P0308,Australia,Mumbai Indians,T0002,11314000,56570000
+2013,SN0006,mini,Nathan McCullum,P0341,New Zealand,Sunrisers Hyderabad,T0008,5657000,5657000
+2013,SN0006,mini,Clint McKay,P0298,Australia,Sunrisers Hyderabad,T0008,5657000,5657000
+2013,SN0006,mini,Ryan McLaren,P0224,South Africa,Kolkata Knight Riders,T0003,2828500,2828500
+2013,SN0006,mini,Ajantha Mendis,P0095,Sri Lanka,Pune Warriors India,T0014,2828500,41013250
+2013,SN0006,mini,Jeevan Mendis,P0637,Sri Lanka,Delhi Capitals,T0006,2828500,2828500
+2013,SN0006,mini,Chris Morris,P0663,South Africa,Chennai Super Kings,T0001,1131400,35356250
+2013,SN0006,mini,Dirk Nannes,P0181,Australia/Netherlands,Chennai Super Kings,T0001,11314000,33942000
+2013,SN0006,mini,Abhishek Nayar,P0066,India,Pune Warriors India,T0014,5657000,38184750
+2013,SN0006,mini,Jacob Oram,P0158,New Zealand,Mumbai Indians,T0002,2828500,2828500
+2013,SN0006,mini,Kusal Perera,P0655,Sri Lanka,Rajasthan Royals,T0005,1131400,1131400
+2013,SN0006,mini,Thisara Perera,P0260,Sri Lanka,Sunrisers Hyderabad,T0008,2828500,38184750
+2013,SN0006,mini,Luke Pomersbach,P0045,Australia,Punjab Kings,T0007,2828500,16971000
+2013,SN0006,mini,Ricky Ponting,P0121,Australia,Mumbai Indians,T0002,22628000,22628000
+2013,SN0006,mini,Ravi Rampaul,P0642,West Indies,Royal Challengers Bengaluru,T0004,2828500,16405300
+2013,SN0006,mini,Kane Richardson,P0653,Australia,Pune Warriors India,T0014,5657000,39599000
+2013,SN0006,mini,Jesse Ryder,P0184,New Zealand,Delhi Capitals,T0006,5657000,14708200
+2013,SN0006,mini,Darren Sammy,P0649,West Indies,Sunrisers Hyderabad,T0008,5657000,24042250
+2013,SN0006,mini,Sachithra Senanayake,P0636,Sri Lanka,Kolkata Knight Riders,T0003,2828500,35356250
+2013,SN0006,mini,Pankaj Singh,P0050,India,Royal Challengers Bengaluru,T0004,2828500,8485500
+2013,SN0006,mini,R. P. Singh,P0075,India,Royal Challengers Bengaluru,T0004,5657000,22628000
+2013,SN0006,mini,Sudeep Tyagi,P0168,India,Sunrisers Hyderabad,T0008,5657000,5657000
+2013,SN0006,mini,Jaydev Unadkat,P0269,India,Royal Challengers Bengaluru,T0004,5657000,29699250
+2014,SN0007,mega,Mitchell Johnson,P0297,Australia,Punjab Kings,T0007,20000000,65000000
+2014,SN0007,mega,Jacques Kallis,P0104,South Africa,Kolkata Knight Riders,T0003,20000000,55000000
+2014,SN0007,mega,Kevin Pietersen,P0208,England,Delhi Capitals,T0006,20000000,90000000
+2014,SN0007,mega,Virender Sehwag,P0010,India,Punjab Kings,T0007,20000000,32000000
+2014,SN0007,mega,Yuvraj Singh,P0041,India,Royal Challengers Bengaluru,T0004,20000000,40000000
+2014,SN0007,mega,Murali Vijay,P0178,India,Delhi Capitals,T0006,20000000,50000000
+2014,SN0007,mega,David Warner,P0182,Australia,Sunrisers Hyderabad,T0008,15000000,55000000
+2014,SN0007,mega,George Bailey,P0197,Australia,Punjab Kings,T0007,20000000,32500000
+2014,SN0007,mega,Faf du Plessis,P0286,South Africa,Chennai Super Kings,T0001,15000000,47500000
+2014,SN0007,mega,Michael Hussey,P0159,Australia,Mumbai Indians,T0002,20000000,50000000
+2014,SN0007,mega,Dinesh Karthik,P0006,India,Delhi Capitals,T0006,20000000,25000000
+2014,SN0007,mega,Zaheer Khan,P0136,India,Mumbai Indians,T0002,10000000,26000000
+2014,SN0007,mega,Brendon McCullum,P0127,New Zealand,Chennai Super Kings,T0001,20000000,32500000
+2014,SN0007,mega,Amit Mishra,P0002,India,Sunrisers Hyderabad,T0008,20000000,47500000
+2014,SN0007,mega,Darren Sammy,P0649,West Indies,Sunrisers Hyderabad,T0008,10000000,35000000
+2014,SN0007,mega,Jean-Paul Duminy,P0172,South Africa,Delhi Capitals,T0006,10000000,22000000
+2014,SN0007,mega,Aaron Finch,P0280,Australia,Sunrisers Hyderabad,T0008,10000000,40000000
+2014,SN0007,mega,Brad Hodge,P0124,Australia,Rajasthan Royals,T0005,20000000,24000000
+2014,SN0007,mega,Shaun Marsh,P0044,Australia,Punjab Kings,T0007,20000000,22000000
+2014,SN0007,mega,Cheteshwar Pujara,P0246,India,Punjab Kings,T0007,15000000,19000000
+2014,SN0007,mega,Dwayne Smith,P0071,West Indies,Chennai Super Kings,T0001,15000000,45000000
+2014,SN0007,mega,Ross Taylor,P0153,New Zealand,Delhi Capitals,T0006,20000000,20000000
+2014,SN0007,mega,Manoj Tiwary,P0008,India,Delhi Capitals,T0006,20000000,28000000
+2014,SN0007,mega,Robin Uthappa,P0067,India,Kolkata Knight Riders,T0003,20000000,50000000
+2014,SN0007,mega,Quinton de Kock,P0402,South Africa,Delhi Capitals,T0006,10000000,35000000
+2014,SN0007,mega,Naman Ojha,P0175,India,Sunrisers Hyderabad,T0008,5000000,5000000
+2014,SN0007,mega,Parthiv Patel,P0033,India,Royal Challengers Bengaluru,T0004,10000000,27500000
+2014,SN0007,mega,Wriddhiman Saha,P0090,India,Punjab Kings,T0007,10000000,22000000
+2014,SN0007,mega,Shakib Al Hasan,P0317,Bangladesh,Kolkata Knight Riders,T0003,10000000,28000000
+2014,SN0007,mega,Albie Morkel,P0024,South Africa,Royal Challengers Bengaluru,T0004,15000000,24000000
+2014,SN0007,mega,Irfan Pathan,P0036,India,Sunrisers Hyderabad,T0008,15000000,24000000
+2014,SN0007,mega,Yusuf Pathan,P0015,India,Kolkata Knight Riders,T0003,20000000,32500000
+2014,SN0007,mega,Thisara Perera,P0260,Sri Lanka,Punjab Kings,T0007,5000000,16000000
+2014,SN0007,mega,Steve Smith,P0335,Australia,Rajasthan Royals,T0005,20000000,40000000
+2014,SN0007,mega,Ashok Dinda,P0094,India,Royal Challengers Bengaluru,T0004,10000000,15000000
+2014,SN0007,mega,Bhuvneshwar Kumar,P0336,India,Sunrisers Hyderabad,T0008,15000000,42500000
+2014,SN0007,mega,Morne Morkel,P0188,South Africa,Kolkata Knight Riders,T0003,15000000,28000000
+2014,SN0007,mega,Ravi Rampaul,P0642,West Indies,Royal Challengers Bengaluru,T0004,5000000,9000000
+2014,SN0007,mega,Mohammed Shami,P0443,India,Delhi Capitals,T0006,10000000,42500000
+2014,SN0007,mega,Ishant Sharma,P0087,India,Sunrisers Hyderabad,T0008,15000000,42500000
+2014,SN0007,mega,Mitchell Starc,P0507,Australia,Royal Challengers Bengaluru,T0004,20000000,50000000
+2014,SN0007,mega,Ranganath Vinay Kumar,P0051,India,Kolkata Knight Riders,T0003,15000000,28000000
+2014,SN0007,mega,Umesh Yadav,P0233,India,Kolkata Knight Riders,T0003,10000000,26000000
+2014,SN0007,mega,Piyush Chawla,P0034,India,Kolkata Knight Riders,T0003,5000000,42500000
+2014,SN0007,mega,Murali Kartik,P0122,India,Punjab Kings,T0007,10000000,10000000
+2014,SN0007,mega,Muttiah Muralitharan,P0026,Sri Lanka,Royal Challengers Bengaluru,T0004,10000000,10000000
+2014,SN0007,mega,Pragyan Ojha,P0077,India,Mumbai Indians,T0002,20000000,32500000
+2014,SN0007,mega,Rahul Sharma,P0253,India,Delhi Capitals,T0006,5000000,19000000
+2014,SN0007,mega,Nic Maddinson,P0691,Australia,Royal Challengers Bengaluru,T0004,5000000,5000000
+2014,SN0007,mega,Saurabh Tiwary,P0148,India,Delhi Capitals,T0006,5000000,7000000
+2014,SN0007,mega,Brendan Taylor,P0699,Zimbabwe,Sunrisers Hyderabad,T0008,3000000,3000000
+2014,SN0007,mega,Corey Anderson,P0686,New Zealand,Mumbai Indians,T0002,10000000,45000000
+2014,SN0007,mega,Moises Henriques,P0191,Australia,Sunrisers Hyderabad,T0008,10000000,10000000
+2014,SN0007,mega,Glenn Maxwell,P0308,Australia,Punjab Kings,T0007,10000000,60000000
+2014,SN0007,mega,Abhishek Nayar,P0066,India,Rajasthan Royals,T0005,3000000,10000000
+2014,SN0007,mega,Laxmi Ratan Shukla,P0091,India,Delhi Capitals,T0006,5000000,15000000
+2014,SN0007,mega,Andre Russell,P0332,West Indies,Kolkata Knight Riders,T0003,5000000,6000000
+2014,SN0007,mega,Varun Aaron,P0318,India,Royal Challengers Bengaluru,T0004,15000000,20000000
+2014,SN0007,mega,Parvinder Awana,P0365,India,Punjab Kings,T0007,5000000,6500000
+2014,SN0007,mega,Lakshmipathy Balaji,P0023,India,Punjab Kings,T0007,5000000,18000000
+2014,SN0007,mega,Nathan Coulter-Nile,P0647,Australia,Delhi Capitals,T0006,10000000,42500000
+2014,SN0007,mega,Ashish Nehra,P0062,India,Chennai Super Kings,T0001,20000000,20000000
+2014,SN0007,mega,Mohit Sharma,P0509,India,Chennai Super Kings,T0001,10000000,20000000
+2014,SN0007,mega,Jaydev Unadkat,P0269,India,Delhi Capitals,T0006,10000000,28000000
+2014,SN0007,mega,Samuel Badree,P0656,West Indies,Chennai Super Kings,T0001,3000000,3000000
+2014,SN0007,mega,Chris Lynn,P0388,Australia,Kolkata Knight Riders,T0003,5000000,13000000
+2014,SN0007,mega,Yalaka Venugopal Rao,P0080,India,Sunrisers Hyderabad,T0008,3000000,5500000
+2014,SN0007,mega,John Hastings,P0695,Australia,Chennai Super Kings,T0001,5000000,5000000
+2014,SN0007,mega,James Neesham,P0690,New Zealand,Delhi Capitals,T0006,3000000,10000000
+2014,SN0007,mega,Ben Cutting,P0702,Australia,Rajasthan Royals,T0005,5000000,8000000
+2014,SN0007,mega,Josh Hazlewood,P0618,Australia,Mumbai Indians,T0002,5000000,5000000
+2014,SN0007,mega,Ben Hilfenhaus,P0289,Australia,Chennai Super Kings,T0001,10000000,10000000
+2014,SN0007,mega,Jason Holder,P0664,West Indies,Sunrisers Hyderabad,T0008,5000000,7500000
+2014,SN0007,mega,Kane Richardson,P0653,Australia,Rajasthan Royals,T0005,10000000,10000000
+2014,SN0007,mega,Tim Southee,P0703,New Zealand,Rajasthan Royals,T0005,5000000,12000000
+2014,SN0007,mega,Patrick Cummins,P0441,Australia,Kolkata Knight Riders,T0003,10000000,10000000
+2014,SN0007,mega,Wayne Parnell,P0337,South Africa,Delhi Capitals,T0006,10000000,10000000
+2014,SN0007,mega,Marchant de Lange,P0307,South Africa,Mumbai Indians,T0002,3000000,3000000
+2014,SN0007,mega,Krishmar Santokie,P0687,West Indies,Mumbai Indians,T0002,3000000,3000000
+2014,SN0007,mega,Matt Henry,P0694,New Zealand,Chennai Super Kings,T0001,3000000,3000000
+2014,SN0007,mega,Mayank Agarwal,P0366,India,Delhi Capitals,T0006,1000000,16000000
+2014,SN0007,mega,Srikkanth Anirudha,P0149,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2014,SN0007,mega,Baba Aparajith,P0661,India,Chennai Super Kings,T0001,1000000,1000000
+2014,SN0007,mega,Unmukt Chand,P0322,India,Rajasthan Royals,T0005,3000000,6500000
+2014,SN0007,mega,Kedar Jadhav,P0259,India,Delhi Capitals,T0006,3000000,20000000
+2014,SN0007,mega,Manprit Juneja,P0327,India,Sunrisers Hyderabad,T0008,1000000,1000000
+2014,SN0007,mega,Gurkeerat Singh,P0399,India,Punjab Kings,T0007,2000000,13000000
+2014,SN0007,mega,Manish Pandey,P0064,India,Kolkata Knight Riders,T0003,2000000,17000000
+2014,SN0007,mega,KL Rahul,P0602,India,Sunrisers Hyderabad,T0008,1000000,10000000
+2014,SN0007,mega,Suryakumar Yadav,P0302,India,Kolkata Knight Riders,T0003,2000000,7000000
+2014,SN0007,mega,Vijay Zol,P0374,India,Royal Challengers Bengaluru,T0004,3000000,3000000
+2014,SN0007,mega,Ankush Bains,P0704,India,Rajasthan Royals,T0005,1000000,1000000
+2014,SN0007,mega,Manvinder Bisla,P0239,India,Kolkata Knight Riders,T0003,3000000,6000000
+2014,SN0007,mega,Debabrata Das,P0092,India,Kolkata Knight Riders,T0003,2000000,2000000
+2014,SN0007,mega,Ben Dunk,P0688,Australia,Mumbai Indians,T0002,2000000,2000000
+2014,SN0007,mega,CM Gautam,P0369,India,Mumbai Indians,T0002,2000000,2000000
+2014,SN0007,mega,Sushant Marathe,P0299,India,Mumbai Indians,T0002,1000000,1000000
+2014,SN0007,mega,Yogesh Takawale,P0070,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2014,SN0007,mega,Aditya Tare,P0251,India,Mumbai Indians,T0002,2000000,16000000
+2014,SN0007,mega,Iqbal Abdullah,P0123,India,Rajasthan Royals,T0005,3000000,6500000
+2014,SN0007,mega,Rajat Bhatia,P0118,India,Rajasthan Royals,T0005,3000000,17000000
+2014,SN0007,mega,Kevon Cooper,P0349,West Indies,Rajasthan Royals,T0005,3000000,3000000
+2014,SN0007,mega,Rishi Dhawan,P0645,India,Punjab Kings,T0007,2000000,30000000
+2014,SN0007,mega,Mithun Manhas,P0113,India,Chennai Super Kings,T0001,3000000,3000000
+2014,SN0007,mega,Parvez Rasool,P0654,India,Sunrisers Hyderabad,T0008,2000000,9500000
+2014,SN0007,mega,Mandeep Singh,P0257,India,Punjab Kings,T0007,3000000,8000000
+2014,SN0007,mega,Ryan Ten Doeschate,P0313,Netherlands/South Africa,Kolkata Knight Riders,T0003,10000000,10000000
+2014,SN0007,mega,Abu Nechim Ahmed,P0271,India,Royal Challengers Bengaluru,T0004,3000000,3000000
+2014,SN0007,mega,Jasprit Bumrah,P0494,India,Mumbai Indians,T0002,2000000,12000000
+2014,SN0007,mega,Siddarth Kaul,P0129,India,Delhi Capitals,T0006,2000000,4500000
+2014,SN0007,mega,Dhawal Kulkarni,P0063,India,Rajasthan Royals,T0005,3000000,11000000
+2014,SN0007,mega,Ishwar Pandey,P0651,India,Chennai Super Kings,T0001,1000000,15000000
+2014,SN0007,mega,Prasanth Parameswaran,P0400,India,Sunrisers Hyderabad,T0008,3000000,3000000
+2014,SN0007,mega,Sandeep Sharma,P0450,India,Punjab Kings,T0007,3000000,8500000
+2014,SN0007,mega,Rahul Shukla,P0305,India,Delhi Capitals,T0006,2000000,4000000
+2014,SN0007,mega,Anureet Singh,P0210,India,Punjab Kings,T0007,2000000,2000000
+2014,SN0007,mega,Shreyas Gopal,P0489,India,Mumbai Indians,T0002,1000000,1000000
+2014,SN0007,mega,Shadab Jakati,P0169,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2014,SN0007,mega,Shahbaz Nadeem,P0309,India,Delhi Capitals,T0006,3000000,8500000
+2014,SN0007,mega,Pawan Negi,P0329,India,Chennai Super Kings,T0001,1000000,1000000
+2014,SN0007,mega,Karn Sharma,P0219,India,Sunrisers Hyderabad,T0008,3000000,37500000
+2014,SN0007,mega,Yuzvendra Chahal,P0295,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2014,SN0007,mega,Kuldeep Yadav,P0508,India,Kolkata Knight Riders,T0003,1000000,4000000
+2014,SN0007,mega,Pravin Tambe,P0542,India,Rajasthan Royals,T0005,1000000,1000000
+2014,SN0007,mega,Karun Nair,P0375,India,Rajasthan Royals,T0005,1000000,7500000
+2014,SN0007,mega,Apoorv Vijay Wankhade,P0306,India,Mumbai Indians,T0002,1000000,1000000
+2014,SN0007,mega,Amit Paunikar,P0354,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2014,SN0007,mega,Dishant Yagnik,P0355,India,Rajasthan Royals,T0005,3000000,3000000
+2014,SN0007,mega,Akshar Patel,P0504,India,Punjab Kings,T0007,2000000,7500000
+2014,SN0007,mega,Jalaj Saxena,P0644,India,Mumbai Indians,T0002,2000000,9000000
+2014,SN0007,mega,Vijay Shankar,P0479,India,Chennai Super Kings,T0001,1000000,1000000
+2014,SN0007,mega,Beuran Hendricks,P0696,South Africa,Punjab Kings,T0007,3000000,18000000
+2014,SN0007,mega,Vikramjeet Malik,P0201,India,Rajasthan Royals,T0005,2000000,2000000
+2014,SN0007,mega,Ronit More,P0665,India,Chennai Super Kings,T0001,1000000,1000000
+2014,SN0007,mega,Harshal Patel,P0367,India,Royal Challengers Bengaluru,T0004,3000000,4000000
+2014,SN0007,mega,Veer Pratap Singh,P0391,India,Kolkata Knight Riders,T0003,2000000,4000000
+2014,SN0007,mega,Ashish Reddy,P0382,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2014,SN0007,mega,Pawan Suyal,P0301,India,Mumbai Indians,T0002,1000000,1000000
+2014,SN0007,mega,Sandeep Warrier,P0641,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2014,SN0007,mega,Ankit Nagendra Sharma,P0380,India,Rajasthan Royals,T0005,1000000,1000000
+2014,SN0007,mega,Ricky Bhui,P0700,India,Sunrisers Hyderabad,T0008,1000000,1000000
+2014,SN0007,mega,Rahul Tewatia,P0547,India,Rajasthan Royals,T0005,1000000,1000000
+2014,SN0007,mega,Jayant Yadav,P0567,India,Delhi Capitals,T0006,1000000,1000000
+2014,SN0007,mega,Amit Mishra,P0002,India,Rajasthan Royals,T0005,1000000,1000000
+2014,SN0007,mega,Sachin Rana,P0342,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2014,SN0007,mega,HS Sharath,P0693,India,Delhi Capitals,T0006,1000000,1000000
+2014,SN0007,mega,Shivam Sharma,P0698,India,Punjab Kings,T0007,1000000,1000000
+2014,SN0007,mega,Deepak Hooda,P0469,India,Rajasthan Royals,T0005,1000000,4000000
+2014,SN0007,mega,Chama Milind,P0701,India,Sunrisers Hyderabad,T0008,1000000,1000000
+2014,SN0007,mega,Shardul Thakur,P0515,India,Punjab Kings,T0007,1000000,2000000
+2014,SN0007,mega,Tanmay Mishra,P0389,Kenya,Royal Challengers Bengaluru,T0004,1000000,1000000
+2014,SN0007,mega,Sayan Sekhar Mondal,P0689,India,Kolkata Knight Riders,T0003,1000000,1000000
+2014,SN0007,mega,Karanveer Singh,P0697,India,Punjab Kings,T0007,1000000,1000000
+2014,SN0007,mega,Milind Kumar,P0692,India,Delhi Capitals,T0006,1000000,1000000
+2015,SN0008,mini,Michael Hussey,P0159,Australia,Chennai Super Kings,T0001,15000000,15000000
+2015,SN0008,mini,Irfan Pathan,P0036,India,Chennai Super Kings,T0001,15000000,15000000
+2015,SN0008,mini,Rahul Sharma,P0253,India,Chennai Super Kings,T0001,3000000,3000000
+2015,SN0008,mini,Kyle Abbott,P0715,South Africa,Chennai Super Kings,T0001,3000000,3000000
+2015,SN0008,mini,Andrew Tye,P0726,Australia,Chennai Super Kings,T0001,2000000,2000000
+2015,SN0008,mini,Pratyush Singh,P0716,India,Chennai Super Kings,T0001,1000000,1000000
+2015,SN0008,mini,Ankush Bains,P0704,India,Chennai Super Kings,T0001,1000000,1000000
+2015,SN0008,mini,Eklavya Dwivedi,P0338,India,Chennai Super Kings,T0001,1000000,1000000
+2015,SN0008,mini,Yuvraj Singh,P0041,India,Delhi Capitals,T0006,20000000,160000000
+2015,SN0008,mini,Angelo Mathews,P0186,Sri Lanka,Delhi Capitals,T0006,15000000,75000000
+2015,SN0008,mini,Zaheer Khan,P0136,India,Delhi Capitals,T0006,10000000,40000000
+2015,SN0008,mini,Amit Mishra,P0002,India,Delhi Capitals,T0006,1000000,35000000
+2015,SN0008,mini,Shreyas Iyer,P0555,India,Delhi Capitals,T0006,1000000,26000000
+2015,SN0008,mini,Gurinder Sandhu,P0717,Australia,Delhi Capitals,T0006,3000000,17000000
+2015,SN0008,mini,Jaydev Unadkat,P0269,India,Delhi Capitals,T0006,5000000,11000000
+2015,SN0008,mini,Domnic Joseph,P0714,India,Delhi Capitals,T0006,1000000,7500000
+2015,SN0008,mini,Albie Morkel,P0024,South Africa,Delhi Capitals,T0006,3000000,3000000
+2015,SN0008,mini,Marcus Stoinis,P0624,Australia,Delhi Capitals,T0006,2000000,2500000
+2015,SN0008,mini,CM Gautam,P0369,India,Delhi Capitals,T0006,2000000,2000000
+2015,SN0008,mini,Srikar Bharat,P0718,India,Delhi Capitals,T0006,1000000,1000000
+2015,SN0008,mini,KK Jiyas,P0719,India,Delhi Capitals,T0006,1000000,1000000
+2015,SN0008,mini,Murali Vijay,P0178,India,Punjab Kings,T0007,5000000,30000000
+2015,SN0008,mini,Nikhil Naik,P0720,India,Punjab Kings,T0007,1000000,3000000
+2015,SN0008,mini,Yogesh Golwalkar,P0721,India,Punjab Kings,T0007,1000000,1000000
+2015,SN0008,mini,KC Cariappa,P0708,India,Kolkata Knight Riders,T0003,1000000,24000000
+2015,SN0008,mini,James Neesham,P0690,New Zealand,Kolkata Knight Riders,T0003,3000000,5000000
+2015,SN0008,mini,Brad Hogg,P0356,Australia,Kolkata Knight Riders,T0003,5000000,5000000
+2015,SN0008,mini,Aditya Garhwal,P0707,India,Kolkata Knight Riders,T0003,1000000,2500000
+2015,SN0008,mini,Sheldon Jackson,P0685,India,Kolkata Knight Riders,T0003,1000000,1500000
+2015,SN0008,mini,Sumit Narwal,P0261,India,Kolkata Knight Riders,T0003,1000000,1000000
+2015,SN0008,mini,Vaibhav Rawal,P0709,India,Kolkata Knight Riders,T0003,1000000,1000000
+2015,SN0008,mini,Aaron Finch,P0280,Australia,Mumbai Indians,T0002,10000000,32000000
+2015,SN0008,mini,Pragyan Ojha,P0077,India,Mumbai Indians,T0002,5000000,5000000
+2015,SN0008,mini,Abhimanyu Mithun,P0193,India,Mumbai Indians,T0002,3000000,3000000
+2015,SN0008,mini,Mitchell McClenaghan,P0710,New Zealand,Mumbai Indians,T0002,3000000,3000000
+2015,SN0008,mini,Aiden Blizzard,P0294,Australia,Mumbai Indians,T0002,3000000,3000000
+2015,SN0008,mini,Hardik Pandya,P0495,India,Mumbai Indians,T0002,1000000,1000000
+2015,SN0008,mini,Akshay Wakhare,P0711,India,Mumbai Indians,T0002,1000000,1000000
+2015,SN0008,mini,Nitish Rana,P0446,India,Mumbai Indians,T0002,1000000,1000000
+2015,SN0008,mini,Siddhesh Lad,P0712,India,Mumbai Indians,T0002,1000000,1000000
+2015,SN0008,mini,Jagadeesha Suchith,P0713,India,Mumbai Indians,T0002,1000000,1000000
+2015,SN0008,mini,Chris Morris,P0663,South Africa,Rajasthan Royals,T0005,5000000,14000000
+2015,SN0008,mini,Rusty Theron,P0256,South Africa,Rajasthan Royals,T0005,3000000,3000000
+2015,SN0008,mini,Barinder Sran,P0723,India,Rajasthan Royals,T0005,1000000,1000000
+2015,SN0008,mini,Dinesh Salunkhe,P0046,India,Rajasthan Royals,T0005,1000000,1000000
+2015,SN0008,mini,Sagar Trivedi,P0724,India,Rajasthan Royals,T0005,1000000,1000000
+2015,SN0008,mini,Pardeep Sahu,P0722,India,Rajasthan Royals,T0005,1000000,1000000
+2015,SN0008,mini,Dinesh Karthik,P0006,India,Royal Challengers Bengaluru,T0004,20000000,105000000
+2015,SN0008,mini,Darren Sammy,P0649,West Indies,Royal Challengers Bengaluru,T0004,10000000,28000000
+2015,SN0008,mini,David Wiese,P0728,Namibia,Royal Challengers Bengaluru,T0004,3000000,28000000
+2015,SN0008,mini,Sean Abbott,P0727,Australia,Royal Challengers Bengaluru,T0004,5000000,10000000
+2015,SN0008,mini,Adam Milne,P0731,New Zealand,Royal Challengers Bengaluru,T0004,3000000,7000000
+2015,SN0008,mini,Sarfaraz Khan,P0729,India,Royal Challengers Bengaluru,T0004,1000000,5000000
+2015,SN0008,mini,Subramaniam Badrinath,P0028,India,Royal Challengers Bengaluru,T0004,3000000,3000000
+2015,SN0008,mini,Jalaj Saxena,P0644,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2015,SN0008,mini,Shishir Bhavane,P0730,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2015,SN0008,mini,Trent Boult,P0608,New Zealand,Sunrisers Hyderabad,T0008,5000000,38000000
+2015,SN0008,mini,Praveen Kumar,P0055,India,Sunrisers Hyderabad,T0008,5000000,22000000
+2015,SN0008,mini,Kevin Pietersen,P0208,England,Sunrisers Hyderabad,T0008,20000000,20000000
+2015,SN0008,mini,Eoin Morgan,P0252,England,Sunrisers Hyderabad,T0008,15000000,15000000
+2015,SN0008,mini,Ravi Bopara,P0207,England,Sunrisers Hyderabad,T0008,10000000,10000000
+2015,SN0008,mini,Kane Williamson,P0725,New Zealand,Sunrisers Hyderabad,T0008,5000000,6000000
+2015,SN0008,mini,Laxmi Ratan Shukla,P0091,India,Sunrisers Hyderabad,T0008,3000000,3000000
+2015,SN0008,mini,Padmanabhan Prasanth,P0683,India,Sunrisers Hyderabad,T0008,1000000,1000000
+2015,SN0008,mini,Hanuma Vihari,P0648,India,Sunrisers Hyderabad,T0008,1000000,1000000
+2015,SN0008,mini,Siddarth Kaul,P0129,India,Sunrisers Hyderabad,T0008,1000000,1000000
+2016,SN0009,mini,Kevin Pietersen,P0208,England,Rising Pune Supergiant,T0015,20000000,30000000
+2016,SN0009,mini,Dwayne Smith,P0071,West Indies,Gujarat Lions,T0012,5000000,23000000
+2016,SN0009,mini,Ishant Sharma,P0087,India,Rising Pune Supergiant,T0015,20000000,38000000
+2016,SN0009,mini,Shane Watson,P0016,Australia,Royal Challengers Bengaluru,T0004,20000000,95000000
+2016,SN0009,mini,Ashish Nehra,P0062,India,Sunrisers Hyderabad,T0008,20000000,55000000
+2016,SN0009,mini,Yuvraj Singh,P0041,India,Sunrisers Hyderabad,T0008,20000000,70000000
+2016,SN0009,mini,Dale Steyn,P0053,South Africa,Gujarat Lions,T0012,15000000,23000000
+2016,SN0009,mini,Sanju Samson,P0315,India,Delhi Capitals,T0006,20000000,42000000
+2016,SN0009,mini,Jos Buttler,P0544,England,Mumbai Indians,T0002,15000000,38000000
+2016,SN0009,mini,Dinesh Karthik,P0006,India,Gujarat Lions,T0012,20000000,23000000
+2016,SN0009,mini,Irfan Pathan,P0036,India,Rising Pune Supergiant,T0015,10000000,10000000
+2016,SN0009,mini,Chris Morris,P0663,South Africa,Delhi Capitals,T0006,5000000,70000000
+2016,SN0009,mini,Colin Munro,P0732,New Zealand,Kolkata Knight Riders,T0003,3000000,3000000
+2016,SN0009,mini,Stuart Binny,P0281,India,Royal Challengers Bengaluru,T0004,20000000,20000000
+2016,SN0009,mini,Mitchell Marsh,P0272,Australia,Rising Pune Supergiant,T0015,20000000,48000000
+2016,SN0009,mini,Dhawal Kulkarni,P0063,India,Gujarat Lions,T0012,20000000,23000000
+2016,SN0009,mini,John Hastings,P0695,Australia,Kolkata Knight Riders,T0003,10000000,13000000
+2016,SN0009,mini,Praveen Kumar,P0055,India,Gujarat Lions,T0012,5000000,35000000
+2016,SN0009,mini,Tim Southee,P0703,New Zealand,Mumbai Indians,T0002,10000000,25000000
+2016,SN0009,mini,Mohit Sharma,P0509,India,Punjab Kings,T0007,15000000,65000000
+2016,SN0009,mini,Carlos Brathwaite,P0740,West Indies,Delhi Capitals,T0006,3000000,42000000
+2016,SN0009,mini,Marcus Stoinis,P0624,Australia,Punjab Kings,T0007,3000000,5500000
+2016,SN0009,mini,Mustafizur Rahman,P0672,Bangladesh,Sunrisers Hyderabad,T0008,5000000,14000000
+2016,SN0009,mini,Jaydev Unadkat,P0269,India,Kolkata Knight Riders,T0003,3000000,16000000
+2016,SN0009,mini,Kyle Abbott,P0715,South Africa,Punjab Kings,T0007,3000000,21000000
+2016,SN0009,mini,Barinder Sran,P0723,India,Sunrisers Hyderabad,T0008,5000000,12000000
+2016,SN0009,mini,Abhimanyu Mithun,P0193,India,Sunrisers Hyderabad,T0008,3000000,3000000
+2016,SN0009,mini,R. P. Singh,P0075,India,Rising Pune Supergiant,T0015,3000000,3000000
+2016,SN0009,mini,Travis Head,P0627,Australia,Royal Challengers Bengaluru,T0004,3000000,5000000
+2016,SN0009,mini,Sachin Baby,P0451,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2016,SN0009,mini,Karun Nair,P0375,India,Delhi Capitals,T0006,1000000,40000000
+2016,SN0009,mini,Paras Dogra,P0240,India,Gujarat Lions,T0012,1000000,40000000
+2016,SN0009,mini,Ishan Kishan,P0436,India,Gujarat Lions,T0012,1000000,3500000
+2016,SN0009,mini,Rishabh Pant,P0511,India,Delhi Capitals,T0006,1000000,19000000
+2016,SN0009,mini,Eklavya Dwivedi,P0338,India,Gujarat Lions,T0012,2000000,10000000
+2016,SN0009,mini,Aditya Tare,P0251,India,Sunrisers Hyderabad,T0008,2000000,12000000
+2016,SN0009,mini,Iqbal Abdulla,P0123,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2016,SN0009,mini,Deepak Hooda,P0469,India,Sunrisers Hyderabad,T0008,1000000,42000000
+2016,SN0009,mini,Ankit Sharma,P0380,India,Rising Pune Supergiant,T0015,1000000,1000000
+2016,SN0009,mini,Pawan Negi,P0329,India,Delhi Capitals,T0006,3000000,85000000
+2016,SN0009,mini,Rajat Bhatia,P0118,India,Rising Pune Supergiant,T0015,3000000,6000000
+2016,SN0009,mini,Pradeep Sangwan,P0112,India,Gujarat Lions,T0012,2000000,2000000
+2016,SN0009,mini,Nathu Singh,P0736,India,Mumbai Indians,T0002,1000000,32000000
+2016,SN0009,mini,Ishwar Pandey,P0651,India,Rising Pune Supergiant,T0015,2000000,2000000
+2016,SN0009,mini,Ankit Rajpoot,P0660,India,Kolkata Knight Riders,T0003,1000000,15000000
+2016,SN0009,mini,Pravin Tambe,P0542,India,Gujarat Lions,T0012,1000000,2000000
+2016,SN0009,mini,Shivil Kaushik,P0748,India,Gujarat Lions,T0012,1000000,1000000
+2016,SN0009,mini,Sarabjit Ladda,P0255,India,Gujarat Lions,T0012,1000000,1000000
+2016,SN0009,mini,Murugan Ashwin,P0734,India,Rising Pune Supergiant,T0015,1000000,45000000
+2016,SN0009,mini,KC Cariappa,P0708,India,Punjab Kings,T0007,1000000,8000000
+2016,SN0009,mini,Aaron Finch,P0280,Australia,Gujarat Lions,T0012,10000000,10000000
+2016,SN0009,mini,Sam Billings,P0742,England,Delhi Capitals,T0006,3000000,3000000
+2016,SN0009,mini,Tirumalasetti Suman,P0179,India,Sunrisers Hyderabad,T0008,1000000,1000000
+2016,SN0009,mini,Ankush Bains,P0704,India,Rising Pune Supergiant,T0015,1000000,1000000
+2016,SN0009,mini,Umang Sharma,P0747,India,Gujarat Lions,T0012,1000000,1000000
+2016,SN0009,mini,Peter Handscomb,P0738,Australia,Rising Pune Supergiant,T0015,3000000,3000000
+2016,SN0009,mini,Jitesh Sharma,P0410,India,Mumbai Indians,T0002,1000000,1000000
+2016,SN0009,mini,Armaan Jaffer,P0745,India,Punjab Kings,T0007,1000000,1000000
+2016,SN0009,mini,Jason Holder,P0664,West Indies,Kolkata Knight Riders,T0003,5000000,7000000
+2016,SN0009,mini,Thisara Perera,P0260,Sri Lanka,Rising Pune Supergiant,T0015,10000000,10000000
+2016,SN0009,mini,Ben Cutting,P0702,Australia,Sunrisers Hyderabad,T0008,5000000,5000000
+2016,SN0009,mini,Andrew Tye,P0726,Australia,Gujarat Lions,T0012,3000000,5000000
+2016,SN0009,mini,Praveen Dubey,P0563,India,Royal Challengers Bengaluru,T0004,1000000,3500000
+2016,SN0009,mini,Rajagopal Sathish,P0248,India,Kolkata Knight Riders,T0003,2000000,2000000
+2016,SN0009,mini,Vijay Shankar,P0479,India,Sunrisers Hyderabad,T0008,1000000,3500000
+2016,SN0009,mini,Shadab Jakati,P0169,India,Gujarat Lions,T0012,2000000,2000000
+2016,SN0009,mini,Akshay Karnewar,P0750,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2016,SN0009,mini,Akshdeep Nath,P0746,India,Gujarat Lions,T0012,1000000,1000000
+2016,SN0009,mini,Manan Sharma,P0741,India,Kolkata Knight Riders,T0003,1000000,1000000
+2016,SN0009,mini,Baba Aparajith,P0661,India,Rising Pune Supergiant,T0015,1000000,1000000
+2016,SN0009,mini,Deepak Chahar,P0351,India,Rising Pune Supergiant,T0015,1000000,1000000
+2016,SN0009,mini,Kishore Kamath,P0737,India,Mumbai Indians,T0002,1000000,14000000
+2016,SN0009,mini,Pardeep Sahu,P0722,India,Punjab Kings,T0007,1000000,1000000
+2016,SN0009,mini,Krunal Pandya,P0411,India,Mumbai Indians,T0002,1000000,20000000
+2016,SN0009,mini,Deepak Punia,P0735,India,Mumbai Indians,T0002,1000000,1000000
+2016,SN0009,mini,Swapnil Singh,P0421,India,Punjab Kings,T0007,1000000,1000000
+2016,SN0009,mini,Khaleel Ahmed,P0597,India,Delhi Capitals,T0006,1000000,1000000
+2016,SN0009,mini,Jaydev Shah,P0221,India,Gujarat Lions,T0012,2000000,2000000
+2016,SN0009,mini,Pratyush Singh,P0716,India,Delhi Capitals,T0006,1000000,1000000
+2016,SN0009,mini,Ashok Dinda,P0094,India,Rising Pune Supergiant,T0015,5000000,5000000
+2016,SN0009,mini,Kane Richardson,P0653,Australia,Royal Challengers Bengaluru,T0004,20000000,20000000
+2016,SN0009,mini,Samuel Badree,P0656,West Indies,Royal Challengers Bengaluru,T0004,5000000,5000000
+2016,SN0009,mini,Joel Paris,P0988,Australia,Delhi Capitals,T0006,3000000,3000000
+2016,SN0009,mini,Scott Boland,P0739,Australia,Rising Pune Supergiant,T0015,5000000,5000000
+2016,SN0009,mini,Vikramjeet Malik,P0201,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2016,SN0009,mini,Pawan Suyal,P0301,India,Delhi Capitals,T0006,1000000,1000000
+2016,SN0009,mini,Adam Zampa,P0623,Australia,Rising Pune Supergiant,T0015,3000000,3000000
+2016,SN0009,mini,Amit Mishra,P0002,India,Gujarat Lions,T0012,1000000,1000000
+2016,SN0009,mini,Jaskaran Singh,P0231,India,Rising Pune Supergiant,T0015,1000000,1000000
+2016,SN0009,mini,Chama Milind,P0701,India,Delhi Capitals,T0006,1000000,1000000
+2016,SN0009,mini,Vikas Tokas,P0749,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2016,SN0009,mini,Farhaan Behardien,P0744,South Africa,Punjab Kings,T0007,3000000,3000000
+2016,SN0009,mini,Akhil Herwadkar,P0743,India,Delhi Capitals,T0006,1000000,1000000
+2016,SN0009,mini,Mahipal Lomror,P0568,India,Delhi Capitals,T0006,1000000,1000000
+2017,SN0010,mini,Eoin Morgan,P0252,England,Punjab Kings,T0007,20000000,20000000
+2017,SN0010,mini,Pawan Negi,P0329,India,Royal Challengers Bengaluru,T0004,3000000,10000000
+2017,SN0010,mini,Angelo Mathews,P0186,Sri Lanka,Delhi Capitals,T0006,20000000,20000000
+2017,SN0010,mini,Ben Stokes,P0761,England,Rising Pune Supergiant,T0015,20000000,145000000
+2017,SN0010,mini,Corey Anderson,P0686,New Zealand,Delhi Capitals,T0006,10000000,10000000
+2017,SN0010,mini,Nicholas Pooran,P0613,West Indies,Mumbai Indians,T0002,3000000,3000000
+2017,SN0010,mini,Kagiso Rabada,P0551,South Africa,Delhi Capitals,T0006,10000000,50000000
+2017,SN0010,mini,Trent Boult,P0608,New Zealand,Kolkata Knight Riders,T0003,15000000,50000000
+2017,SN0010,mini,Tymal Mills,P0757,England,Royal Challengers Bengaluru,T0004,5000000,120000000
+2017,SN0010,mini,Pat Cummins,P0441,Australia,Delhi Capitals,T0006,20000000,45000000
+2017,SN0010,mini,Mitchell Johnson,P0297,Australia,Mumbai Indians,T0002,20000000,20000000
+2017,SN0010,mini,Ankit Bawne,P0776,India,Delhi Capitals,T0006,1000000,1000000
+2017,SN0010,mini,Tanmay Agarwal,P0759,India,Sunrisers Hyderabad,T0008,1000000,1000000
+2017,SN0010,mini,Mohammad Nabi,P0758,Afghanistan,Sunrisers Hyderabad,T0008,3000000,3000000
+2017,SN0010,mini,K Gowtham,P0764,India,Mumbai Indians,T0002,1000000,20000000
+2017,SN0010,mini,Rahul Tewatia,P0547,India,Punjab Kings,T0007,1000000,2500000
+2017,SN0010,mini,Aditya Tare,P0251,India,Delhi Capitals,T0006,2000000,2500000
+2017,SN0010,mini,Eklavya Dwivedi,P0338,India,Sunrisers Hyderabad,T0008,3000000,7500000
+2017,SN0010,mini,Aniket Choudhary,P0669,India,Royal Challengers Bengaluru,T0004,1000000,20000000
+2017,SN0010,mini,T Natarajan,P0525,India,Punjab Kings,T0007,1000000,30000000
+2017,SN0010,mini,Nathu Singh,P0736,India,Gujarat Lions,T0012,3000000,5000000
+2017,SN0010,mini,Basil Thampi,P0768,India,Gujarat Lions,T0012,1000000,8500000
+2017,SN0010,mini,M Ashwin,P0734,India,Delhi Capitals,T0006,1000000,10000000
+2017,SN0010,mini,Tejas Baroka,P0770,India,Gujarat Lions,T0012,1000000,1000000
+2017,SN0010,mini,Rashid Khan,P0550,Afghanistan,Sunrisers Hyderabad,T0008,5000000,40000000
+2017,SN0010,mini,Pravin Tambe,P0542,India,Sunrisers Hyderabad,T0008,1000000,1000000
+2017,SN0010,mini,Chris Woakes,P0766,England,Kolkata Knight Riders,T0003,20000000,42000000
+2017,SN0010,mini,Karn Sharma,P0219,India,Mumbai Indians,T0002,3000000,32000000
+2017,SN0010,mini,Rishi Dhawan,P0645,India,Kolkata Knight Riders,T0003,3000000,5500000
+2017,SN0010,mini,Matt Henry,P0694,New Zealand,Punjab Kings,T0007,5000000,5000000
+2017,SN0010,mini,Jaydev Unadkat,P0269,India,Rising Pune Supergiant,T0015,3000000,3000000
+2017,SN0010,mini,Varun Aaron,P0318,India,Punjab Kings,T0007,3000000,28000000
+2017,SN0010,mini,Manpreet Gony,P0027,India,Gujarat Lions,T0012,3000000,6000000
+2017,SN0010,mini,Martin Guptill,P0751,New Zealand,Punjab Kings,T0007,5000000,5000000
+2017,SN0010,mini,Jason Roy,P0765,England,Gujarat Lions,T0012,10000000,10000000
+2017,SN0010,mini,Saurabh Tiwary,P0148,India,Mumbai Indians,T0002,3000000,3000000
+2017,SN0010,mini,Chris Jordan,P0755,England,Sunrisers Hyderabad,T0008,5000000,5000000
+2017,SN0010,mini,Nathan Coulter-Nile,P0647,Australia,Kolkata Knight Riders,T0003,10000000,35000000
+2017,SN0010,mini,Praveen Dubey,P0563,India,Royal Challengers Bengaluru,T0004,1000000,1000000
+2017,SN0010,mini,Navdeep Saini,P0777,India,Delhi Capitals,T0006,1000000,1000000
+2017,SN0010,mini,Ben Laughlin,P0659,Australia,Sunrisers Hyderabad,T0008,3000000,3000000
+2017,SN0010,mini,Billy Stanlake,P0760,Australia,Royal Challengers Bengaluru,T0004,3000000,3000000
+2017,SN0010,mini,Mohammed Siraj,P0552,India,Sunrisers Hyderabad,T0008,2000000,26000000
+2017,SN0010,mini,Rahul Chahar,P0457,India,Rising Pune Supergiant,T0015,1000000,1000000
+2017,SN0010,mini,Saurabh Kumar,P0762,India,Rising Pune Supergiant,T0015,1000000,1000000
+2017,SN0010,mini,Asela Gunaratne,P0778,Sri Lanka,Mumbai Indians,T0002,3000000,3000000
+2017,SN0010,mini,Daniel Christian,P0379,Australia,Rising Pune Supergiant,T0015,10000000,10000000
+2017,SN0010,mini,Rovman Powell,P0424,West Indies,Kolkata Knight Riders,T0003,3000000,3000000
+2017,SN0010,mini,Darren Sammy,P0649,West Indies,Punjab Kings,T0007,3000000,3000000
+2017,SN0010,mini,Munaf Patel,P0018,India,Gujarat Lions,T0012,3000000,3000000
+2017,SN0010,mini,Rinku Singh,P0404,India,Punjab Kings,T0007,1000000,1000000
+2017,SN0010,mini,Shashank Singh,P0556,India,Delhi Capitals,T0006,1000000,1000000
+2017,SN0010,mini,Milind Tandon,P0763,India,Rising Pune Supergiant,T0015,1000000,1000000
+2017,SN0010,mini,Kulwant Khejroliya,P0570,India,Mumbai Indians,T0002,1000000,1000000
+2017,SN0010,mini,Chirag Suri,P0767,Uae,Gujarat Lions,T0012,1000000,1000000
+2017,SN0010,mini,R Sanjay Yadav,P0846,India,Kolkata Knight Riders,T0003,1000000,1000000
+2017,SN0010,mini,Shelley Shaurya,P0772,India,Gujarat Lions,T0012,1000000,1000000
+2017,SN0010,mini,Shubham Agarwal,P0769,India,Gujarat Lions,T0012,1000000,1000000
+2017,SN0010,mini,Ishank Jaggi,P0387,India,Kolkata Knight Riders,T0003,1000000,1000000
+2017,SN0010,mini,Rahul Tripathi,P0596,India,Rising Pune Supergiant,T0015,1000000,1000000
+2017,SN0010,mini,Pratham Singh,P0771,India,Gujarat Lions,T0012,1000000,1000000
+2017,SN0010,mini,Akshdeep Nath,P0746,India,Gujarat Lions,T0012,1000000,1000000
+2017,SN0010,mini,Lockie Ferguson,P0577,New Zealand,Rising Pune Supergiant,T0015,5000000,5000000
+2017,SN0010,mini,Manoj Tiwary,P0008,India,Rising Pune Supergiant,T0015,5000000,5000000
+2017,SN0010,mini,Darren Bravo,P0385,West Indies,Kolkata Knight Riders,T0003,5000000,5000000
+2017,SN0010,mini,Sayan Ghosh,P0773,India,Kolkata Knight Riders,T0003,1000000,1000000
+2018,SN0011,mega,Shikhar Dhawan,P0009,India,Sunrisers Hyderabad,T0008,20000000,52000000
+2018,SN0011,mega,Ravichandran Ashwin,P0213,India,Punjab Kings,T0007,20000000,76000000
+2018,SN0011,mega,Kieron Pollard,P0249,West Indies,Mumbai Indians,T0002,20000000,54000000
+2018,SN0011,mega,Ben Stokes,P0761,England,Rajasthan Royals,T0005,20000000,125000000
+2018,SN0011,mega,Faf du Plessis,P0286,South Africa,Chennai Super Kings,T0001,15000000,16000000
+2018,SN0011,mega,Ajinkya Rahane,P0154,India,Rajasthan Royals,T0005,20000000,40000000
+2018,SN0011,mega,Mitchell Starc,P0507,Australia,Kolkata Knight Riders,T0003,20000000,94000000
+2018,SN0011,mega,Harbhajan Singh,P0164,India,Chennai Super Kings,T0001,20000000,20000000
+2018,SN0011,mega,Shakib Al Hasan,P0317,Bangladesh,Sunrisers Hyderabad,T0008,10000000,20000000
+2018,SN0011,mega,Glenn Maxwell,P0308,Australia,Delhi Capitals,T0006,20000000,90000000
+2018,SN0011,mega,Gautam Gambhir,P0011,India,Delhi Capitals,T0006,20000000,28000000
+2018,SN0011,mega,Dwayne Bravo,P0134,West Indies,Chennai Super Kings,T0001,20000000,64000000
+2018,SN0011,mega,Kane Williamson,P0725,New Zealand,Sunrisers Hyderabad,T0008,15000000,30000000
+2018,SN0011,mega,Yuvraj Singh,P0041,India,Punjab Kings,T0007,20000000,20000000
+2018,SN0011,mega,Karun Nair,P0375,India,Punjab Kings,T0007,5000000,56000000
+2018,SN0011,mega,KL Rahul,P0602,India,Punjab Kings,T0007,20000000,110000000
+2018,SN0011,mega,David Miller,P0361,South Africa,Punjab Kings,T0007,15000000,30000000
+2018,SN0011,mega,Aaron Finch,P0280,Australia,Punjab Kings,T0007,15000000,62000000
+2018,SN0011,mega,Brendon McCullum,P0127,New Zealand,Royal Challengers Bengaluru,T0004,20000000,36000000
+2018,SN0011,mega,Jason Roy,P0765,England,Delhi Capitals,T0006,15000000,15000000
+2018,SN0011,mega,Chris Lynn,P0388,Australia,Kolkata Knight Riders,T0003,20000000,96000000
+2018,SN0011,mega,Manish Pandey,P0064,India,Sunrisers Hyderabad,T0008,10000000,110000000
+2018,SN0011,mega,Chris Woakes,P0766,England,Royal Challengers Bengaluru,T0004,20000000,74000000
+2018,SN0011,mega,Carlos Brathwaite,P0740,West Indies,Sunrisers Hyderabad,T0008,10000000,20000000
+2018,SN0011,mega,Shane Watson,P0016,Australia,Chennai Super Kings,T0001,10000000,40000000
+2018,SN0011,mega,Kedar Jadhav,P0259,India,Chennai Super Kings,T0001,20000000,78000000
+2018,SN0011,mega,Colin de Grandhomme,P0775,New Zealand,Royal Challengers Bengaluru,T0004,7500000,22000000
+2018,SN0011,mega,Yusuf Pathan,P0015,India,Sunrisers Hyderabad,T0008,7500000,19000000
+2018,SN0011,mega,Colin Munro,P0732,New Zealand,Delhi Capitals,T0006,5000000,19000000
+2018,SN0011,mega,Stuart Binny,P0281,India,Rajasthan Royals,T0005,5000000,5000000
+2018,SN0011,mega,Marcus Stoinis,P0624,Australia,Punjab Kings,T0007,20000000,62000000
+2018,SN0011,mega,Moeen Ali,P0423,England,Royal Challengers Bengaluru,T0004,15000000,17000000
+2018,SN0011,mega,Quinton de Kock,P0402,South Africa,Royal Challengers Bengaluru,T0004,20000000,28000000
+2018,SN0011,mega,Wriddhiman Saha,P0090,India,Sunrisers Hyderabad,T0008,10000000,50000000
+2018,SN0011,mega,Dinesh Karthik,P0006,India,Kolkata Knight Riders,T0003,20000000,74000000
+2018,SN0011,mega,Robin Uthappa,P0067,India,Kolkata Knight Riders,T0003,20000000,64000000
+2018,SN0011,mega,Sanju Samson,P0315,India,Rajasthan Royals,T0005,10000000,80000000
+2018,SN0011,mega,Ambati Rayudu,P0250,India,Chennai Super Kings,T0001,5000000,22000000
+2018,SN0011,mega,Jos Buttler,P0544,England,Rajasthan Royals,T0005,15000000,44000000
+2018,SN0011,mega,Mustafizur Rahman,P0672,Bangladesh,Mumbai Indians,T0002,10000000,22000000
+2018,SN0011,mega,Pat Cummins,P0441,Australia,Mumbai Indians,T0002,20000000,54000000
+2018,SN0011,mega,Umesh Yadav,P0233,India,Royal Challengers Bengaluru,T0004,10000000,42000000
+2018,SN0011,mega,Mohammed Shami,P0443,India,Delhi Capitals,T0006,10000000,30000000
+2018,SN0011,mega,Kagiso Rabada,P0551,South Africa,Delhi Capitals,T0006,15000000,42000000
+2018,SN0011,mega,Piyush Chawla,P0034,India,Kolkata Knight Riders,T0003,10000000,42000000
+2018,SN0011,mega,Imran Tahir,P0706,South Africa,Chennai Super Kings,T0001,10000000,10000000
+2018,SN0011,mega,Karn Sharma,P0219,India,Chennai Super Kings,T0001,20000000,50000000
+2018,SN0011,mega,Rashid Khan,P0550,Afghanistan,Sunrisers Hyderabad,T0008,20000000,90000000
+2018,SN0011,mega,Amit Mishra,P0002,India,Delhi Capitals,T0006,15000000,40000000
+2018,SN0011,mega,Yuzvendra Chahal,P0295,India,Royal Challengers Bengaluru,T0004,20000000,60000000
+2018,SN0011,mega,Kuldeep Yadav,P0508,India,Kolkata Knight Riders,T0003,15000000,58000000
+2018,SN0011,mega,Suryakumar Yadav,P0302,India,Mumbai Indians,T0002,3000000,32000000
+2018,SN0011,mega,Shubman Gill,P0543,India,Kolkata Knight Riders,T0003,2000000,18000000
+2018,SN0011,mega,Ishank Jaggi,P0387,India,Kolkata Knight Riders,T0003,2000000,2000000
+2018,SN0011,mega,Ricky Bhui,P0700,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2018,SN0011,mega,Mayank Agarwal,P0366,India,Punjab Kings,T0007,2000000,10000000
+2018,SN0011,mega,Rahul Tripathi,P0596,India,Rajasthan Royals,T0005,2000000,34000000
+2018,SN0011,mega,Manan Vohra,P0668,India,Royal Challengers Bengaluru,T0004,2000000,11000000
+2018,SN0011,mega,Prithvi Shaw,P0796,India,Delhi Capitals,T0006,2000000,12000000
+2018,SN0011,mega,Rahul Tewatia,P0547,India,Delhi Capitals,T0006,2000000,30000000
+2018,SN0011,mega,Deepak Hooda,P0469,India,Sunrisers Hyderabad,T0008,4000000,36000000
+2018,SN0011,mega,Vijay Shankar,P0479,India,Delhi Capitals,T0006,4000000,32000000
+2018,SN0011,mega,Harshal Patel,P0367,India,Delhi Capitals,T0006,2000000,2000000
+2018,SN0011,mega,Kamlesh Nagarkoti,P0478,India,Kolkata Knight Riders,T0003,2000000,32000000
+2018,SN0011,mega,Krunal Pandya,P0411,India,Mumbai Indians,T0002,4000000,88000000
+2018,SN0011,mega,Nitish Rana,P0446,India,Kolkata Knight Riders,T0003,2000000,34000000
+2018,SN0011,mega,D'Arcy Short,P0806,Australia,Rajasthan Royals,T0005,2000000,40000000
+2018,SN0011,mega,Jofra Archer,P0591,England,Rajasthan Royals,T0005,4000000,72000000
+2018,SN0011,mega,Ishan Kishan,P0436,India,Mumbai Indians,T0002,4000000,62000000
+2018,SN0011,mega,Kulwant Khejroliya,P0570,India,Royal Challengers Bengaluru,T0004,2000000,8500000
+2018,SN0011,mega,Siddharth Kaul,P0129,India,Sunrisers Hyderabad,T0008,3000000,38000000
+2018,SN0011,mega,T Natarajan,P0525,India,Sunrisers Hyderabad,T0008,4000000,4000000
+2018,SN0011,mega,Basil Thampi,P0768,India,Sunrisers Hyderabad,T0008,3000000,9500000
+2018,SN0011,mega,Aniket Choudhary,P0669,India,Royal Challengers Bengaluru,T0004,3000000,3000000
+2018,SN0011,mega,Khaleel Ahmed,P0597,India,Sunrisers Hyderabad,T0008,2000000,30000000
+2018,SN0011,mega,Navdeep Saini,P0777,India,Royal Challengers Bengaluru,T0004,2000000,30000000
+2018,SN0011,mega,Avesh Khan,P0532,India,Delhi Capitals,T0006,2000000,7000000
+2018,SN0011,mega,Ankit Rajpoot,P0660,India,Punjab Kings,T0007,3000000,30000000
+2018,SN0011,mega,Rahul Chahar,P0457,India,Mumbai Indians,T0002,2000000,19000000
+2018,SN0011,mega,Shahbaz Nadeem,P0309,India,Delhi Capitals,T0006,4000000,32000000
+2018,SN0011,mega,Krishnappa Gowtham,P0764,India,Rajasthan Royals,T0005,2000000,62000000
+2018,SN0011,mega,Murugan Ashwin,P0734,India,Royal Challengers Bengaluru,T0004,2000000,22000000
+2018,SN0011,mega,Evin Lewis,P0780,West Indies,Mumbai Indians,T0002,15000000,38000000
+2018,SN0011,mega,Saurabh Tiwary,P0148,India,Mumbai Indians,T0002,5000000,8000000
+2018,SN0011,mega,Mandeep Singh,P0257,India,Royal Challengers Bengaluru,T0004,5000000,14000000
+2018,SN0011,mega,Manoj Tiwary,P0008,India,Punjab Kings,T0007,5000000,10000000
+2018,SN0011,mega,Washington Sundar,P0561,India,Royal Challengers Bengaluru,T0004,15000000,32000000
+2018,SN0011,mega,Pawan Negi,P0329,India,Royal Challengers Bengaluru,T0004,5000000,10000000
+2018,SN0011,mega,Daniel Christian,P0379,Australia,Delhi Capitals,T0006,10000000,15000000
+2018,SN0011,mega,Jayant Yadav,P0567,India,Delhi Capitals,T0006,5000000,5000000
+2018,SN0011,mega,Gurkeerat Singh,P0399,India,Delhi Capitals,T0006,5000000,7500000
+2018,SN0011,mega,Ben Cutting,P0702,Australia,Mumbai Indians,T0002,10000000,22000000
+2018,SN0011,mega,Mohammad Nabi,P0758,Afghanistan,Sunrisers Hyderabad,T0008,5000000,10000000
+2018,SN0011,mega,Dhawal Kulkarni,P0063,India,Rajasthan Royals,T0005,5000000,7500000
+2018,SN0011,mega,Mohit Sharma,P0509,India,Punjab Kings,T0007,15000000,24000000
+2018,SN0011,mega,Sandeep Sharma,P0450,India,Sunrisers Hyderabad,T0008,5000000,30000000
+2018,SN0011,mega,Vinay Kumar,P0051,India,Kolkata Knight Riders,T0003,10000000,10000000
+2018,SN0011,mega,Mohammed Siraj,P0552,India,Royal Challengers Bengaluru,T0004,10000000,26000000
+2018,SN0011,mega,Nathan Coulter-Nile,P0647,Australia,Royal Challengers Bengaluru,T0004,15000000,22000000
+2018,SN0011,mega,Jaydev Unadkat,P0269,India,Rajasthan Royals,T0005,15000000,115000000
+2018,SN0011,mega,Trent Boult,P0608,New Zealand,Delhi Capitals,T0006,15000000,22000000
+2018,SN0011,mega,Shardul Thakur,P0515,India,Chennai Super Kings,T0001,7500000,26000000
+2018,SN0011,mega,Mujeeb Zadran,P0611,Afghanistan,Punjab Kings,T0007,5000000,40000000
+2018,SN0011,mega,Apoorv Wankhade,P0306,India,Kolkata Knight Riders,T0003,2000000,2000000
+2018,SN0011,mega,Rinku Singh,P0404,India,Kolkata Knight Riders,T0003,2000000,8000000
+2018,SN0011,mega,Sachin Baby,P0451,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2018,SN0011,mega,Manjot Kalra,P0797,India,Delhi Capitals,T0006,2000000,2000000
+2018,SN0011,mega,Ankit Sharma,P0380,India,Rajasthan Royals,T0005,2000000,2000000
+2018,SN0011,mega,Shivam Mavi,P0800,India,Kolkata Knight Riders,T0003,2000000,30000000
+2018,SN0011,mega,Abhishek Sharma,P0435,India,Delhi Capitals,T0006,2000000,5500000
+2018,SN0011,mega,Pradeep Sangwan,P0112,India,Mumbai Indians,T0002,3000000,15000000
+2018,SN0011,mega,Anureet Singh,P0210,India,Rajasthan Royals,T0005,3000000,3000000
+2018,SN0011,mega,Narayan Jagadeesan,P0792,India,Chennai Super Kings,T0001,2000000,2000000
+2018,SN0011,mega,Zahir Khan Pakteen,P0808,Afghanistan,Rajasthan Royals,T0005,2000000,6000000
+2018,SN0011,mega,Jean-Paul Duminy,P0172,South Africa,Mumbai Indians,T0002,10000000,10000000
+2018,SN0011,mega,Chris Jordan,P0755,England,Sunrisers Hyderabad,T0008,10000000,10000000
+2018,SN0011,mega,Mitchell Santner,P0607,New Zealand,Chennai Super Kings,T0001,5000000,5000000
+2018,SN0011,mega,Jason Behrendorff,P0830,Australia,Mumbai Indians,T0002,10000000,15000000
+2018,SN0011,mega,Barinder Sran,P0723,India,Punjab Kings,T0007,5000000,22000000
+2018,SN0011,mega,Billy Stanlake,P0760,Australia,Sunrisers Hyderabad,T0008,5000000,5000000
+2018,SN0011,mega,Andrew Tye,P0726,Australia,Punjab Kings,T0007,10000000,72000000
+2018,SN0011,mega,Tanmay Agarwal,P0759,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2018,SN0011,mega,Deepak Chahar,P0351,India,Chennai Super Kings,T0001,2000000,8000000
+2018,SN0011,mega,Cameron Delport,P0801,South Africa,Kolkata Knight Riders,T0003,3000000,3000000
+2018,SN0011,mega,Tajinder Singh,P0782,India,Mumbai Indians,T0002,2000000,5500000
+2018,SN0011,mega,Shreyas Gopal,P0489,India,Rajasthan Royals,T0005,2000000,2000000
+2018,SN0011,mega,Akshdeep Nath,P0746,India,Punjab Kings,T0007,2000000,10000000
+2018,SN0011,mega,Shreevats Goswami,P0060,India,Sunrisers Hyderabad,T0008,2000000,10000000
+2018,SN0011,mega,Ben Dwarshuis,P0793,Australia,Punjab Kings,T0007,2000000,14000000
+2018,SN0011,mega,KM Asif,P0786,India,Chennai Super Kings,T0001,2000000,4000000
+2018,SN0011,mega,Sandeep Lamichhane,P0798,Nepal,Delhi Capitals,T0006,2000000,2000000
+2018,SN0011,mega,Lungisani Ngidi,P0621,South Africa,Chennai Super Kings,T0001,5000000,5000000
+2018,SN0011,mega,Sharad Lumba,P0783,India,Mumbai Indians,T0002,2000000,2000000
+2018,SN0011,mega,Kanishk Seth,P0787,India,Chennai Super Kings,T0001,2000000,2000000
+2018,SN0011,mega,Dhruv Shorey,P0788,India,Chennai Super Kings,T0001,2000000,2000000
+2018,SN0011,mega,Aniruddha Joshi,P0804,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2018,SN0011,mega,Sudhesan Midhun,P0986,India,Rajasthan Royals,T0005,2000000,2000000
+2018,SN0011,mega,Murali Vijay,P0178,India,Chennai Super Kings,T0001,20000000,20000000
+2018,SN0011,mega,Sam Billings,P0742,England,Chennai Super Kings,T0001,10000000,10000000
+2018,SN0011,mega,Naman Ojha,P0175,India,Delhi Capitals,T0006,7500000,14000000
+2018,SN0011,mega,Parthiv Patel,P0033,India,Royal Challengers Bengaluru,T0004,10000000,17000000
+2018,SN0011,mega,Mitchell Johnson,P0297,Australia,Kolkata Knight Riders,T0003,20000000,20000000
+2018,SN0011,mega,Tim Southee,P0703,New Zealand,Royal Challengers Bengaluru,T0004,10000000,10000000
+2018,SN0011,mega,Siddhesh Lad,P0712,India,Mumbai Indians,T0002,2000000,2000000
+2018,SN0011,mega,Prashant Chopra,P0809,India,Rajasthan Royals,T0005,2000000,2000000
+2018,SN0011,mega,Aditya Tare,P0251,India,Mumbai Indians,T0002,2000000,2000000
+2018,SN0011,mega,Bipul Sharma,P0237,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2018,SN0011,mega,Sayan Ghosh,P0773,India,Delhi Capitals,T0006,2000000,2000000
+2018,SN0011,mega,Mayank Markande,P0425,India,Mumbai Indians,T0002,2000000,2000000
+2018,SN0011,mega,Ben Laughlin,P0659,Australia,Rajasthan Royals,T0005,5000000,5000000
+2018,SN0011,mega,Akila Dananjaya,P0662,Sri Lanka,Mumbai Indians,T0002,5000000,5000000
+2018,SN0011,mega,Pardeep Sahu,P0722,India,Punjab Kings,T0007,2000000,2000000
+2018,SN0011,mega,Mayank Dagar,P0794,India,Punjab Kings,T0007,2000000,2000000
+2018,SN0011,mega,Anukul Roy,P0416,India,Mumbai Indians,T0002,2000000,2000000
+2018,SN0011,mega,Mark Wood,P0781,England,Chennai Super Kings,T0001,15000000,15000000
+2018,SN0011,mega,Mahipal Lomror,P0568,India,Rajasthan Royals,T0005,2000000,2000000
+2018,SN0011,mega,Mohsin Khan,P0784,India,Mumbai Indians,T0002,2000000,2000000
+2018,SN0011,mega,Mehdi Hasan,P0807,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2018,SN0011,mega,Kshitiz Sharma,P0789,India,Chennai Super Kings,T0001,2000000,2000000
+2018,SN0011,mega,Monu Kumar,P0790,India,Chennai Super Kings,T0001,2000000,2000000
+2018,SN0011,mega,Chaitanya Bishnoi,P0791,India,Chennai Super Kings,T0001,2000000,2000000
+2018,SN0011,mega,Jatin Saxena,P0811,India,Rajasthan Royals,T0005,2000000,2000000
+2018,SN0011,mega,Aryaman Birla,P0810,India,Rajasthan Royals,T0005,2000000,3000000
+2018,SN0011,mega,Pavan Deshpande,P0805,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2018,SN0011,mega,Chris Gayle,P0128,West Indies,Punjab Kings,T0007,20000000,20000000
+2018,SN0011,mega,Dushmantha Chameera,P0526,Sri Lanka,Rajasthan Royals,T0005,5000000,5000000
+2018,SN0011,mega,M. D. Nidheesh,P0785,India,Mumbai Indians,T0002,2000000,2000000
+2018,SN0011,mega,Manzoor Dar,P0795,India,Punjab Kings,T0007,2000000,2000000
+2018,SN0011,mega,Javon Searles,P0802,West Indies,Kolkata Knight Riders,T0003,3000000,3000000
+2019,SN0012,mini,Hanuma Vihari,P0648,India,Delhi Capitals,T0006,5000000,20000000
+2019,SN0012,mini,Shimron Hetmyer,P0589,West Indies,Royal Challengers Bengaluru,T0004,5000000,42000000
+2019,SN0012,mini,Carlos Brathwaite,P0740,West Indies,Kolkata Knight Riders,T0003,7500000,50000000
+2019,SN0012,mini,Gurkeerat Singh,P0399,India,Royal Challengers Bengaluru,T0004,5000000,5000000
+2019,SN0012,mini,Moises Henriques,P0191,Australia,Punjab Kings,T0007,10000000,10000000
+2019,SN0012,mini,Axar Patel,P0504,India,Delhi Capitals,T0006,10000000,50000000
+2019,SN0012,mini,Jonny Bairstow,P0816,England,Sunrisers Hyderabad,T0008,15000000,22000000
+2019,SN0012,mini,Nicholas Pooran,P0613,West Indies,Punjab Kings,T0007,7500000,42000000
+2019,SN0012,mini,Wriddhiman Saha,P0090,India,Sunrisers Hyderabad,T0008,10000000,12000000
+2019,SN0012,mini,Jaydev Unadkat,P0269,India,Rajasthan Royals,T0005,15000000,84000000
+2019,SN0012,mini,Ishant Sharma,P0087,India,Delhi Capitals,T0006,7500000,11000000
+2019,SN0012,mini,Lasith Malinga,P0171,Sri Lanka,Mumbai Indians,T0002,20000000,20000000
+2019,SN0012,mini,Mohammad Shami,P0443,India,Punjab Kings,T0007,10000000,48000000
+2019,SN0012,mini,Varun Aaron,P0318,India,Rajasthan Royals,T0005,5000000,24000000
+2019,SN0012,mini,Mohit Sharma,P0509,India,Chennai Super Kings,T0001,5000000,50000000
+2019,SN0012,mini,Devdutt Padikkal,P0418,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2019,SN0012,mini,Anmolpreet Singh,P0822,India,Mumbai Indians,T0002,2000000,8000000
+2019,SN0012,mini,Sarfaraz Khan,P0729,India,Punjab Kings,T0007,2000000,2500000
+2019,SN0012,mini,Shivam Dube,P0470,India,Royal Challengers Bengaluru,T0004,2000000,50000000
+2019,SN0012,mini,Varun Chakravarthy,P0408,India,Punjab Kings,T0007,2000000,84000000
+2019,SN0012,mini,Ankush Bains,P0704,India,Delhi Capitals,T0006,2000000,2000000
+2019,SN0012,mini,Nathu Singh,P0736,India,Delhi Capitals,T0006,2000000,2000000
+2019,SN0012,mini,Colin Ingram,P0331,South Africa,Delhi Capitals,T0006,20000000,64000000
+2019,SN0012,mini,Sam Curran,P0471,England,Punjab Kings,T0007,20000000,72000000
+2019,SN0012,mini,Heinrich Klaasen,P0438,South Africa,Royal Challengers Bengaluru,T0004,5000000,5000000
+2019,SN0012,mini,Barinder Sran,P0723,India,Mumbai Indians,T0002,5000000,34000000
+2019,SN0012,mini,Lockie Ferguson,P0577,New Zealand,Kolkata Knight Riders,T0003,10000000,16000000
+2019,SN0012,mini,Sherfane Rutherford,P0633,West Indies,Delhi Capitals,T0006,4000000,20000000
+2019,SN0012,mini,Anrich Nortje,P0415,South Africa,Kolkata Knight Riders,T0003,2000000,2000000
+2019,SN0012,mini,Oshane Thomas,P0827,West Indies,Rajasthan Royals,T0005,5000000,11000000
+2019,SN0012,mini,Hardus Viljoen,P0828,South Africa,Punjab Kings,T0007,7500000,7500000
+2019,SN0012,mini,Himmat Singh,P0522,India,Royal Challengers Bengaluru,T0004,2000000,6500000
+2019,SN0012,mini,Nikhil Naik,P0720,India,Kolkata Knight Riders,T0003,2000000,2000000
+2019,SN0012,mini,Arshdeep Singh,P0558,India,Punjab Kings,T0007,2000000,2000000
+2019,SN0012,mini,Harry Gurney,P0819,England,Kolkata Knight Riders,T0003,7500000,7500000
+2019,SN0012,mini,Pankaj Jaiswal,P0823,India,Mumbai Indians,T0002,2000000,2000000
+2019,SN0012,mini,Milind Kumar,P0692,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2019,SN0012,mini,Darshan Nalkande,P0519,India,Punjab Kings,T0007,2000000,3000000
+2019,SN0012,mini,Shashank Singh,P0556,India,Rajasthan Royals,T0005,2000000,3000000
+2019,SN0012,mini,Prab Simran Singh,P0553,India,Punjab Kings,T0007,2000000,48000000
+2019,SN0012,mini,Rasikh Salam,P0412,India,Mumbai Indians,T0002,2000000,2000000
+2019,SN0012,mini,Prithvi Raj Yarra,P0820,India,Kolkata Knight Riders,T0003,2000000,2000000
+2019,SN0012,mini,Liam Livingstone,P0616,England,Rajasthan Royals,T0005,5000000,5000000
+2019,SN0012,mini,Keemo Paul,P0821,West Indies,Delhi Capitals,T0006,5000000,5000000
+2019,SN0012,mini,Prayas Ray Barman,P0815,India,Royal Challengers Bengaluru,T0004,2000000,15000000
+2019,SN0012,mini,Agnivesh Ayachi,P0829,India,Punjab Kings,T0007,2000000,2000000
+2019,SN0012,mini,Harpreet Brar,P0565,India,Punjab Kings,T0007,2000000,2000000
+2019,SN0012,mini,Martin Guptill,P0751,New Zealand,Sunrisers Hyderabad,T0008,10000000,10000000
+2019,SN0012,mini,Yuvraj Singh,P0041,India,Mumbai Indians,T0002,10000000,10000000
+2019,SN0012,mini,Akshdeep Nath,P0746,India,Royal Challengers Bengaluru,T0004,2000000,36000000
+2019,SN0012,mini,Jalaj Saxena,P0644,India,Delhi Capitals,T0006,2000000,2000000
+2019,SN0012,mini,Murugan Ashwin,P0734,India,Punjab Kings,T0007,2000000,2000000
+2019,SN0012,mini,Ruturaj Gaikwad,P0467,India,Chennai Super Kings,T0001,2000000,2000000
+2019,SN0012,mini,Shubham Ranjane,P0825,India,Rajasthan Royals,T0005,2000000,2000000
+2019,SN0012,mini,Joe Denly,P0817,England,Kolkata Knight Riders,T0003,10000000,10000000
+2019,SN0012,mini,Bandaru Ayyappa,P0824,India,Delhi Capitals,T0006,2000000,2000000
+2019,SN0012,mini,Shrikant Mundhe,P0818,India,Kolkata Knight Riders,T0003,2000000,2000000
+2019,SN0012,mini,Manan Vohra,P0668,India,Rajasthan Royals,T0005,2000000,2000000
+2019,SN0012,mini,Ashton Turner,P0826,Australia,Rajasthan Royals,T0005,5000000,5000000
+2019,SN0012,mini,Riyan Parag,P0447,India,Rajasthan Royals,T0005,2000000,2000000
+2020,SN0013,mini,Chris Lynn,P0388,Australia,Mumbai Indians,T0002,20000000,20000000
+2020,SN0013,mini,Eoin Morgan,P0252,England,Kolkata Knight Riders,T0003,20000000,52500000
+2020,SN0013,mini,Robin Uthappa,P0067,India,Rajasthan Royals,T0005,15000000,30000000
+2020,SN0013,mini,Jason Roy,P0765,England,Delhi Capitals,T0006,15000000,15000000
+2020,SN0013,mini,Aaron Finch,P0280,Australia,Royal Challengers Bengaluru,T0004,10000000,44000000
+2020,SN0013,mini,Glenn Maxwell,P0308,Australia,Punjab Kings,T0007,20000000,107500000
+2020,SN0013,mini,Chris Woakes,P0766,England,Delhi Capitals,T0006,15000000,15000000
+2020,SN0013,mini,Pat Cummins,P0441,Australia,Kolkata Knight Riders,T0003,20000000,155000000
+2020,SN0013,mini,Sam Curran,P0471,England,Chennai Super Kings,T0001,10000000,55000000
+2020,SN0013,mini,Chris Morris,P0663,South Africa,Royal Challengers Bengaluru,T0004,15000000,100000000
+2020,SN0013,mini,Alex Carey,P0837,Australia,Delhi Capitals,T0006,5000000,24000000
+2020,SN0013,mini,Jaydev Unadkat,P0269,India,Rajasthan Royals,T0005,10000000,30000000
+2020,SN0013,mini,Nathan Coulter-Nile,P0647,Australia,Mumbai Indians,T0002,10000000,80000000
+2020,SN0013,mini,Sheldon Cottrell,P0836,West Indies,Punjab Kings,T0007,5000000,85000000
+2020,SN0013,mini,Piyush Chawla,P0034,India,Chennai Super Kings,T0001,10000000,67500000
+2020,SN0013,mini,Rahul Tripathi,P0596,India,Kolkata Knight Riders,T0003,2000000,6000000
+2020,SN0013,mini,Virat Singh,P0843,India,Sunrisers Hyderabad,T0008,2000000,19000000
+2020,SN0013,mini,Priyam Garg,P0841,India,Sunrisers Hyderabad,T0008,2000000,19000000
+2020,SN0013,mini,Deepak Hooda,P0469,India,Punjab Kings,T0007,4000000,5000000
+2020,SN0013,mini,Varun Chakravarthy,P0408,India,Kolkata Knight Riders,T0003,3000000,40000000
+2020,SN0013,mini,Yashasvi Jaiswal,P0444,India,Rajasthan Royals,T0005,2000000,24000000
+2020,SN0013,mini,Anuj Rawat,P0560,India,Rajasthan Royals,T0005,2000000,8000000
+2020,SN0013,mini,Akash Singh,P0984,India,Rajasthan Royals,T0005,2000000,2000000
+2020,SN0013,mini,Kartik Tyagi,P0848,India,Rajasthan Royals,T0005,2000000,13000000
+2020,SN0013,mini,Ishan Porel,P0840,India,Punjab Kings,T0007,2000000,2000000
+2020,SN0013,mini,M Siddharth,P0520,India,Kolkata Knight Riders,T0003,2000000,2000000
+2020,SN0013,mini,Ravi Bishnoi,P0516,India,Punjab Kings,T0007,2000000,20000000
+2020,SN0013,mini,Shimron Hetmyer,P0589,West Indies,Delhi Capitals,T0006,5000000,77500000
+2020,SN0013,mini,David Miller,P0361,South Africa,Rajasthan Royals,T0005,7500000,7500000
+2020,SN0013,mini,Saurabh Tiwary,P0148,India,Mumbai Indians,T0002,5000000,5000000
+2020,SN0013,mini,Mitchell Marsh,P0272,Australia,Sunrisers Hyderabad,T0008,20000000,20000000
+2020,SN0013,mini,James Neesham,P0690,New Zealand,Punjab Kings,T0007,5000000,5000000
+2020,SN0013,mini,Josh Hazlewood,P0618,Australia,Chennai Super Kings,T0001,20000000,20000000
+2020,SN0013,mini,Bavanaka Sandeep,P0844,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2020,SN0013,mini,Chris Green,P0849,Australia,Kolkata Knight Riders,T0003,2000000,2000000
+2020,SN0013,mini,Josh Philippe,P0842,Australia,Royal Challengers Bengaluru,T0004,2000000,2000000
+2020,SN0013,mini,Mohsin Khan,P0784,India,Mumbai Indians,T0002,2000000,2000000
+2020,SN0013,mini,Tom Banton,P0851,England,Kolkata Knight Riders,T0003,10000000,10000000
+2020,SN0013,mini,Fabian Allen,P0845,West Indies,Sunrisers Hyderabad,T0008,5000000,5000000
+2020,SN0013,mini,Chris Jordan,P0755,England,Punjab Kings,T0007,7500000,30000000
+2020,SN0013,mini,Kane Richardson,P0653,Australia,Royal Challengers Bengaluru,T0004,15000000,40000000
+2020,SN0013,mini,Oshane Thomas,P0827,West Indies,Rajasthan Royals,T0005,5000000,5000000
+2020,SN0013,mini,Pravin Tambe,P0542,India,Kolkata Knight Riders,T0003,2000000,2000000
+2020,SN0013,mini,Tajinder Singh Dhillon,P0782,India,Punjab Kings,T0007,2000000,2000000
+2020,SN0013,mini,Abdul Samad,P0521,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2020,SN0013,mini,Aniruddha Joshi,P0804,India,Rajasthan Royals,T0005,2000000,2000000
+2020,SN0013,mini,Digvijay Deshmukh,P0834,India,Mumbai Indians,T0002,2000000,2000000
+2020,SN0013,mini,Prince Balwant Rai,P0835,India,Mumbai Indians,T0002,2000000,2000000
+2020,SN0013,mini,Sanjay Yadav,P0846,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2020,SN0013,mini,Mohit Sharma,P0509,India,Delhi Capitals,T0006,5000000,5000000
+2020,SN0013,mini,Pavan Deshpande,P0805,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2020,SN0013,mini,Prabhsimran Singh,P0553,India,Punjab Kings,T0007,2000000,5500000
+2020,SN0013,mini,Tushar Deshpande,P0449,India,Delhi Capitals,T0006,2000000,2000000
+2020,SN0013,mini,R Sai Kishore,P0548,India,Chennai Super Kings,T0001,2000000,2000000
+2020,SN0013,mini,Marcus Stoinis,P0624,Australia,Delhi Capitals,T0006,10000000,48000000
+2020,SN0013,mini,Dale Steyn,P0053,South Africa,Royal Challengers Bengaluru,T0004,20000000,20000000
+2020,SN0013,mini,Andrew Tye,P0726,Australia,Rajasthan Royals,T0005,10000000,10000000
+2020,SN0013,mini,Lalit Yadav,P0839,India,Delhi Capitals,T0006,2000000,2000000
+2020,SN0013,mini,Shahbaz Ahmed,P0514,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2020,SN0013,mini,Nikhil Naik,P0720,India,Kolkata Knight Riders,T0003,2000000,2000000
+2020,SN0013,mini,Tom Curran,P0803,England,Rajasthan Royals,T0005,10000000,10000000
+2020,SN0013,mini,Isuru Udana,P0847,Sri Lanka,Royal Challengers Bengaluru,T0004,5000000,5000000
+2021,SN0014,mini,Steve Smith,P0335,Australia,Delhi Capitals,T0006,20000000,22000000
+2021,SN0014,mini,Glenn Maxwell,P0308,Australia,Royal Challengers Bengaluru,T0004,20000000,142500000
+2021,SN0014,mini,Shakib Al Hasan,P0317,Bangladesh,Kolkata Knight Riders,T0003,20000000,32000000
+2021,SN0014,mini,Moeen Ali,P0423,England,Chennai Super Kings,T0001,20000000,70000000
+2021,SN0014,mini,Shivam Dube,P0470,India,Rajasthan Royals,T0005,5000000,44000000
+2021,SN0014,mini,Chris Morris,P0663,South Africa,Rajasthan Royals,T0005,7500000,162500000
+2021,SN0014,mini,Dawid Malan,P0863,England,Punjab Kings,T0007,15000000,15000000
+2021,SN0014,mini,Adam Milne,P0731,New Zealand,Mumbai Indians,T0002,5000000,32000000
+2021,SN0014,mini,Mustafizur Rahman,P0672,Bangladesh,Rajasthan Royals,T0005,10000000,10000000
+2021,SN0014,mini,Jhye Richardson,P0860,Australia,Punjab Kings,T0007,15000000,140000000
+2021,SN0014,mini,Nathan Coulter-Nile,P0647,Australia,Mumbai Indians,T0002,15000000,50000000
+2021,SN0014,mini,Umesh Yadav,P0233,India,Delhi Capitals,T0006,10000000,10000000
+2021,SN0014,mini,Piyush Chawla,P0034,India,Mumbai Indians,T0002,5000000,24000000
+2021,SN0014,mini,Sachin Baby,P0451,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2021,SN0014,mini,Rajat Patidar,P0409,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2021,SN0014,mini,Ripal Patel,P0859,India,Delhi Capitals,T0006,2000000,2000000
+2021,SN0014,mini,Shahrukh Khan,P0546,India,Punjab Kings,T0007,2000000,52500000
+2021,SN0014,mini,Krishnappa Gowtham,P0764,India,Chennai Super Kings,T0001,2000000,92500000
+2021,SN0014,mini,Vishnu Vinod,P0566,India,Delhi Capitals,T0006,2000000,2000000
+2021,SN0014,mini,Sheldon Jackson,P0685,India,Kolkata Knight Riders,T0003,2000000,2000000
+2021,SN0014,mini,Mohammed Azharuddeen,P0854,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2021,SN0014,mini,Lukman Hussain Meriwala,P0858,India,Delhi Capitals,T0006,2000000,2000000
+2021,SN0014,mini,Chetan Sakariya,P0426,India,Rajasthan Royals,T0005,2000000,12000000
+2021,SN0014,mini,Riley Meredith,P0861,Australia,Punjab Kings,T0007,4000000,80000000
+2021,SN0014,mini,Manimaran Siddharth,P0520,India,Delhi Capitals,T0006,2000000,2000000
+2021,SN0014,mini,Jagadeesha Suchith,P0713,India,Sunrisers Hyderabad,T0008,2000000,3000000
+2021,SN0014,mini,K. C. Cariappa,P0708,India,Rajasthan Royals,T0005,2000000,2000000
+2021,SN0014,mini,Cheteshwar Pujara,P0246,India,Chennai Super Kings,T0001,5000000,5000000
+2021,SN0014,mini,Kyle Jamieson,P0677,New Zealand,Royal Challengers Bengaluru,T0004,7500000,150000000
+2021,SN0014,mini,Tom Curran,P0803,England,Delhi Capitals,T0006,15000000,52500000
+2021,SN0014,mini,Moises Henriques,P0191,Australia,Punjab Kings,T0007,10000000,42000000
+2021,SN0014,mini,Jalaj Saxena,P0644,India,Punjab Kings,T0007,2000000,3000000
+2021,SN0014,mini,Utkarsh Singh,P0864,India,Punjab Kings,T0007,2000000,2000000
+2021,SN0014,mini,Vaibhav Arora,P0593,India,Kolkata Knight Riders,T0003,2000000,2000000
+2021,SN0014,mini,Fabian Allen,P0845,West Indies,Punjab Kings,T0007,7500000,7500000
+2021,SN0014,mini,Dan Christian,P0379,Australia,Royal Challengers Bengaluru,T0004,7500000,48000000
+2021,SN0014,mini,Liam Livingstone,P0616,England,Rajasthan Royals,T0005,7500000,7500000
+2021,SN0014,mini,Suyash Prabhudessai,P0853,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2021,SN0014,mini,Kona Srikar Bharat,P0718,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2021,SN0014,mini,Harishankar Reddy,P0856,India,Chennai Super Kings,T0001,2000000,2000000
+2021,SN0014,mini,Kuldip Yadav,P0862,India,Rajasthan Royals,T0005,2000000,2000000
+2021,SN0014,mini,James Neesham,P0690,New Zealand,Mumbai Indians,T0002,5000000,5000000
+2021,SN0014,mini,Yudhvir Charak,P0461,India,Mumbai Indians,T0002,2000000,2000000
+2021,SN0014,mini,Bhagath Varma,P0855,India,Chennai Super Kings,T0001,2000000,2000000
+2021,SN0014,mini,Marco Jansen,P0625,South Africa,Mumbai Indians,T0002,2000000,2000000
+2021,SN0014,mini,Saurabh Kumar,P0762,India,Punjab Kings,T0007,2000000,2000000
+2021,SN0014,mini,Karun Nair,P0375,India,Kolkata Knight Riders,T0003,5000000,5000000
+2021,SN0014,mini,Kedar Jadhav,P0259,India,Sunrisers Hyderabad,T0008,20000000,20000000
+2021,SN0014,mini,Sam Billings,P0742,England,Delhi Capitals,T0006,20000000,20000000
+2021,SN0014,mini,Mujeeb Ur Rahman,P0611,Afghanistan,Sunrisers Hyderabad,T0008,15000000,15000000
+2021,SN0014,mini,Harbhajan Singh,P0164,India,Kolkata Knight Riders,T0003,20000000,20000000
+2021,SN0014,mini,Chezhian Harinishanth,P0857,India,Chennai Super Kings,T0001,2000000,2000000
+2021,SN0014,mini,Ben Cutting,P0702,Australia,Kolkata Knight Riders,T0003,7500000,7500000
+2021,SN0014,mini,Venkatesh Iyer,P0403,India,Kolkata Knight Riders,T0003,2000000,2000000
+2021,SN0014,mini,Pawan Negi,P0329,India,Kolkata Knight Riders,T0003,5000000,5000000
+2021,SN0014,mini,Akash Singh,P0984,India,Rajasthan Royals,T0005,2000000,2000000
+2021,SN0014,mini,Arjun Tendulkar,P0497,India,Mumbai Indians,T0002,2000000,2000000
+2022,SN0015,mega,Shikhar Dhawan,P0009,India,Punjab Kings,T0007,20000000,82500000
+2022,SN0015,mega,Ravichandran Ashwin,P0213,India,Rajasthan Royals,T0005,20000000,50000000
+2022,SN0015,mega,Pat Cummins,P0441,Australia,Kolkata Knight Riders,T0003,20000000,72500000
+2022,SN0015,mega,Kagiso Rabada,P0551,South Africa,Punjab Kings,T0007,20000000,92500000
+2022,SN0015,mega,Trent Boult,P0608,New Zealand,Rajasthan Royals,T0005,20000000,80000000
+2022,SN0015,mega,Shreyas Iyer,P0555,India,Kolkata Knight Riders,T0003,20000000,122500000
+2022,SN0015,mega,Mohammed Shami,P0443,India,Gujarat Titans,T0009,20000000,62500000
+2022,SN0015,mega,Faf du Plessis,P0286,South Africa,Royal Challengers Bengaluru,T0004,20000000,70000000
+2022,SN0015,mega,Quinton de Kock,P0402,South Africa,Lucknow Super Giants,T0010,20000000,67500000
+2022,SN0015,mega,David Warner,P0182,Australia,Delhi Capitals,T0006,20000000,62500000
+2022,SN0015,mega,Manish Pandey,P0064,India,Lucknow Super Giants,T0010,15000000,46000000
+2022,SN0015,mega,Shimron Hetmyer,P0589,West Indies,Rajasthan Royals,T0005,15000000,85000000
+2022,SN0015,mega,Robin Uthappa,P0067,India,Chennai Super Kings,T0001,20000000,20000000
+2022,SN0015,mega,Jason Roy,P0765,England,Gujarat Titans,T0009,20000000,20000000
+2022,SN0015,mega,Devdutt Padikkal,P0418,India,Rajasthan Royals,T0005,15000000,77500000
+2022,SN0015,mega,Dwayne Bravo,P0134,West Indies,Chennai Super Kings,T0001,15000000,44000000
+2022,SN0015,mega,Nitish Rana,P0446,India,Kolkata Knight Riders,T0003,15000000,80000000
+2022,SN0015,mega,Jason Holder,P0664,West Indies,Lucknow Super Giants,T0010,15000000,87500000
+2022,SN0015,mega,Harshal Patel,P0367,India,Royal Challengers Bengaluru,T0004,15000000,107500000
+2022,SN0015,mega,Deepak Hooda,P0469,India,Lucknow Super Giants,T0010,7500000,57500000
+2022,SN0015,mega,Wanindu Hasaranga,P0590,Sri Lanka,Royal Challengers Bengaluru,T0004,10000000,107500000
+2022,SN0015,mega,Washington Sundar,P0561,India,Sunrisers Hyderabad,T0008,15000000,87500000
+2022,SN0015,mega,Krunal Pandya,P0411,India,Lucknow Super Giants,T0010,20000000,82500000
+2022,SN0015,mega,Mitchell Marsh,P0272,Australia,Delhi Capitals,T0006,20000000,65000000
+2022,SN0015,mega,Ambati Rayudu,P0250,India,Chennai Super Kings,T0001,20000000,67500000
+2022,SN0015,mega,Ishan Kishan,P0436,India,Mumbai Indians,T0002,15000000,152500000
+2022,SN0015,mega,Jonny Bairstow,P0816,England,Punjab Kings,T0007,10000000,67500000
+2022,SN0015,mega,Dinesh Karthik,P0006,India,Royal Challengers Bengaluru,T0004,20000000,55000000
+2022,SN0015,mega,Nicholas Pooran,P0613,West Indies,Sunrisers Hyderabad,T0008,15000000,107500000
+2022,SN0015,mega,T. Natarajan,P0525,India,Sunrisers Hyderabad,T0008,10000000,40000000
+2022,SN0015,mega,Deepak Chahar,P0351,India,Chennai Super Kings,T0001,20000000,140000000
+2022,SN0015,mega,Prasidh Krishna,P0599,India,Rajasthan Royals,T0005,10000000,100000000
+2022,SN0015,mega,Lockie Ferguson,P0577,New Zealand,Gujarat Titans,T0009,20000000,100000000
+2022,SN0015,mega,Josh Hazlewood,P0618,Australia,Royal Challengers Bengaluru,T0004,15000000,77500000
+2022,SN0015,mega,Mark Wood,P0781,England,Lucknow Super Giants,T0010,20000000,75000000
+2022,SN0015,mega,Bhuvneshwar Kumar,P0336,India,Sunrisers Hyderabad,T0008,20000000,42000000
+2022,SN0015,mega,Shardul Thakur,P0515,India,Delhi Capitals,T0006,20000000,107500000
+2022,SN0015,mega,Mustafizur Rahman,P0672,Bangladesh,Delhi Capitals,T0006,20000000,20000000
+2022,SN0015,mega,Kuldeep Yadav,P0508,India,Delhi Capitals,T0006,10000000,20000000
+2022,SN0015,mega,Rahul Chahar,P0457,India,Punjab Kings,T0007,7500000,52500000
+2022,SN0015,mega,Yuzvendra Chahal,P0295,India,Rajasthan Royals,T0005,20000000,65000000
+2022,SN0015,mega,Priyam Garg,P0841,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2022,SN0015,mega,Abhinav Manohar Sadarangani,P0440,India,Gujarat Titans,T0009,2000000,26000000
+2022,SN0015,mega,Dewald Brevis,P0630,South Africa,Mumbai Indians,T0002,2000000,30000000
+2022,SN0015,mega,Ashwin Hebbar,P0877,India,Delhi Capitals,T0006,2000000,2000000
+2022,SN0015,mega,Rahul Tripathi,P0596,India,Sunrisers Hyderabad,T0008,4000000,85000000
+2022,SN0015,mega,Riyan Parag,P0447,India,Rajasthan Royals,T0005,3000000,38000000
+2022,SN0015,mega,Abhishek Sharma,P0435,India,Sunrisers Hyderabad,T0008,2000000,65000000
+2022,SN0015,mega,Sarfaraz Khan,P0729,India,Delhi Capitals,T0006,2000000,2000000
+2022,SN0015,mega,M. Shahrukh Khan,P0546,India,Punjab Kings,T0007,4000000,90000000
+2022,SN0015,mega,Shivam Mavi,P0800,India,Kolkata Knight Riders,T0003,4000000,72500000
+2022,SN0015,mega,Rahul Tewatia,P0547,India,Gujarat Titans,T0009,4000000,90000000
+2022,SN0015,mega,Kamlesh Nagarkoti,P0478,India,Delhi Capitals,T0006,4000000,11000000
+2022,SN0015,mega,Harpreet Brar,P0565,India,Punjab Kings,T0007,2000000,38000000
+2022,SN0015,mega,Shahbaz Ahmed,P0514,India,Royal Challengers Bengaluru,T0004,3000000,24000000
+2022,SN0015,mega,K. S. Bharat,P0718,India,Delhi Capitals,T0006,2000000,20000000
+2022,SN0015,mega,Anuj Rawat,P0560,India,Royal Challengers Bengaluru,T0004,2000000,34000000
+2022,SN0015,mega,Prabhsimran Singh,P0553,India,Punjab Kings,T0007,2000000,6000000
+2022,SN0015,mega,Sheldon Jackson,P0685,India,Kolkata Knight Riders,T0003,3000000,6000000
+2022,SN0015,mega,Jitesh Sharma,P0410,India,Punjab Kings,T0007,2000000,2000000
+2022,SN0015,mega,Basil Thampi,P0768,India,Mumbai Indians,T0002,3000000,3000000
+2022,SN0015,mega,Kartik Tyagi,P0848,India,Sunrisers Hyderabad,T0008,2000000,40000000
+2022,SN0015,mega,Akash Deep,P0533,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2022,SN0015,mega,KM Asif,P0786,India,Chennai Super Kings,T0001,2000000,2000000
+2022,SN0015,mega,Avesh Khan,P0532,India,Lucknow Super Giants,T0010,2000000,100000000
+2022,SN0015,mega,Ishan Porel,P0840,India,Punjab Kings,T0007,2000000,2500000
+2022,SN0015,mega,Tushar Deshpande,P0449,India,Chennai Super Kings,T0001,2000000,2000000
+2022,SN0015,mega,Ankit Rajpoot,P0660,India,Lucknow Super Giants,T0010,2000000,5000000
+2022,SN0015,mega,Noor Ahmad,P0472,Afghanistan,Gujarat Titans,T0009,3000000,3000000
+2022,SN0015,mega,Murugan Ashwin,P0734,India,Mumbai Indians,T0002,2000000,16000000
+2022,SN0015,mega,K. C. Cariappa,P0708,India,Rajasthan Royals,T0005,2000000,3000000
+2022,SN0015,mega,Shreyas Gopal,P0489,India,Sunrisers Hyderabad,T0008,2000000,7500000
+2022,SN0015,mega,Jagadeesha Suchith,P0713,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2022,SN0015,mega,Ravisrinivasan Sai Kishore,P0548,India,Gujarat Titans,T0009,2000000,30000000
+2022,SN0015,mega,Aiden Markram,P0612,South Africa,Sunrisers Hyderabad,T0008,10000000,26000000
+2022,SN0015,mega,Ajinkya Rahane,P0154,India,Kolkata Knight Riders,T0003,10000000,10000000
+2022,SN0015,mega,Mandeep Singh,P0257,India,Delhi Capitals,T0006,5000000,11000000
+2022,SN0015,mega,Liam Livingstone,P0616,England,Punjab Kings,T0007,10000000,115000000
+2022,SN0015,mega,Dominic Drakes,P0870,West Indies,Gujarat Titans,T0009,7500000,11000000
+2022,SN0015,mega,Jayant Yadav,P0567,India,Gujarat Titans,T0009,10000000,17000000
+2022,SN0015,mega,Vijay Shankar,P0479,India,Gujarat Titans,T0009,5000000,14000000
+2022,SN0015,mega,Odean Smith,P0883,West Indies,Punjab Kings,T0007,10000000,60000000
+2022,SN0015,mega,Marco Jansen,P0625,South Africa,Sunrisers Hyderabad,T0008,5000000,42000000
+2022,SN0015,mega,Shivam Dube,P0470,India,Chennai Super Kings,T0001,5000000,40000000
+2022,SN0015,mega,Krishnappa Gowtham,P0764,India,Lucknow Super Giants,T0010,5000000,9000000
+2022,SN0015,mega,Khaleel Ahmed,P0597,India,Delhi Capitals,T0006,5000000,52500000
+2022,SN0015,mega,Dushmantha Chameera,P0526,Sri Lanka,Lucknow Super Giants,T0010,5000000,20000000
+2022,SN0015,mega,Chetan Sakariya,P0426,India,Delhi Capitals,T0006,5000000,42000000
+2022,SN0015,mega,Sandeep Sharma,P0450,India,Punjab Kings,T0007,5000000,5000000
+2022,SN0015,mega,Navdeep Saini,P0777,India,Rajasthan Royals,T0005,7500000,26000000
+2022,SN0015,mega,Jaydev Unadkat,P0269,India,Mumbai Indians,T0002,7500000,13000000
+2022,SN0015,mega,Mayank Markande,P0425,India,Mumbai Indians,T0002,5000000,6500000
+2022,SN0015,mega,Shahbaz Nadeem,P0309,India,Lucknow Super Giants,T0010,5000000,5000000
+2022,SN0015,mega,Maheesh Theekshana,P0592,Sri Lanka,Chennai Super Kings,T0001,5000000,7000000
+2022,SN0015,mega,Rinku Singh,P0404,India,Kolkata Knight Riders,T0003,2000000,5500000
+2022,SN0015,mega,Manan Vohra,P0668,India,Lucknow Super Giants,T0010,2000000,2000000
+2022,SN0015,mega,Lalit Yadav,P0839,India,Delhi Capitals,T0006,2000000,6500000
+2022,SN0015,mega,Ripal Patel,P0859,India,Delhi Capitals,T0006,2000000,2000000
+2022,SN0015,mega,Yash Dhull,P0878,India,Delhi Capitals,T0006,2000000,5000000
+2022,SN0015,mega,Tilak Varma,P0474,India,Mumbai Indians,T0002,2000000,17000000
+2022,SN0015,mega,Mahipal Lomror,P0568,India,Royal Challengers Bengaluru,T0004,4000000,9500000
+2022,SN0015,mega,Anukul Roy,P0416,India,Kolkata Knight Riders,T0003,2000000,2000000
+2022,SN0015,mega,Darshan Nalkande,P0519,India,Gujarat Titans,T0009,2000000,2000000
+2022,SN0015,mega,R. Sanjay Yadav,P0846,India,Mumbai Indians,T0002,2000000,5000000
+2022,SN0015,mega,Raj Bawa,P0484,India,Punjab Kings,T0007,2000000,20000000
+2022,SN0015,mega,Rajvardhan Hangargekar,P0985,India,Chennai Super Kings,T0001,3000000,15000000
+2022,SN0015,mega,Yash Dayal,P0414,India,Gujarat Titans,T0009,2000000,32000000
+2022,SN0015,mega,Simarjeet Singh,P0442,India,Chennai Super Kings,T0001,2000000,2000000
+2022,SN0015,mega,Finn Allen,P0852,New Zealand,Royal Challengers Bengaluru,T0004,5000000,8000000
+2022,SN0015,mega,Devon Conway,P0485,New Zealand,Chennai Super Kings,T0001,10000000,10000000
+2022,SN0015,mega,Rovman Powell,P0424,West Indies,Delhi Capitals,T0006,7500000,28000000
+2022,SN0015,mega,Jofra Archer,P0591,England,Mumbai Indians,T0002,20000000,80000000
+2022,SN0015,mega,Rishi Dhawan,P0645,India,Punjab Kings,T0007,5000000,5500000
+2022,SN0015,mega,Dwaine Pretorius,P0899,South Africa,Chennai Super Kings,T0001,5000000,5000000
+2022,SN0015,mega,Sherfane Rutherford,P0633,West Indies,Royal Challengers Bengaluru,T0004,10000000,10000000
+2022,SN0015,mega,Daniel Sams,P0838,Australia,Mumbai Indians,T0002,10000000,26000000
+2022,SN0015,mega,Mitchell Santner,P0607,New Zealand,Chennai Super Kings,T0001,10000000,19000000
+2022,SN0015,mega,Romario Shepherd,P0620,West Indies,Sunrisers Hyderabad,T0008,7500000,77500000
+2022,SN0015,mega,Jason Behrendorff,P0830,Australia,Royal Challengers Bengaluru,T0004,7500000,7500000
+2022,SN0015,mega,Obed McCoy,P0896,West Indies,Rajasthan Royals,T0005,7500000,7500000
+2022,SN0015,mega,Tymal Mills,P0757,England,Mumbai Indians,T0002,10000000,15000000
+2022,SN0015,mega,Adam Milne,P0731,New Zealand,Chennai Super Kings,T0001,15000000,19000000
+2022,SN0015,mega,Subhranshu Senapati,P0871,India,Chennai Super Kings,T0001,2000000,2000000
+2022,SN0015,mega,Tim David,P0617,Australia,Mumbai Indians,T0002,4000000,82500000
+2022,SN0015,mega,Pravin Dubey,P0563,India,Delhi Capitals,T0006,2000000,5000000
+2022,SN0015,mega,Prerak Mankad,P0887,India,Punjab Kings,T0007,2000000,2000000
+2022,SN0015,mega,Suyash Prabhudessai,P0853,India,Royal Challengers Bengaluru,T0004,2000000,3000000
+2022,SN0015,mega,Vaibhav Arora,P0593,India,Punjab Kings,T0007,2000000,20000000
+2022,SN0015,mega,Mukesh Choudhary,P0487,India,Chennai Super Kings,T0001,2000000,2000000
+2022,SN0015,mega,Rasikh Salam Dar,P0412,India,Kolkata Knight Riders,T0003,2000000,2000000
+2022,SN0015,mega,Mohsin Khan,P0784,India,Lucknow Super Giants,T0010,2000000,2000000
+2022,SN0015,mega,Chama Milind,P0701,India,Royal Challengers Bengaluru,T0004,2000000,2500000
+2022,SN0015,mega,Prashant Solanki,P0872,India,Chennai Super Kings,T0001,2000000,12000000
+2022,SN0015,mega,Sean Abbott,P0727,Australia,Sunrisers Hyderabad,T0008,2000000,24000000
+2022,SN0015,mega,Alzarri Joseph,P0831,West Indies,Gujarat Titans,T0009,7500000,24000000
+2022,SN0015,mega,Riley Meredith,P0861,Australia,Mumbai Indians,T0002,10000000,10000000
+2022,SN0015,mega,Ayush Badoni,P0510,India,Lucknow Super Giants,T0010,2000000,2000000
+2022,SN0015,mega,Aneeshwar Gautam,P0889,India,Royal Challengers Bengaluru,T0004,10000000,10000000
+2022,SN0015,mega,Baba Indrajith,P0874,India,Kolkata Knight Riders,T0003,2000000,2000000
+2022,SN0015,mega,Chamika Karunaratne,P0873,Sri Lanka,Kolkata Knight Riders,T0003,5000000,5000000
+2022,SN0015,mega,Ravikumar Samarth,P0892,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2022,SN0015,mega,Abhijeet Tomar,P0875,India,Kolkata Knight Riders,T0003,2000000,4000000
+2022,SN0015,mega,Pradeep Sangwan,P0112,India,Gujarat Titans,T0009,2000000,2000000
+2022,SN0015,mega,Writtick Chatterjee,P0886,India,Punjab Kings,T0007,2000000,2000000
+2022,SN0015,mega,Pratham Singh,P0771,India,Kolkata Knight Riders,T0003,2000000,2000000
+2022,SN0015,mega,Shashank Singh,P0556,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2022,SN0015,mega,Kyle Mayers,P0900,West Indies,Lucknow Super Giants,T0010,5000000,5000000
+2022,SN0015,mega,Karan Sharma,P0891,India,Lucknow Super Giants,T0010,2000000,2000000
+2022,SN0015,mega,Baltej Singh,P0885,India,Punjab Kings,T0007,2000000,2000000
+2022,SN0015,mega,Saurabh Dubey,P0893,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2022,SN0015,mega,Mohammed Arshad Khan,P0549,India,Mumbai Indians,T0002,2000000,2000000
+2022,SN0015,mega,Ansh Patel,P0888,India,Punjab Kings,T0007,2000000,2000000
+2022,SN0015,mega,Ashok Sharma,P0462,India,Kolkata Knight Riders,T0003,2000000,5000000
+2022,SN0015,mega,Anunay Singh,P0897,India,Rajasthan Royals,T0005,2000000,2000000
+2022,SN0015,mega,David Miller,P0361,South Africa,Gujarat Titans,T0009,10000000,30000000
+2022,SN0015,mega,Sam Billings,P0742,England,Kolkata Knight Riders,T0003,20000000,20000000
+2022,SN0015,mega,Wriddhiman Saha,P0090,India,Gujarat Titans,T0009,10000000,19000000
+2022,SN0015,mega,Matthew Wade,P0890,Australia,Gujarat Titans,T0009,20000000,24000000
+2022,SN0015,mega,C. Hari Nishanth,P0857,India,Chennai Super Kings,T0001,2000000,2000000
+2022,SN0015,mega,Anmolpreet Singh,P0822,India,Mumbai Indians,T0002,2000000,2000000
+2022,SN0015,mega,Narayan Jagadeesan,P0792,India,Chennai Super Kings,T0001,2000000,2000000
+2022,SN0015,mega,Vishnu Vinod,P0566,India,Sunrisers Hyderabad,T0008,2000000,5000000
+2022,SN0015,mega,Chris Jordan,P0755,England,Chennai Super Kings,T0001,20000000,36000000
+2022,SN0015,mega,Lungi Ngidi,P0621,South Africa,Delhi Capitals,T0006,5000000,5000000
+2022,SN0015,mega,Karn Sharma,P0219,India,Royal Challengers Bengaluru,T0004,5000000,5000000
+2022,SN0015,mega,Kuldeep Sen,P0581,India,Rajasthan Royals,T0005,2000000,2000000
+2022,SN0015,mega,Alex Hales,P0733,England,Kolkata Knight Riders,T0003,15000000,15000000
+2022,SN0015,mega,Evin Lewis,P0780,West Indies,Lucknow Super Giants,T0010,20000000,20000000
+2022,SN0015,mega,Karun Nair,P0375,India,Rajasthan Royals,T0005,5000000,14000000
+2022,SN0015,mega,Glenn Phillips,P0559,New Zealand,Sunrisers Hyderabad,T0008,15000000,15000000
+2022,SN0015,mega,Tim Seifert,P0681,New Zealand,Delhi Capitals,T0006,5000000,5000000
+2022,SN0015,mega,Nathan Ellis,P0473,Australia,Punjab Kings,T0007,7500000,7500000
+2022,SN0015,mega,Fazalhaq Farooqi,P0595,Afghanistan,Sunrisers Hyderabad,T0008,5000000,5000000
+2022,SN0015,mega,Ramandeep Singh,P0405,India,Mumbai Indians,T0002,2000000,2000000
+2022,SN0015,mega,Atharva Taide,P0459,India,Punjab Kings,T0007,2000000,2000000
+2022,SN0015,mega,Dhruv Jurel,P0448,India,Rajasthan Royals,T0005,2000000,2000000
+2022,SN0015,mega,Mayank Yadav,P0537,India,Lucknow Super Giants,T0010,2000000,2000000
+2022,SN0015,mega,Tejas Baroka,P0770,India,Rajasthan Royals,T0005,2000000,2000000
+2022,SN0015,mega,Bhanuka Rajapaksa,P0882,Sri Lanka,Punjab Kings,T0007,5000000,5000000
+2022,SN0015,mega,Gurkeerat Singh,P0399,India,Gujarat Titans,T0009,5000000,5000000
+2022,SN0015,mega,Tim Southee,P0703,New Zealand,Kolkata Knight Riders,T0003,15000000,15000000
+2022,SN0015,mega,Rahul Buddhi,P0881,India,Mumbai Indians,T0002,2000000,2000000
+2022,SN0015,mega,Benny Howell,P0884,England,Punjab Kings,T0007,4000000,4000000
+2022,SN0015,mega,Kuldip Yadav,P0862,India,Rajasthan Royals,T0005,2000000,2000000
+2022,SN0015,mega,Varun Aaron,P0318,India,Gujarat Titans,T0009,5000000,5000000
+2022,SN0015,mega,Ramesh Kumar,P0876,India,Kolkata Knight Riders,T0003,2000000,2000000
+2022,SN0015,mega,Hrithik Shokeen,P0880,India,Mumbai Indians,T0002,2000000,2000000
+2022,SN0015,mega,K. Bhagath Varma,P0855,India,Chennai Super Kings,T0001,2000000,2000000
+2022,SN0015,mega,Arjun Tendulkar,P0497,India,Mumbai Indians,T0002,2000000,3000000
+2022,SN0015,mega,Shubham Garhwal,P0898,India,Rajasthan Royals,T0005,2000000,2000000
+2022,SN0015,mega,Mohammad Nabi,P0758,Afghanistan,Kolkata Knight Riders,T0003,10000000,10000000
+2022,SN0015,mega,Umesh Yadav,P0233,India,Kolkata Knight Riders,T0003,20000000,20000000
+2022,SN0015,mega,James Neesham,P0690,New Zealand,Rajasthan Royals,T0005,15000000,15000000
+2022,SN0015,mega,Nathan Coulter-Nile,P0647,Australia,Rajasthan Royals,T0005,20000000,20000000
+2022,SN0015,mega,Vicky Ostwal,P0879,India,Delhi Capitals,T0006,2000000,2000000
+2022,SN0015,mega,Rassie van der Dussen,P0894,South Africa,Rajasthan Royals,T0005,10000000,10000000
+2022,SN0015,mega,Daryl Mitchell,P0895,New Zealand,Rajasthan Royals,T0005,7500000,7500000
+2022,SN0015,mega,Siddharth Kaul,P0129,India,Royal Challengers Bengaluru,T0004,7500000,7500000
+2022,SN0015,mega,B. Sai Sudharshan,P0545,India,Gujarat Titans,T0009,2000000,2000000
+2022,SN0015,mega,Aryan Juyal,P0535,India,Mumbai Indians,T0002,2000000,2000000
+2022,SN0015,mega,Luvnith Sisodia,P0417,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2022,SN0015,mega,Fabian Allen,P0845,West Indies,Mumbai Indians,T0002,7500000,7500000
+2022,SN0015,mega,David Willey,P0813,England,Royal Challengers Bengaluru,T0004,20000000,20000000
+2022,SN0015,mega,Aman Khan,P0983,India,Kolkata Knight Riders,T0003,2000000,2000000
+2023,SN0016,mini,Kane Williamson,P0725,New Zealand,Gujarat Titans,T0009,20000000,20000000
+2023,SN0016,mini,Harry Brook,P0916,England,Sunrisers Hyderabad,T0008,15000000,132500000
+2023,SN0016,mini,Mayank Agarwal,P0366,India,Sunrisers Hyderabad,T0008,10000000,82500000
+2023,SN0016,mini,Ajinkya Rahane,P0154,India,Chennai Super Kings,T0001,5000000,5000000
+2023,SN0016,mini,Sam Curran,P0471,England,Punjab Kings,T0007,20000000,185000000
+2023,SN0016,mini,Odean Smith,P0883,West Indies,Gujarat Titans,T0009,5000000,5000000
+2023,SN0016,mini,Sikandar Raza,P0905,Zimbabwe,Punjab Kings,T0007,5000000,5000000
+2023,SN0016,mini,Jason Holder,P0664,West Indies,Rajasthan Royals,T0005,20000000,57500000
+2023,SN0016,mini,Cameron Green,P0937,Australia,Mumbai Indians,T0002,20000000,175000000
+2023,SN0016,mini,Ben Stokes,P0761,England,Chennai Super Kings,T0001,20000000,162500000
+2023,SN0016,mini,Nicholas Pooran,P0613,West Indies,Lucknow Super Giants,T0010,20000000,160000000
+2023,SN0016,mini,Heinrich Klaasen,P0438,South Africa,Sunrisers Hyderabad,T0008,10000000,52500000
+2023,SN0016,mini,Phil Salt,P0616,England,Delhi Capitals,T0006,20000000,20000000
+2023,SN0016,mini,Reece Topley,P0600,England,Royal Challengers Bengaluru,T0004,7500000,19000000
+2023,SN0016,mini,Jaydev Unadkat,P0269,India,Lucknow Super Giants,T0010,5000000,5000000
+2023,SN0016,mini,Jhye Richardson,P0860,Australia,Mumbai Indians,T0002,15000000,15000000
+2023,SN0016,mini,Ishant Sharma,P0087,India,Delhi Capitals,T0006,5000000,5000000
+2023,SN0016,mini,Adil Rashid,P0868,England,Sunrisers Hyderabad,T0008,20000000,20000000
+2023,SN0016,mini,Mayank Markande,P0425,India,Sunrisers Hyderabad,T0008,5000000,5000000
+2023,SN0016,mini,Shaik Rasheed,P0481,India,Chennai Super Kings,T0001,2000000,2000000
+2023,SN0016,mini,Vivrant Sharma,P0917,India,Sunrisers Hyderabad,T0008,2000000,26000000
+2023,SN0016,mini,Samarth Vyas,P0920,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2023,SN0016,mini,Sanvir Singh,P0921,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2023,SN0016,mini,Nishant Sindhu,P0575,India,Chennai Super Kings,T0001,2000000,6000000
+2023,SN0016,mini,N Jagadeesan,P0792,India,Kolkata Knight Riders,T0003,2000000,9000000
+2023,SN0016,mini,K. S. Bharat,P0718,India,Gujarat Titans,T0009,2000000,12000000
+2023,SN0016,mini,Upendra Yadav,P0918,India,Sunrisers Hyderabad,T0008,2000000,2500000
+2023,SN0016,mini,Vaibhav Arora,P0593,India,Kolkata Knight Riders,T0003,2000000,6000000
+2023,SN0016,mini,Yash Thakur,P0579,India,Lucknow Super Giants,T0010,2000000,4500000
+2023,SN0016,mini,Shivam Mavi,P0800,India,Gujarat Titans,T0009,4000000,60000000
+2023,SN0016,mini,Mukesh Kumar,P0603,India,Delhi Capitals,T0006,2000000,55000000
+2023,SN0016,mini,Himanshu Sharma,P0932,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2023,SN0016,mini,Manish Pandey,P0064,India,Delhi Capitals,T0006,10000000,24000000
+2023,SN0016,mini,Will Jacks,P0606,England,Royal Challengers Bengaluru,T0004,15000000,32000000
+2023,SN0016,mini,Romario Shepherd,P0620,West Indies,Lucknow Super Giants,T0010,5000000,5000000
+2023,SN0016,mini,Daniel Sams,P0838,Australia,Lucknow Super Giants,T0010,7500000,7500000
+2023,SN0016,mini,Kyle Jamieson,P0677,New Zealand,Chennai Super Kings,T0001,10000000,10000000
+2023,SN0016,mini,Piyush Chawla,P0034,India,Mumbai Indians,T0002,5000000,5000000
+2023,SN0016,mini,Amit Mishra,P0002,India,Lucknow Super Giants,T0010,5000000,5000000
+2023,SN0016,mini,Harpreet Singh Bhatia,P0258,India,Punjab Kings,T0007,2000000,4000000
+2023,SN0016,mini,Manoj Bhandage,P0420,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2023,SN0016,mini,Mayank Dagar,P0794,India,Sunrisers Hyderabad,T0008,2000000,18000000
+2023,SN0016,mini,Duan Jansen,P0933,South Africa,Mumbai Indians,T0002,2000000,2000000
+2023,SN0016,mini,Prerak Mankad,P0887,India,Lucknow Super Giants,T0010,2000000,18000000
+2023,SN0016,mini,Donavon Ferreira,P0517,South Africa,Rajasthan Royals,T0005,2000000,2000000
+2023,SN0016,mini,Urvil Patel,P0676,India,Gujarat Titans,T0009,2000000,2000000
+2023,SN0016,mini,Vishnu Vinod,P0566,India,Mumbai Indians,T0002,2000000,2000000
+2023,SN0016,mini,Vidwath Kaverappa,P0907,India,Punjab Kings,T0007,2000000,2000000
+2023,SN0016,mini,Rajan Kumar,P0930,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2023,SN0016,mini,Suyash Sharma,P0413,India,Kolkata Knight Riders,T0003,2000000,2000000
+2023,SN0016,mini,Josh Little,P0902,Ireland,Gujarat Titans,T0009,5000000,44000000
+2023,SN0016,mini,Mohit Sharma,P0509,India,Gujarat Titans,T0009,5000000,5000000
+2023,SN0016,mini,Shams Mulani,P0865,India,Mumbai Indians,T0002,2000000,2000000
+2023,SN0016,mini,Swapnil Singh,P0421,India,Lucknow Super Giants,T0010,2000000,2000000
+2023,SN0016,mini,David Wiese,P0728,Namibia,Kolkata Knight Riders,T0003,10000000,10000000
+2023,SN0016,mini,Nitish Kumar Reddy,P0437,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2023,SN0016,mini,Avinash Singh,P0931,India,Royal Challengers Bengaluru,T0004,2000000,6000000
+2023,SN0016,mini,Kunal Rathore,P0454,India,Rajasthan Royals,T0005,2000000,2000000
+2023,SN0016,mini,Sonu Yadav,P0929,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2023,SN0016,mini,Kulwant Khejroliya,P0570,India,Kolkata Knight Riders,T0003,2000000,2000000
+2023,SN0016,mini,Ajay Mandal,P0527,India,Chennai Super Kings,T0001,2000000,2000000
+2023,SN0016,mini,Mohit Rathee,P0427,India,Punjab Kings,T0007,2000000,2000000
+2023,SN0016,mini,Nehal Wadhera,P0562,India,Mumbai Indians,T0002,2000000,2000000
+2023,SN0016,mini,Bhagath Varma,P0855,India,Chennai Super Kings,T0001,2000000,2000000
+2023,SN0016,mini,Shivam Singh,P0908,India,Punjab Kings,T0007,2000000,2000000
+2023,SN0016,mini,Rilee Rossouw,P0373,South Africa,Royal Challengers Bengaluru,T0004,20000000,46000000
+2023,SN0016,mini,Litton Das,P0938,Bangladesh,Kolkata Knight Riders,T0003,5000000,5000000
+2023,SN0016,mini,Akeal Hosein,P0919,West Indies,Sunrisers Hyderabad,T0008,10000000,10000000
+2023,SN0016,mini,Adam Zampa,P0623,Australia,Rajasthan Royals,T0005,15000000,15000000
+2023,SN0016,mini,Anmolpreet Singh,P0822,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2023,SN0016,mini,KM Asif,P0786,India,Rajasthan Royals,T0005,2000000,3000000
+2023,SN0016,mini,Murugan Ashwin,P0734,India,Rajasthan Royals,T0005,2000000,2000000
+2023,SN0016,mini,Mandeep Singh,P0257,India,Kolkata Knight Riders,T0003,5000000,5000000
+2023,SN0016,mini,Akash Vasisht,P0923,India,Rajasthan Royals,T0005,2000000,2000000
+2023,SN0016,mini,Naveen-ul-Haq,P0912,Afghanistan,Lucknow Super Giants,T0010,5000000,5000000
+2023,SN0016,mini,Yudhvir Singh Charak,P0461,India,Lucknow Super Giants,T0010,2000000,2000000
+2023,SN0016,mini,Raghav Goyal,P0934,India,Mumbai Indians,T0002,2000000,2000000
+2023,SN0016,mini,Abdul Basith,P0922,India,Rajasthan Royals,T0005,2000000,2000000
+2023,SN0016,mini,Joe Root,P0924,England,Rajasthan Royals,T0005,10000000,10000000
+2023,SN0016,mini,Shakib al Hasan,P0317,Bangladesh,Kolkata Knight Riders,T0003,15000000,15000000
+2024,SN0017,mini,Harry Brook,P0916,England,Delhi Capitals,T0006,20000000,40000000
+2024,SN0017,mini,Travis Head,P0627,Australia,Sunrisers Hyderabad,T0008,20000000,68000000
+2024,SN0017,mini,Rovman Powell,P0424,West Indies,Rajasthan Royals,T0005,10000000,74000000
+2024,SN0017,mini,Wanindu Hasaranga,P0590,Sri Lanka,Sunrisers Hyderabad,T0008,15000000,15000000
+2024,SN0017,mini,Rachin Ravindra,P0468,New Zealand,Chennai Super Kings,T0001,5000000,18000000
+2024,SN0017,mini,Shardul Thakur,P0515,India,Chennai Super Kings,T0001,20000000,40000000
+2024,SN0017,mini,Azmatullah Omarzai,P0626,Afghanistan,Gujarat Titans,T0009,5000000,5000000
+2024,SN0017,mini,Pat Cummins,P0441,Australia,Sunrisers Hyderabad,T0008,20000000,205000000
+2024,SN0017,mini,Gerald Coetzee,P0571,South Africa,Mumbai Indians,T0002,20000000,50000000
+2024,SN0017,mini,Harshal Patel,P0367,India,Punjab Kings,T0007,20000000,117500000
+2024,SN0017,mini,Daryl Mitchell,P0895,New Zealand,Chennai Super Kings,T0001,10000000,140000000
+2024,SN0017,mini,Chris Woakes,P0766,England,Punjab Kings,T0007,20000000,42000000
+2024,SN0017,mini,Tristan Stubbs,P0505,South Africa,Delhi Capitals,T0006,5000000,5000000
+2024,SN0017,mini,K. S. Bharat,P0718,India,Kolkata Knight Riders,T0003,5000000,5000000
+2024,SN0017,mini,Chetan Sakariya,P0426,India,Kolkata Knight Riders,T0003,5000000,5000000
+2024,SN0017,mini,Alzarri Joseph,P0831,West Indies,Royal Challengers Bengaluru,T0004,10000000,115000000
+2024,SN0017,mini,Umesh Yadav,P0233,India,Gujarat Titans,T0009,20000000,58000000
+2024,SN0017,mini,Shivam Mavi,P0800,India,Lucknow Super Giants,T0010,5000000,64000000
+2024,SN0017,mini,Mitchell Starc,P0507,Australia,Kolkata Knight Riders,T0003,20000000,247500000
+2024,SN0017,mini,Jaydev Unadkat,P0269,India,Sunrisers Hyderabad,T0008,5000000,16000000
+2024,SN0017,mini,Dilshan Madushanka,P0987,Sri Lanka,Mumbai Indians,T0002,5000000,46000000
+2024,SN0017,mini,Shubham Dubey,P0445,India,Rajasthan Royals,T0005,2000000,58000000
+2024,SN0017,mini,Sameer Rizvi,P0503,India,Chennai Super Kings,T0001,2000000,84000000
+2024,SN0017,mini,Angkrish Raghuvanshi,P0609,India,Kolkata Knight Riders,T0003,2000000,2000000
+2024,SN0017,mini,Arshin Kulkarni,P0530,India,Lucknow Super Giants,T0010,2000000,2000000
+2024,SN0017,mini,Shahrukh Khan,P0546,India,Gujarat Titans,T0009,2000000,74000000
+2024,SN0017,mini,Ramandeep Singh,P0405,India,Kolkata Knight Riders,T0003,2000000,2000000
+2024,SN0017,mini,Tom Kohler-Cadmore,P0953,England,Rajasthan Royals,T0005,4000000,4000000
+2024,SN0017,mini,Ricky Bhui,P0700,India,Delhi Capitals,T0006,2000000,2000000
+2024,SN0017,mini,Kumar Kushagra,P0573,India,Delhi Capitals,T0006,2000000,72000000
+2024,SN0017,mini,Yash Dayal,P0414,India,Royal Challengers Bengaluru,T0004,2000000,50000000
+2024,SN0017,mini,Sushant Mishra,P0901,India,Gujarat Titans,T0009,2000000,22000000
+2024,SN0017,mini,Kartik Tyagi,P0848,India,Gujarat Titans,T0009,2000000,50000000
+2024,SN0017,mini,Rasikh Dar,P0412,India,Delhi Capitals,T0006,2000000,2000000
+2024,SN0017,mini,Akash Singh,P0984,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2024,SN0017,mini,Manav Suthar,P0572,India,Gujarat Titans,T0009,2000000,2000000
+2024,SN0017,mini,Manimaran Siddharth,P0520,India,Lucknow Super Giants,T0010,2000000,24000000
+2024,SN0017,mini,Shreyas Gopal,P0489,India,Mumbai Indians,T0002,2000000,2000000
+2024,SN0017,mini,Sherfane Rutherford,P0633,West Indies,Kolkata Knight Riders,T0003,15000000,15000000
+2024,SN0017,mini,Ashton Turner,P0826,Australia,Lucknow Super Giants,T0010,10000000,10000000
+2024,SN0017,mini,Tom Curran,P0803,England,Royal Challengers Bengaluru,T0004,15000000,15000000
+2024,SN0017,mini,David Willey,P0813,England,Lucknow Super Giants,T0010,20000000,20000000
+2024,SN0017,mini,Spencer Johnson,P0406,Australia,Gujarat Titans,T0009,5000000,100000000
+2024,SN0017,mini,Mustafizur Rahman,P0672,Bangladesh,Chennai Super Kings,T0001,20000000,20000000
+2024,SN0017,mini,Jhye Richardson,P0860,Australia,Delhi Capitals,T0006,15000000,50000000
+2024,SN0017,mini,Nuwan Thushara,P0622,Sri Lanka,Mumbai Indians,T0002,5000000,48000000
+2024,SN0017,mini,Naman Dhir,P0475,India,Mumbai Indians,T0002,2000000,2000000
+2024,SN0017,mini,Anshul Kamboj,P0488,India,Mumbai Indians,T0002,2000000,2000000
+2024,SN0017,mini,Sumit Kumar,P0945,India,Delhi Capitals,T0006,2000000,10000000
+2024,SN0017,mini,Ashutosh Sharma,P0604,India,Punjab Kings,T0007,2000000,2000000
+2024,SN0017,mini,Vishwanath Singh,P0948,India,Punjab Kings,T0007,2000000,2000000
+2024,SN0017,mini,Shashank Singh,P0556,India,Punjab Kings,T0007,2000000,2000000
+2024,SN0017,mini,Tanay Thyagarajan,P0946,India,Punjab Kings,T0007,2000000,2000000
+2024,SN0017,mini,Robin Minz,P0476,India,Gujarat Titans,T0009,2000000,36000000
+2024,SN0017,mini,Prince Choudary,P0947,India,Punjab Kings,T0007,2000000,2000000
+2024,SN0017,mini,Jhathavedh Subramanyan,P0951,India,Sunrisers Hyderabad,T0008,2000000,2000000
+2024,SN0017,mini,Manish Pandey,P0064,India,Kolkata Knight Riders,T0003,5000000,5000000
+2024,SN0017,mini,Rilee Rossouw,P0373,South Africa,Punjab Kings,T0007,20000000,80000000
+2024,SN0017,mini,Lockie Ferguson,P0577,New Zealand,Royal Challengers Bengaluru,T0004,20000000,20000000
+2024,SN0017,mini,Mujeeb Ur Rahman,P0611,Afghanistan,Kolkata Knight Riders,T0003,20000000,20000000
+2024,SN0017,mini,Arshad Khan,P0549,India,Lucknow Super Giants,T0010,2000000,2000000
+2024,SN0017,mini,Mohammad Nabi,P0758,Afghanistan,Mumbai Indians,T0002,15000000,15000000
+2024,SN0017,mini,Shai Hope,P0959,West Indies,Delhi Capitals,T0006,7500000,7500000
+2024,SN0017,mini,Gus Atkinson,P0989,England,Kolkata Knight Riders,T0003,10000000,10000000
+2024,SN0017,mini,Swastik Chhikara,P0428,India,Delhi Capitals,T0006,2000000,2000000
+2024,SN0017,mini,Abid Mushtaq,P0954,India,Rajasthan Royals,T0005,2000000,2000000
+2024,SN0017,mini,Shivalik Sharma,P0956,India,Mumbai Indians,T0002,2000000,2000000
+2024,SN0017,mini,Swapnil Singh,P0421,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2024,SN0017,mini,Avanish Rao Aravelly,P0943,India,Chennai Super Kings,T0001,2000000,2000000
+2024,SN0017,mini,Nandre Burger,P0670,South Africa,Rajasthan Royals,T0005,5000000,5000000
+2024,SN0017,mini,Sakib Hussain,P0950,India,Kolkata Knight Riders,T0003,2000000,2000000
+2024,SN0017,mini,Saurav Chauhan,P0944,India,Royal Challengers Bengaluru,T0004,2000000,2000000
+2025,SN0018,mega,Swastik Chikara,P0428,India,Royal Challengers Bengaluru,T0004,3000000,3000000
+2025,SN0018,mega,Shubham Dubey,P0445,India,Rajasthan Royals,T0005,3000000,8000000
+2025,SN0018,mega,Shaik Rasheed,P0481,India,Chennai Super Kings,T0001,3000000,3000000
+2025,SN0018,mega,Himmat Singh,P0522,India,Lucknow Super Giants,T0010,3000000,3000000
+2025,SN0018,mega,Anshul Kamboj,P0488,India,Chennai Super Kings,T0001,3000000,34000000
+2025,SN0018,mega,Arshad Khan,P0549,India,Gujarat Titans,T0009,3000000,13000000
+2025,SN0018,mega,Darshan Nalkande,P0519,India,Delhi Capitals,T0006,3000000,3000000
+2025,SN0018,mega,Anukul Roy,P0416,India,Kolkata Knight Riders,T0003,3000000,4000000
+2025,SN0018,mega,Swapnil Singh,P0421,India,Royal Challengers Bengaluru,T0004,3000000,5000000
+2025,SN0018,mega,Vansh Bedi,P0493,India,Chennai Super Kings,T0001,3000000,5500000
+2025,SN0018,mega,Kunal Rathore,P0454,India,Rajasthan Royals,T0005,3000000,3000000
+2025,SN0018,mega,Gurnoor Brar,P0574,India,Gujarat Titans,T0009,3000000,13000000
+2025,SN0018,mega,Mukesh Choudhary,P0487,India,Chennai Super Kings,T0001,3000000,3000000
+2025,SN0018,mega,Arjun Tendulkar,P0497,India,Mumbai Indians,T0002,3000000,3000000
+2025,SN0018,mega,Zeeshan Ansari,P0452,India,Sunrisers Hyderabad,T0008,3000000,4000000
+2025,SN0018,mega,Manimaran Siddharth,P0520,India,Lucknow Super Giants,T0010,3000000,7500000
+2025,SN0018,mega,Digvesh Singh,P0513,India,Lucknow Super Giants,T0010,3000000,3000000
+2025,SN0018,mega,Manish Pandey,P0064,India,Kolkata Knight Riders,T0003,7500000,7500000
+2025,SN0018,mega,Sherfane Rutherford,P0633,West Indies,Gujarat Titans,T0009,15000000,26000000
+2025,SN0018,mega,Shahbaz Ahmed,P0514,India,Lucknow Super Giants,T0010,10000000,24000000
+2025,SN0018,mega,Tim David,P0617,Australia,Royal Challengers Bengaluru,T0004,20000000,30000000
+2025,SN0018,mega,Deepak Hooda,P0469,India,Chennai Super Kings,T0001,7500000,17000000
+2025,SN0018,mega,Will Jacks,P0606,England,Mumbai Indians,T0002,20000000,52500000
+2025,SN0018,mega,Azmatullah Omarzai,P0626,Afghanistan,Punjab Kings,T0007,15000000,24000000
+2025,SN0018,mega,Sai Kishore,P0548,India,Gujarat Titans,T0009,7500000,20000000
+2025,SN0018,mega,Romario Shepherd,P0620,West Indies,Royal Challengers Bengaluru,T0004,15000000,15000000
+2025,SN0018,mega,Spencer Johnson,P0406,Australia,Kolkata Knight Riders,T0003,20000000,28000000
+2025,SN0018,mega,Umran Malik,P0869,India,Kolkata Knight Riders,T0003,7500000,7500000
+2025,SN0018,mega,Ishant Sharma,P0087,India,Gujarat Titans,T0009,7500000,7500000
+2025,SN0018,mega,Nuwan Thushara,P0622,Sri Lanka,Royal Challengers Bengaluru,T0004,7500000,16000000
+2025,SN0018,mega,Jaydev Unadkat,P0269,India,Sunrisers Hyderabad,T0008,10000000,10000000
+2025,SN0018,mega,Sachin Baby,P0451,India,Sunrisers Hyderabad,T0008,3000000,3000000
+2025,SN0018,mega,Harnoor Singh,P0582,India,Punjab Kings,T0007,3000000,3000000
+2025,SN0018,mega,Andre Siddarth,P0492,India,Chennai Super Kings,T0001,3000000,3000000
+2025,SN0018,mega,Yudhvir Singh,P0461,India,Rajasthan Royals,T0005,3000000,3500000
+2025,SN0018,mega,Rajvardhan Hangargekar,P0985,India,Lucknow Super Giants,T0010,3000000,3000000
+2025,SN0018,mega,Arshin Kulkarni,P0530,India,Lucknow Super Giants,T0010,3000000,3000000
+2025,SN0018,mega,Ashwani Kumar,P0483,India,Mumbai Indians,T0002,3000000,3000000
+2025,SN0018,mega,Akash Singh,P0984,India,Lucknow Super Giants,T0010,3000000,3000000
+2025,SN0018,mega,Gurjapneet Singh,P0490,India,Chennai Super Kings,T0001,3000000,22000000
+2025,SN0018,mega,Matthew Breetzke,P0534,South Africa,Lucknow Super Giants,T0010,#VALUE!,7500000
+2025,SN0018,mega,Mitchell Santner,P0607,New Zealand,Mumbai Indians,T0002,20000000,20000000
+2025,SN0018,mega,Jayant Yadav,P0567,India,Gujarat Titans,T0009,7500000,7500000
+2025,SN0018,mega,Fazalhaq Farooqi,P0595,Afghanistan,Rajasthan Royals,T0005,20000000,20000000
+2025,SN0018,mega,Kwena Maphaka,P0594,South Africa,Rajasthan Royals,T0005,7500000,15000000
+2025,SN0018,mega,Kuldeep Sen,P0581,India,Punjab Kings,T0007,7500000,8000000
+2025,SN0018,mega,Reece Topley,P0600,England,Mumbai Indians,T0002,7500000,7500000
+2025,SN0018,mega,Lizaad Williams,P0964,South Africa,Mumbai Indians,T0002,7500000,7500000
+2025,SN0018,mega,Priyansh Arya,P0554,India,Punjab Kings,T0007,3000000,38000000
+2025,SN0018,mega,Manoj Bhandage,P0420,India,Royal Challengers Bengaluru,T0004,3000000,3000000
+2025,SN0018,mega,Praveen Dubey,P0563,India,Punjab Kings,T0007,3000000,3000000
+2025,SN0018,mega,Ajay Mandal,P0527,India,Delhi Capitals,T0006,3000000,3000000
+2025,SN0018,mega,Vipraj Nigam,P0506,India,Delhi Capitals,T0006,3000000,5000000
+2025,SN0018,mega,Krishnan Shrijith,P0496,India,Mumbai Indians,T0002,3000000,3000000
+2025,SN0018,mega,Mohit Rathee,P0427,India,Royal Challengers Bengaluru,T0004,3000000,3000000
+2025,SN0018,mega,Jacob Bethell,P0619,England,Royal Challengers Bengaluru,T0004,12500000,26000000
+2025,SN0018,mega,Brydon Carse,P0990,England,Sunrisers Hyderabad,T0008,10000000,10000000
+2025,SN0018,mega,Aaron Hardie,P0580,Australia,Punjab Kings,T0007,12500000,12500000
+2025,SN0018,mega,Kamindu Mendis,P0458,Sri Lanka,Sunrisers Hyderabad,T0008,7500000,7500000
+2025,SN0018,mega,Dushmantha Chameera,P0526,Sri Lanka,Delhi Capitals,T0006,7500000,7500000
+2025,SN0018,mega,Nathan Ellis,P0473,Australia,Chennai Super Kings,T0001,10000000,20000000
+2025,SN0018,mega,Shamar Joseph,P0531,West Indies,Lucknow Super Giants,T0010,7500000,7500000
+2025,SN0018,mega,Aniket Verma,P0439,India,Sunrisers Hyderabad,T0008,3000000,3000000
+2025,SN0018,mega,Raj Angad Bawa,P0484,India,Mumbai Indians,T0002,3000000,3000000
+2025,SN0018,mega,Musheer Khan,P0583,India,Punjab Kings,T0007,3000000,3000000
+2025,SN0018,mega,Manvanth Kumar L,P0528,India,Delhi Capitals,T0006,3000000,3000000
+2025,SN0018,mega,Suryansh Shedge,P0557,India,Punjab Kings,T0007,3000000,3000000
+2025,SN0018,mega,Kulwant Khejroliya,P0570,India,Gujarat Titans,T0009,3000000,3000000
+2025,SN0018,mega,Prince Yadav,P0512,India,Lucknow Super Giants,T0010,3000000,3000000
+2025,SN0018,mega,Jamie Overton,P0480,England,Chennai Super Kings,T0001,15000000,15000000
+2025,SN0018,mega,Xavier Bartlett,P0578,Australia,Punjab Kings,T0007,7500000,8000000
+2025,SN0018,mega,Lungi Ngidi,P0621,South Africa,Royal Challengers Bengaluru,T0004,3000000,10000000
+2025,SN0018,mega,Yuvraj Chaudhary,P0536,India,Lucknow Super Giants,T0010,3000000,3000000
+2025,SN0018,mega,Kamlesh Nagarkoti,P0478,India,Chennai Super Kings,T0001,3000000,3000000
+2025,SN0018,mega,Abhinandan Singh,P0419,India,Royal Challengers Bengaluru,T0004,3000000,3000000
+2025,SN0018,mega,Karim Janat,P0569,Afghanistan,Gujarat Titans,T0009,3000000,7500000
+2025,SN0018,mega,Pyla Avinash,P0584,India,Punjab Kings,T0007,3000000,3000000
+2025,SN0018,mega,Ramakrishna Ghosh,P0491,India,Chennai Super Kings,T0001,3000000,3000000
+2025,SN0018,mega,Bevon Jacobs,P0601,South Africa,Mumbai Indians,T0002,3000000,3000000
+2025,SN0018,mega,Ashok Sharma,P0462,India,Rajasthan Royals,T0005,3000000,3000000
+2025,SN0018,mega,Vaibhav Sooryavanshi,P0463,India,Rajasthan Royals,T0005,3000000,11000000
+2025,SN0018,mega,Eshan Malinga,P0460,Sri Lanka,Sunrisers Hyderabad,T0008,3000000,12000000
+2025,SN0018,mega,Tripurana Vijay,P0518,India,Delhi Capitals,T0006,3000000,3000000
+2025,SN0018,mega,Madhav Tiwari,P0529,India,Delhi Capitals,T0006,3000000,4000000
+2025,SN0018,mega,Vignesh Puthur,P0482,India,Mumbai Indians,T0002,3000000,3000000
+2025,SN0018,mega,Allah Ghazanfar,P0957,Afghanistan,Mumbai Indians,T0002,7500000,48000000
+2025,SN0018,mega,Deepak Chahar,P0351,India,Mumbai Indians,T0002,20000000,92500000
+2025,SN0018,mega,Gerald Coetzee,P0571,South Africa,Gujarat Titans,T0009,12500000,24000000
+2025,SN0018,mega,Akash Deep,P0533,India,Lucknow Super Giants,T0010,10000000,80000000
+2025,SN0018,mega,Tushar Deshpande,P0449,India,Rajasthan Royals,T0005,10000000,65000000
+2025,SN0018,mega,Lockie Ferguson,P0577,New Zealand,Punjab Kings,T0007,20000000,20000000
+2025,SN0018,mega,Bhuvneshwar Kumar,P0336,India,Royal Challengers Bengaluru,T0004,20000000,107500000
+2025,SN0018,mega,Mukesh Kumar,P0603,India,Delhi Capitals,T0006,20000000,80000000
+2025,SN0018,mega,Donovan Ferreira,P0517,South Africa,Delhi Capitals,T0006,7500000,7500000
+2025,SN0018,mega,Josh Inglis,P0576,Australia,Punjab Kings,T0007,20000000,26000000
+2025,SN0018,mega,Ryan Rickelton,P0605,South Africa,Mumbai Indians,T0002,10000000,10000000
+2025,SN0018,mega,Sam Curran,P0471,England,Chennai Super Kings,T0001,20000000,24000000
+2025,SN0018,mega,Marco Jansen,P0625,South Africa,Punjab Kings,T0007,12500000,70000000
+2025,SN0018,mega,Krunal Pandya,P0411,India,Royal Challengers Bengaluru,T0004,20000000,57500000
+2025,SN0018,mega,Nitish Rana,P0446,India,Rajasthan Royals,T0005,15000000,42000000
+2025,SN0018,mega,Washington Sundar,P0561,India,Gujarat Titans,T0009,20000000,32000000
+2025,SN0018,mega,Faf du Plessis,P0286,South Africa,Delhi Capitals,T0006,20000000,20000000
+2025,SN0018,mega,Glenn Phillips,P0559,New Zealand,Gujarat Titans,T0009,20000000,20000000
+2025,SN0018,mega,Rovman Powell,P0424,West Indies,Kolkata Knight Riders,T0003,15000000,15000000
+2025,SN0018,mega,Ajinkya Rahane,P0154,India,Kolkata Knight Riders,T0003,15000000,15000000
+2025,SN0018,mega,Shreyas Gopal,P0489,India,Chennai Super Kings,T0001,3000000,3000000
+2025,SN0018,mega,Mayank Markande,P0425,India,Kolkata Knight Riders,T0003,3000000,3000000
+2025,SN0018,mega,Suyash Sharma,P0413,India,Royal Challengers Bengaluru,T0004,3000000,26000000
+2025,SN0018,mega,Karn Sharma,P0219,India,Mumbai Indians,T0002,5000000,5000000
+2025,SN0018,mega,Kumar Kartikeya,P0456,India,Rajasthan Royals,T0005,3000000,3000000
+2025,SN0018,mega,Manav Suthar,P0572,India,Gujarat Titans,T0009,3000000,3000000
+2025,SN0018,mega,Vaibhav Arora,P0593,India,Kolkata Knight Riders,T0003,3000000,18000000
+2025,SN0018,mega,Rasikh Salam Dar,P0412,India,Royal Challengers Bengaluru,T0004,3000000,60000000
+2025,SN0018,mega,Akash Madhwal,P0455,India,Rajasthan Royals,T0005,3000000,12000000
+2025,SN0018,mega,Mohit Sharma,P0509,India,Delhi Capitals,T0006,5000000,22000000
+2025,SN0018,mega,Simarjeet Singh,P0442,India,Sunrisers Hyderabad,T0008,3000000,15000000
+2025,SN0018,mega,Yash Thakur,P0579,India,Punjab Kings,T0007,3000000,16000000
+2025,SN0018,mega,Vijaykumar Vyshak,P0564,India,Punjab Kings,T0007,3000000,18000000
+2025,SN0018,mega,Aryan Juyal,P0535,India,Lucknow Super Giants,T0010,3000000,3000000
+2025,SN0018,mega,Kumar Kushagra,P0573,India,Gujarat Titans,T0009,3000000,6500000
+2025,SN0018,mega,Robin Minz,P0476,India,Mumbai Indians,T0002,3000000,6500000
+2025,SN0018,mega,Anuj Rawat,P0560,India,Gujarat Titans,T0009,3000000,3000000
+2025,SN0018,mega,Luvnith Sisodia,P0417,India,Kolkata Knight Riders,T0003,3000000,3000000
+2025,SN0018,mega,Vishnu Vinod,P0566,India,Punjab Kings,T0007,3000000,9500000
+2025,SN0018,mega,Harpreet Brar,P0565,India,Punjab Kings,T0007,3000000,15000000
+2025,SN0018,mega,Naman Dhir,P0475,India,Mumbai Indians,T0002,3000000,52500000
+2025,SN0018,mega,Mahipal Lomror,P0568,India,Gujarat Titans,T0009,3000000,17000000
+2025,SN0018,mega,Sameer Rizvi,P0503,India,Delhi Capitals,T0006,3000000,9500000
+2025,SN0018,mega,Abdul Samad,P0521,India,Lucknow Super Giants,T0010,3000000,42000000
+2025,SN0018,mega,Vijay Shankar,P0479,India,Chennai Super Kings,T0001,3000000,12000000
+2025,SN0018,mega,Ashutosh Sharma,P0604,India,Delhi Capitals,T0006,3000000,38000000
+2025,SN0018,mega,Nishant Sindhu,P0575,India,Gujarat Titans,T0009,3000000,3000000
+2025,SN0018,mega,Abhinav Manohar,P0440,India,Sunrisers Hyderabad,T0008,3000000,32000000
+2025,SN0018,mega,Karun Nair,P0375,India,Delhi Capitals,T0006,3000000,5000000
+2025,SN0018,mega,Angkrish Raghuvanshi,P0609,India,Kolkata Knight Riders,T0003,3000000,30000000
+2025,SN0018,mega,Atharva Taide,P0459,India,Sunrisers Hyderabad,T0008,3000000,3000000
+2025,SN0018,mega,Nehal Wadhera,P0562,India,Punjab Kings,T0007,3000000,42000000
+2025,SN0018,mega,Noor Ahmad,P0472,Afghanistan,Chennai Super Kings,T0001,20000000,100000000
+2025,SN0018,mega,Rahul Chahar,P0457,India,Sunrisers Hyderabad,T0008,10000000,32000000
+2025,SN0018,mega,Wanindu Hasaranga,P0590,Sri Lanka,Rajasthan Royals,T0005,20000000,52500000
+2025,SN0018,mega,Maheesh Theekshana,P0592,Sri Lanka,Rajasthan Royals,T0005,20000000,44000000
+2025,SN0018,mega,Adam Zampa,P0623,Australia,Sunrisers Hyderabad,T0008,20000000,24000000
+2025,SN0018,mega,Khaleel Ahmed,P0597,India,Chennai Super Kings,T0001,20000000,48000000
+2025,SN0018,mega,Jofra Archer,P0591,England,Rajasthan Royals,T0005,20000000,125000000
+2025,SN0018,mega,Trent Boult,P0608,New Zealand,Mumbai Indians,T0002,20000000,125000000
+2025,SN0018,mega,Josh Hazlewood,P0618,Australia,Royal Challengers Bengaluru,T0004,20000000,125000000
+2025,SN0018,mega,Avesh Khan,P0532,India,Lucknow Super Giants,T0010,20000000,97500000
+2025,SN0018,mega,Prasidh Krishna,P0599,India,Gujarat Titans,T0009,20000000,95000000
+2025,SN0018,mega,T. Natarajan,P0525,India,Delhi Capitals,T0006,20000000,107500000
+2025,SN0018,mega,Anrich Nortje,P0415,South Africa,Kolkata Knight Riders,T0003,20000000,65000000
+2025,SN0018,mega,Quinton de Kock,P0402,South Africa,Kolkata Knight Riders,T0003,20000000,36000000
+2025,SN0018,mega,Rahmanullah Gurbaz,P0422,Afghanistan,Kolkata Knight Riders,T0003,20000000,20000000
+2025,SN0018,mega,Ishan Kishan,P0436,India,Sunrisers Hyderabad,T0008,20000000,112500000
+2025,SN0018,mega,Phil Salt,P0616,England,Royal Challengers Bengaluru,T0004,20000000,115000000
+2025,SN0018,mega,Jitesh Sharma,P0410,India,Royal Challengers Bengaluru,T0004,10000000,110000000
+2025,SN0018,mega,Ravichandran Ashwin,P0213,India,Chennai Super Kings,T0001,20000000,97500000
+2025,SN0018,mega,Venkatesh Iyer,P0403,India,Kolkata Knight Riders,T0003,20000000,237500000
+2025,SN0018,mega,Mitchell Marsh,P0272,Australia,Lucknow Super Giants,T0010,20000000,34000000
+2025,SN0018,mega,Glenn Maxwell,P0308,Australia,Punjab Kings,T0007,20000000,42000000
+2025,SN0018,mega,Harshal Patel,P0367,India,Sunrisers Hyderabad,T0008,20000000,80000000
+2025,SN0018,mega,Rachin Ravindra,P0468,New Zealand,Chennai Super Kings,T0001,15000000,40000000
+2025,SN0018,mega,Marcus Stoinis,P0624,Australia,Punjab Kings,T0007,20000000,110000000
+2025,SN0018,mega,Harry Brook,P0916,England,Delhi Capitals,T0006,20000000,62500000
+2025,SN0018,mega,Devon Conway,P0485,New Zealand,Chennai Super Kings,T0001,20000000,62500000
+2025,SN0018,mega,Jake Fraser-McGurk,P0501,Australia,Delhi Capitals,T0006,20000000,90000000
+2025,SN0018,mega,Aiden Markram,P0612,South Africa,Lucknow Super Giants,T0010,20000000,20000000
+2025,SN0018,mega,Devdutt Padikkal,P0418,India,Royal Challengers Bengaluru,T0004,20000000,20000000
+2025,SN0018,mega,Rahul Tripathi,P0596,India,Chennai Super Kings,T0001,7500000,34000000
+2025,SN0018,mega,Yuzvendra Chahal,P0295,India,Punjab Kings,T0007,20000000,180000000
+2025,SN0018,mega,Liam Livingstone,P0616,England,Royal Challengers Bengaluru,T0004,20000000,87500000
+2025,SN0018,mega,David Miller,P0361,South Africa,Lucknow Super Giants,T0010,15000000,75000000
+2025,SN0018,mega,KL Rahul,P0602,India,Delhi Capitals,T0006,20000000,140000000
+2025,SN0018,mega,Mohammed Shami,P0443,India,Sunrisers Hyderabad,T0008,20000000,100000000
+2025,SN0018,mega,Mohammed Siraj,P0552,India,Gujarat Titans,T0009,20000000,122500000
+2025,SN0018,mega,Jos Buttler,P0544,England,Gujarat Titans,T0009,20000000,157500000
+2025,SN0018,mega,Shreyas Iyer,P0555,India,Punjab Kings,T0007,20000000,267500000
+2025,SN0018,mega,Rishabh Pant,P0511,India,Lucknow Super Giants,T0010,20000000,270000000
+2025,SN0018,mega,Kagiso Rabada,P0551,South Africa,Gujarat Titans,T0009,20000000,107500000
+2025,SN0018,mega,Arshdeep Singh,P0558,India,Punjab Kings,T0007,20000000,180000000
+2025,SN0018,mega,Mitchell Starc,P0507,Australia,Delhi Capitals,T0006,20000000,117500000
+2025,SN0018,mega,Moeen Ali,P0423,England,Kolkata Knight Riders,T0003,20000000,20000000
+2025,SN0018,mega,Venkata Satyanarayana Penmetsa,P0477,India,Mumbai Indians,T0002,3000000,3000000
